@@ -66,7 +66,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .how a{display:block;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border-radius:10px;padding:10px 14px;border-left:3px solid #7fd1c7}
 .how a.m{border-left-color:#8a9aa2}.how b{display:block;font-size:14.5px}.how small{color:#bcd6db;font-size:12.5px;line-height:1.5;display:block}
 @media(max-width:760px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:1fr}}
-nav.rail{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.rail{position:-webkit-sticky;position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
 nav.rail .in{max-width:1100px;margin:0 auto;padding:8px 22px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;align-items:center}
 nav.rail a{flex:none;text-decoration:none;color:var(--muted);font-size:13.5px;padding:5px 10px;border-radius:999px;white-space:nowrap}
 nav.rail a b{font-family:var(--f-mono);font-weight:500;color:var(--accent);margin-right:4px}
@@ -89,6 +89,10 @@ th{background:#f3f7f7}
 .card{align-content:start}ul.tight{align-content:start}
 footer{padding:28px 0 40px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:36px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+nav.rail a.on{background:var(--accent);color:#fff}
+nav.rail a.on b{color:#fff}
+section[id],.pt{scroll-margin-top:64px}
 </style>
 </head>
 <body>
@@ -1433,5 +1437,29 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:12.5px;border-top:1px so
 
 </main>
 <div class="wrap"><footer>공개자료 기반 · 업무상 취득 정보 미사용 · 원우 미공개 발표자료 수치는 출처 확인 후 인용 · 2026.11.10 갱신(서희함 진수 보도자료 반영) · 2026.11.14 최종 발표 완료, 최종발표본 기준 결과 반영 · 2026.12.7 최종보고서 보완(03) · 2026.12.21 최종보고서 제출, 선순환체계·평가체계 개선·정책 제안 반영(01)</footer></div>
+<script>
+(function(){
+  var nav=document.querySelector('nav.rail'); if(!nav) return;
+  var box=nav.querySelector('.in'), links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var cur=null;
+  function set(id){
+    if(id===cur) return; cur=id;
+    links.forEach(function(a){a.classList.remove('on');});
+    var a=map[id]; if(!a) return; a.classList.add('on');
+    var x=a.offsetLeft-(box.clientWidth-a.offsetWidth)/2;
+    try{box.scrollTo({left:x,behavior:'smooth'});}catch(e){box.scrollLeft=x;}
+  }
+  var tick=false;
+  function upd(){
+    tick=false; var y=nav.getBoundingClientRect().bottom+Math.min(240,innerHeight*0.25), id=null;
+    for(var i=0;i<secs.length;i++){ if(secs[i].getBoundingClientRect().top<=y) id=secs[i].id; else break; }
+    if(id) set(id); else { links.forEach(function(a){a.classList.remove('on');}); cur=null; }
+  }
+  window.addEventListener('scroll',function(){ if(!tick){tick=true;requestAnimationFrame(upd);} },{passive:true});
+  window.addEventListener('resize',upd); upd();
+})();
+</script>
 </body>
 </html>
