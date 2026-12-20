@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KSS-III 잠수함 추진·에너지 체계 경쟁력</title>
+<meta name="description" content="KSS-III Batch-II 잠수함 추진·에너지 체계를 8개국과 비교한 방위산업 경쟁력 평가와 국방력–방위산업 선순환체계, 정책 제안">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#eef3f4;--ink:#142834;--muted:#4d626b;--line:#d4e1e3;--soft:#f5f9f9;--panel:#fff;--hero:#0f2a33;--teal:#0e7c7b;--teal-l:#e3f3f1;--gold:#c8962a;--gold-l:#fbf3df;--up:#0e7c7b;--eq:#6b7785;--dn:#b04a3a;--dn-l:#f8e9e6;
+--f-body:"IBM Plex Sans KR","Malgun Gothic","Noto Sans KR",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.7 var(--f-body);word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+a{color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(1100px 620px at 85% -10%,#2c5965,var(--hero) 68%);color:#fff;padding:56px 0 52px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eb{font-size:13px;color:#a9d6dc}
+.hero h1{font-size:clamp(34px,4.6vw,52px);line-height:1.1;font-weight:700;margin:14px 0 12px;letter-spacing:-.02em}
+.hero .sub{font-size:18px;color:#d7e9ec;margin:0 0 22px}
+.qbox{border-left:3px solid #7fd1c7;background:rgba(255,255,255,.07);padding:14px 18px;border-radius:0 8px 8px 0}
+.qbox b{display:block;font-size:12.5px;color:#9fe3d8;margin-bottom:6px}
+.qbox p{margin:0;font-size:17px;font-weight:600;line-height:1.6}
+.btns{display:flex;gap:10px;margin:22px 0 14px;flex-wrap:wrap}
+.btns a{padding:11px 16px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.btns .p{background:#7fd1c7;color:#0f2a33}.btns .s{border:1px solid #7aa7b0;color:#fff}
+.meta{font-size:13px;color:#a8c4c9}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.kp div{background:rgba(255,255,255,.08);border:1px solid rgba(160,210,220,.25);border-radius:10px;padding:10px 12px}
+.kp b{display:block;font-size:26px;line-height:1.2;color:#f2c14e}.kp span{font-size:12.5px;color:#cfe6ea;line-height:1.45;display:block}
+.eqcard{background:rgba(255,255,255,.06);border:1px solid rgba(160,210,220,.35);border-radius:16px;padding:14px}
+.eqcard .ph{position:relative;border-radius:10px;overflow:hidden}
+.eqcard .ph img{width:100%;height:150px;object-fit:cover;display:block}
+.eqcard .ph span{position:absolute;left:8px;bottom:8px;background:rgba(10,30,36,.72);font-size:11.5px;padding:2px 8px;border-radius:4px;color:#dceff1}
+.eqt{font-size:13px;color:#a9d6dc;margin:12px 2px 8px}
+.eqs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.eq{background:#f7fbfb;color:var(--ink);border-radius:10px;padding:12px 12px 12px;display:grid;justify-items:center;text-align:center;gap:4px}
+.eq svg{width:120px;height:90px}
+.eq b{display:block;font-size:14.5px;line-height:1.3}
+.eq .o{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:0 7px;margin:3px 0 2px}
+.o.kr{background:var(--teal-l);color:var(--teal)}.o.de{background:var(--gold-l);color:#8a6416}
+.eq small{display:block;font-size:12px;color:var(--muted);line-height:1.4}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding:34px 0 36px}}
+@media(max-width:460px){.eq svg{width:96px;height:72px}.kp b{font-size:21px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <div class="eb">연세대학교 방위산업혁신공학과 · 기술혁신세미나1 최종보고서</div>
+  <h1>KSS-III 잠수함<br>추진·에너지 체계 경쟁력</h1>
+  <p class="sub">8개국 비교로 본 국방력–방위산업 선순환</p>
+  <div class="qbox"><b>연구 결론</b><p>국산 운용이 수출로 이어지는 고리는 작동하지만, 산업의 기술·소재가 전력으로 돌아오는 고리는 약합니다.</p></div>
+  <div class="kp">
+   <div><b>2위</b><span>잠수함 인도 실적<br>TIV 443 (프랑스 다음)</span></div>
+   <div><b>1위</b><span>현지건조 이행<br>3.38 (보정)</span></div>
+   <div><b>92.9%</b><span>천연흑연<br>중국 의존</span></div>
+  </div>
+  <div class="btns"><a class="p" href="#cycle">선순환 지표 보기 ↓</a><a class="s" href="archive/index.html">자료 아카이브 ↗</a></div>
+  <div class="meta">김주원 · 8개국 × 핵심 지표 8개 + 특화 지표 3개 · 공개자료 기준 2026.12</div>
+ </div>
+ <div class="eqcard">
+  <div class="ph"><img src="img/kss3-batch2.jpg" alt="KSS-III Batch-II 잠수함 그래픽(방위사업청)" width="666" height="448"><span>KSS-III Batch-II 그래픽 · 방위사업청</span></div>
+  <div class="eqt">평가 대상 — 추진·에너지 체계의 4개 핵심 장비</div>
+  <div class="eqs">
+   <div class="eq">
+    <svg viewBox="0 0 96 72" aria-hidden="true"><rect x="10" y="22" width="34" height="34" rx="5" fill="#a9c7cf" stroke="#335c66" stroke-width="2"/><rect x="14" y="14" width="7" height="10" rx="2" fill="#7fa9b3" stroke="#335c66" stroke-width="2"/><rect x="24" y="14" width="7" height="10" rx="2" fill="#7fa9b3" stroke="#335c66" stroke-width="2"/><rect x="34" y="14" width="7" height="10" rx="2" fill="#7fa9b3" stroke="#335c66" stroke-width="2"/><rect x="44" y="32" width="8" height="14" fill="#6f8f98"/><circle cx="68" cy="39" r="17" fill="#d6e4e8" stroke="#335c66" stroke-width="2"/><path d="M68 28 l-6 13 h6 l-4 10 l10 -15 h-6 l4 -8z" fill="#f2c14e" stroke="#8a6416" stroke-width="1.2"/><path d="M27 14 V5 h14" fill="none" stroke="#335c66" stroke-width="2.5"/></svg>
+    <div><b>디젤발전기</b><span class="o de">엔진 독일 기종</span><small>발전기는 국내 제작 · 수상·스노클 항해 때 발전해 전지 충전</small></div>
+   </div>
+   <div class="eq">
+    <svg viewBox="0 0 96 72" aria-hidden="true"><g stroke="#0e5f5b" stroke-width="1.6"><rect x="30" y="14" width="36" height="44" rx="4" fill="#bfe6e0"/><path d="M36 14v44M42 14v44M48 14v44M54 14v44M60 14v44"/></g><path d="M8 26h18m-5-4 5 4-5 4" stroke="#0e7c7b" stroke-width="2.4" fill="none"/><path d="M8 46h18m-5-4 5 4-5 4" stroke="#0e7c7b" stroke-width="2.4" fill="none"/><text x="4" y="20" font-size="9" font-weight="700" fill="#0e5f5b" font-family="sans-serif">H₂</text><text x="4" y="62" font-size="9" font-weight="700" fill="#0e5f5b" font-family="sans-serif">O₂</text><path d="M70 36h16m-5-4 5 4-5 4" stroke="#5a8fa0" stroke-width="2.4" fill="none"/><text x="70" y="30" font-size="8.5" font-weight="700" fill="#335c66" font-family="sans-serif">H₂O</text></svg>
+    <div><b>AIP 연료전지</b><span class="o kr">국산 PEM</span><small>공기 없이 수중에서 전력 생산</small></div>
+   </div>
+   <div class="eq">
+    <svg viewBox="0 0 96 72" aria-hidden="true"><g stroke="#8a6416" stroke-width="1.6"><rect x="8" y="16" width="80" height="44" rx="5" fill="#fbe7b0"/><rect x="14" y="22" width="14" height="32" rx="2" fill="#f2c14e"/><rect x="31" y="22" width="14" height="32" rx="2" fill="#f2c14e"/><rect x="48" y="22" width="14" height="32" rx="2" fill="#f2c14e"/><rect x="65" y="22" width="14" height="32" rx="2" fill="#f2c14e"/></g><rect x="18" y="10" width="6" height="6" fill="#8a6416"/><rect x="72" y="10" width="6" height="6" fill="#8a6416"/><path d="M50 26 l-7 13 h6 l-4 11 l11 -16 h-6 l4 -8z" fill="#fff" stroke="#8a6416" stroke-width="1.2"/></svg>
+    <div><b>리튬이온 주전지</b><span class="o kr">국산 · 세계 2번째 탑재</span><small>납축 대비 수명 2배·고속 기동 3배</small></div>
+   </div>
+   <div class="eq">
+    <svg viewBox="0 0 96 72" aria-hidden="true"><rect x="8" y="20" width="40" height="32" rx="6" fill="#c9d6e6" stroke="#3b4f6b" stroke-width="2"/><path d="M14 20v32M20 20v32M26 20v32M32 20v32M38 20v32" stroke="#3b4f6b" stroke-width="1.2" opacity=".6"/><rect x="48" y="33" width="24" height="6" fill="#6b7785"/><g fill="#7a8ca8" stroke="#3b4f6b" stroke-width="1.6"><ellipse cx="80" cy="22" rx="5" ry="13"/><ellipse cx="80" cy="50" rx="5" ry="13"/></g><circle cx="78" cy="36" r="5" fill="#3b4f6b"/></svg>
+    <div><b>추진전동기</b><span class="o kr">국내 제작</span><small>전기로 프로펠러를 돌리는 최종 동력</small></div>
+   </div>
+  </div>
+ </div>
+</div></header>
+
+<style>
+nav.rail{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.rail .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:thin}
+nav.rail a{flex:none;font-size:14.5px;color:var(--muted);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+nav.rail a:hover,nav.rail a:focus-visible{background:var(--teal-l);color:var(--teal);outline:none}
+nav.rail a.arc{color:var(--teal);font-weight:600}
+section{padding:46px 0 10px}
+.num{font-family:var(--f-mono);font-size:13px;color:var(--teal);letter-spacing:.06em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.25;margin:4px 0 8px;letter-spacing:-.01em}
+.lead{font-size:16.5px;color:var(--muted);max-width:70ch;margin:0 0 20px}
+h3{font-size:18px;margin:26px 0 10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:820px){.g3,.g2{grid-template-columns:1fr}}
+ul.t{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap;vertical-align:1px}
+.c-up{background:var(--teal-l);color:var(--up)}.c-eq{background:#eef0f3;color:var(--eq)}.c-dn{background:var(--dn-l);color:var(--dn)}.c-gold{background:var(--gold-l);color:#8a6416}
+.src{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600;background:var(--soft);white-space:nowrap}
+.tw{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tw.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.4em}.stack td::before{content:attr(data-l);float:inline-start;width:7.6em;margin-inline-start:-8em;color:var(--muted);font-size:12px}.stack td:empty{display:none}}
+</style>
+<nav class="rail" aria-label="섹션"><div class="wrap">
+ <a href="#glance">한눈에 보기</a><a href="#design">평가 설계</a><a href="#results">8개국 결과</a><a href="#contrast">국가 vs 체계</a><a href="#cycle">선순환체계</a><a href="#policy">정책 제안</a><a href="#limits">한계와 조건</a><a href="#refs">자료</a><a class="arc" href="archive/index.html">자료 아카이브 ↗</a>
+</div></nav>
+
+<main>
+<section id="glance"><div class="wrap">
+ <div class="num">01 · 한눈에 보기</div>
+ <h2>가격·이행·리튬은 선도, 기술수준·공동개발·소재는 추격</h2>
+ <p class="lead">강점은 국내에서 먼저 운용·획득한 결과가 수출과 이행 실적으로 이어진 지표에, 약점은 국내 획득만으로는 채워지지 않는 체계 통합 기술·국제 공동개발·소재 지표에 몰립니다. 종합 순위와 총점은 내지 않고 지표별 우위·대등·열위와 그 이유만 제시합니다.</p>
+ <div class="g3">
+  <div class="card"><span class="chip c-up">강점</span>
+   <ul class="t" style="margin-top:10px">
+    <li><b>3-3-1 해외 진출</b> 재래식 잠수함 인도 TIV 443, 프랑스 다음 2위</li>
+    <li><b>4-2-3 절충교역</b> 현지건조 인도율 1위(3.38, 보정)</li>
+    <li><b>S1 수중 지속</b> 재래식 중 유일한 리튬+AIP 단계(전력화 전)</li>
+    <li><b>S2 안전 검증</b> 주전지 시험 항목 공개 범위 최대</li>
+   </ul></div>
+  <div class="card"><span class="chip c-eq">중간</span>
+   <ul class="t" style="margin-top:10px">
+    <li><b>1-2-2 기술의존도</b> 디젤 엔진만 독일 기종(4점)</li>
+    <li><b>2-2-1 국산화율</b> 4개 핵심 구성품 국내 공급(4/4, 함 약 80%)</li>
+    <li><b>2-3-2 생산 연속성</b> 국내 물량은 있으나 수출 수주잔량 없음(4점)</li>
+    <li><b>3-1-2 가격 경쟁력</b> 국내 단가 1위, 수출 포함 3위(4.61)</li>
+   </ul></div>
+  <div class="card"><span class="chip c-dn">약점</span>
+   <ul class="t" style="margin-top:10px">
+    <li><b>1-1-2 기술성숙도</b> KRIT 잠수함체계 86, 조사 6개국 중 최하(3회 연속 상승)</li>
+    <li><b>4-2-2 기술 동맹</b> 다국 차세대 공동개발 없음(4점)</li>
+    <li><b>S3 소재 공급망</b> 천연흑연 중국 의존 92.9%(정부 공표 97.9%), 1점</li>
+   </ul></div>
+ </div>
+</div></section>
+
+<style>
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.lv div{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:12px 14px}
+.lv b{display:block;font-size:15px;margin-bottom:6px}.lv small{display:block;font-size:13px;color:var(--muted);line-height:1.55}
+.lv .sp{color:#8a6416;font-weight:600}
+@media(max-width:820px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.subs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.subs img{width:100%;height:170px;object-fit:cover;display:block}
+.subs figcaption{padding:10px 14px;font-size:13.5px}.subs figcaption small{display:block;color:var(--muted);font-size:12px}
+@media(max-width:820px){.subs{grid-template-columns:1fr}}
+</style>
+<section id="design"><div class="wrap">
+ <div class="num">02 · 평가 설계</div>
+ <h2>같은 기능을 하는 8개국 체계를 지표 11개로 비교</h2>
+ <p class="lead">과정에서 정한 방위산업 경쟁력 평가체계(LV1 4개 · LV2 18개 · LV3 60개)를 무기체계 단위에 적용했습니다. 원자료를 우선하되, 체계 단위로 쓸 수 없는 지표는 근거 문헌을 밝힌 5점 척도로 판정했습니다.</p>
+ <div class="lv">
+  <div><b>1. 국방과학기술력</b><small>1-1-2 기술성숙도 격차<br>1-2-2 기술의존도 집중<br><span class="sp">특화 S1 수중 지속·에너지 저장 단계</span></small></div>
+  <div><b>2. 산업생태계구성력</b><small>2-2-1 부품 국산화율<br>2-3-2 생산 연속성<br><span class="sp">특화 S2 주전지 안전 검증(선택)<br>특화 S3 셀 소재 공급망 자립도</span></small></div>
+  <div><b>3. 국제시장경쟁력</b><small>3-1-2 가격 경쟁력<br>3-3-1 해외 진출 성과</small></div>
+  <div><b>4. 국가정책지원력</b><small>4-2-2 기술 동맹·공동개발<br>4-2-3 절충교역 이행</small></div>
+ </div>
+ <p class="src">방식: 원자료 3개(1-1-2·2-2-1·3-3-1) · 합산 2개(3-1-2·4-2-3) · 5점 척도 3개(1-2-2·2-3-2·4-2-2). 미·영 핵추진잠수함은 같은 기능의 다른 해법으로 포함하고 보정 적용.</p>
+ <h3>비교 대상 대표 체계</h3>
+ <div class="subs">
+  <figure><img src="img/kss3-batch2.jpg" alt="KSS-III Batch-II 그래픽" loading="lazy"><figcaption><b>한국 · KSS-III Batch-II(장영실급)</b> 약 3,600t · 리튬+AIP<small>그래픽: 방위사업청</small></figcaption></figure>
+  <figure><img src="img/taigei.jpg" alt="일본 타이게이급 잠수함 SS-513" loading="lazy"><figcaption><b>일본 · 타이게이급</b> 3,000t · 리튬 탑재<small>사진: 해상자위대 타이게이 SS-513, CC BY 4.0</small></figcaption></figure>
+  <figure><img src="img/scorpene.jpg" alt="프랑스 Scorpène급 잠수함(인도 Kalvari)" loading="lazy"><figcaption><b>프랑스 · Scorpène Evolved(수출형)</b> 1,600~2,000t · 리튬 탑재<small>사진: 기본형 Scorpène(인도 Kalvari), GODL</small></figcaption></figure>
+ </div>
+ <p class="src">그 밖에 미국 버지니아급(핵추진, 7,900~10,200t), 중국 039계열·S26(2,800~3,600t), 북한 로미오급 등(약 1,500t, 대부분 미평가), 영국 아스튜트급(핵추진, 7,400t), 튀르키예 Reis급(214TN, 1,860t) → MILDEN(약 2,700t). 독일 Type 212CD(약 2,500t)는 참고 비교. 배수량은 각국 공표 대표치로 기준이 섞여 있음.</p>
+</div></section>
+
+<style>
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.pick button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pick button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 7.5em;gap:10px;align-items:center;font-size:14px}
+.bar .tr{height:16px;background:#e7eef0;border-radius:4px;position:relative;overflow:hidden}
+.bar .tr i{position:absolute;inset:0 auto 0 0;background:#8fb3bb;border-radius:4px}
+.bar.kr b{color:var(--teal)}.bar.kr .tr i{background:var(--teal)}
+.bar .v{font-family:var(--f-mono);font-size:13.5px;text-align:right}
+.bar.na .v{color:var(--muted);font-family:var(--f-body);font-size:13px}
+.ex{font-size:14.5px;margin:12px 0 0;max-width:80ch}
+#mx td.k,#mx th.k{background:var(--teal-l);font-weight:700;color:var(--teal)}
+#mx td{white-space:nowrap;font-family:var(--f-mono);font-size:13px}
+#mx td:first-child{font-family:var(--f-body);font-size:13.5px;white-space:normal;min-width:11em}
+</style>
+<section id="results"><div class="wrap">
+ <div class="num">03 · 8개국 결과</div>
+ <h2>지표를 고르면 나라별 위치가 보입니다</h2>
+ <div class="pick" id="pick" role="group" aria-label="지표 선택"></div>
+ <div class="card"><div class="bars" id="bars"></div><p class="ex" id="ex"></p></div>
+ <h3>전체 결과표</h3>
+ <div class="tw scroll"><table id="mx"><thead><tr><th>지표</th><th>방식</th><th class="k">한국</th><th>미국</th><th>중국</th><th>북한</th><th>영국</th><th>튀르키예</th><th>일본</th><th>프랑스</th></tr></thead><tbody></tbody></table></div>
+ <p class="src">1-1-2는 KRIT 잠수함체계 점수(미국=100), 3-3-1은 잠수함 인도 TIV(2010~2025). (하) = 확신도 낮음. 미·영은 핵추진 보정(2-2-1·3-3-1·S2 해당 없음, 3-1-2 할증 1.50). S1 한국 *는 전력화 전. 자료: KRIT(2024), SIPRI 무역등록부, UN Comtrade(2024), 방사청, CRS·GAO, 각국 해군·조선소 발표.</p>
+</div></section>
+
+<section id="contrast"><div class="wrap">
+ <div class="num">04 · 국가 단위 vs 체계 단위</div>
+ <h2>핵심 지표 7개 중 4개는 국가 단위와 다르게 나왔습니다</h2>
+ <p class="lead">같은 평가체계를 국가 단위로 적용한 2기 결과와 비교하면, 수출·절충교역은 잠수함이 국가 평균보다 강하고, 생산 연속성은 측정 기준(155mm 포탄 증산 vs 잠수함 라인·잔량)이 달라 위치가 바뀝니다. 국가 단위 평가만으로 무기체계 경쟁력을 설명하기는 어렵습니다.</p>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>지표</th><th>가중치(영역 내)</th><th>국가 단위 한국(2기 결과)</th><th>체계 단위 한국(본 평가)</th><th>대조</th></tr></thead>
+  <tbody>
+   <tr><td><b>1-1-2 기술성숙도</b></td><td>0.314</td><td>KRIT 종합 82, 일본과 공동 5위/8</td><td>86, 조사 6개국 중 최하</td><td><span class="chip c-eq">같음</span></td></tr>
+   <tr><td><b>1-2-2 기술의존도</b></td><td>–</td><td>자료 미확보</td><td>4(디젤만 독일)</td><td><span class="chip c-eq">보류</span></td></tr>
+   <tr><td><b>2-2-1 국산화율</b></td><td>0.346</td><td>77.2%(2021), 4위/7</td><td>4/4, 일본과 대등</td><td><span class="chip c-gold">다름</span></td></tr>
+   <tr><td><b>2-3-2 생산 연속성</b></td><td>0.362</td><td>공동 4위(중·일 최하위)</td><td>4(중·프 5)</td><td><span class="chip c-gold">다름</span></td></tr>
+   <tr><td><b>3-1-2 가격 경쟁력</b></td><td>0.203</td><td>3위/6(TIV 합산 기준)</td><td>4.61, 3위</td><td><span class="chip c-eq">같음</span></td></tr>
+   <tr><td><b>3-3-1 해외 진출</b></td><td>0.469</td><td>점유율 3.0%, 8개국 중 5위</td><td>잠수함 인도 TIV 2위</td><td><span class="chip c-gold">다름</span></td></tr>
+   <tr><td><b>4-2-2 기술 동맹</b></td><td>0.382</td><td>5위 · 로위 방위 네트워크 4위</td><td>4(미·영·프 열위)</td><td><span class="chip c-eq">같음</span></td></tr>
+   <tr><td><b>4-2-3 절충교역</b></td><td>0.174</td><td>4위</td><td>3.38, 1위(보정)</td><td><span class="chip c-gold">다름</span></td></tr>
+  </tbody></table></div>
+ <p class="src">국가 단위 결과는 기술혁신세미나1 2기 국가 단위 결과(2026.11~12, 대부분 2024 기준, 2차 자료)이며 순위·우열로만 비교. 가중치는 2·3기 AHP 영역 내 값(공통 LV1 0.501 · 0.220 · 0.169 · 0.110). SIPRI Top 100(2026.12) 한국 4개사 무기 매출 163억달러(+18%)의 성장 요인은 포병 수출·국내 납품으로, 국가 방산 성장과 잠수함 생산 연속성은 구분해서 봐야 함.</p>
+</div></section>
+
+<style>
+.cy{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}
+.cy figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.cy figure img{width:100%;height:auto;display:block}
+.cy figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.prop{display:grid;gap:10px}
+.prop div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 14px}
+.prop div.a{border-left:4px solid var(--teal)}.prop div.b{border-left:4px solid #3b4f6b}
+.prop b{font-size:15px}.prop small{display:block;font-size:13px;color:var(--muted);line-height:1.5;margin-top:2px}
+.prop .q{font-size:13px;color:var(--ink);margin-top:4px;display:block}
+@media(max-width:900px){.cy{grid-template-columns:1fr}}
+</style>
+<section id="cycle"><div class="wrap">
+ <div class="num">05 · 국방력–방위산업 선순환체계</div>
+ <h2>① 국방력 → 방위산업은 작동, ② 방위산업 → 국방력은 약함</h2>
+ <p class="lead">선순환은 국산 무기체계 운용이 방위산업 성장으로 이어지고(①), 그 성장이 다시 군 전력 증강으로 돌아오는(②) 관계입니다. 해군의 리튬전지 탑재 결정이 국산 전지·연료전지 산업과 수출 패키지를 만들고, 그 산업의 기술·공급망이 다음 함정의 수중 지속 능력과 전시 지속 생산을 좌우합니다.</p>
+ <div class="cy">
+  <figure><img src="img/fig5-1.jpg" alt="선순환 지표 체계 그림: ① 방향 지표 5개(국산화율·생산 연속성·가격·해외 진출·절충교역)와 제안 A1~A3, ② 방향 지표 5개(기술성숙도·기술의존도·기술 동맹·S1·S3)와 제안 B1~B3, 지표마다 한국의 우위·대등·열위 표시" width="1720" height="1546" loading="lazy"><figcaption>그림 5-1. 국방력–방위산업 선순환 지표 체계(최종보고서). S2는 리튬 탑재국만 판정하는 선택 지표라 제외.</figcaption></figure>
+  <div>
+   <p style="margin:0 0 12px">① 방향은 국산 운용이 수출·이행으로 이어지지만 수출이 일회성(구매국 인니 1곳)이고 후속 물량이 없어 생산 연속성으로 이어지지 못합니다. ② 방향은 약점이 몰려 있고, 특히 소재(S3)가 리튬전지가 높인 수중 지속(S1)을 전시 지속 생산 측면에서 다시 제약합니다. 끊기기 쉬운 구간을 재는 지표 6개를 제안합니다.</p>
+   <div class="prop">
+    <div class="a"><b>A1 운용실적 수출 전환율</b><small>국내 운용 실적이 실제 수출로 바뀌는 속도</small><span class="q">국내 전력화 후 10년 안에 체결·발효된 수출 척수 ÷ 같은 기간 국내 전력화 척수</span></div>
+    <div class="a"><b>A2 국내 획득물량 예측성</b><small>국내 물량이 생산 기반을 예측 가능하게 유지하는가</small><span class="q">향후 5년 확정 계약 물량 ÷ 중기계획 반영 물량</span></div>
+    <div class="a"><b>A3 후속지원 매출 비중</b><small>수출 이후 후속지원이 산업 매출로 이어지는가</small><span class="q">후속군수지원(MRO·부품·교육) 계약액 ÷ 수출 계약 총액</span></div>
+    <div class="b"><b>B1 방산 수익 R&amp;D 재투자율</b><small>수출·양산 수익이 차세대 기술로 재투자되는가</small><span class="q">방산 부문 자체 R&amp;D 투자액 ÷ 방산 부문 매출(3년 평균)</span></div>
+    <div class="b"><b>B2 핵심 소재 비축 일수</b><small>소재 의존이 전시 생산을 얼마나 버틸 수 있는가</small><span class="q">흑연·리튬 공공·민간 비축량 ÷ 월평균 소요량 × 30</span></div>
+    <div class="b"><b>B3 국산 구성품 탑재 주기</b><small>국산 구성품이 자국 함정에 탑재되기까지 걸리는 시간</small><span class="q">개발 완료(TRA)부터 진수·탑재까지 — 리튬전지 2018.11 → 2025.10, 약 7년</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.pol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.pol div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.pol .n{font-family:var(--f-mono);font-size:13px;color:var(--teal)}
+.pol b{font-size:15.5px;line-height:1.45}
+.pol small{font-size:13px;color:var(--muted);line-height:1.5}
+.pol .to{font-size:12.5px;color:#8a6416;font-weight:600}
+</style>
+<section id="policy"><div class="wrap">
+ <div class="num">06 · 정책 제안과 평가체계 개선</div>
+ <h2>약한 고리를 메우는 정책 제안 7가지</h2>
+ <div class="pol">
+  <div><span class="n">①</span><b>셀 소재(흑연·리튬)를 방산 비축·대체 조달 대상으로 지정하고, 주전지 소재 원산지를 국산화 산정에 반영</b><small>S3 = 1(천연흑연 중국 92.9%, 정부 97.9%) · 국가 단위 2-2-2 4위(희토류 79.8%) · 제안 B2</small><span class="to">방사청, 공급망·원자재 비축 소관 부처</span></div>
+  <div><span class="n">②</span><b>수출 후속물량을 생산 연속성과 시장 다변화의 공통 과제로 관리(캐나다·폴란드 등)</b><small>2-3-2 = 4(수출 잔량 없음) · 3-3-1 2위(구매국 1곳) · 국가 단위 3-4-3 6위 · 제안 A1</small><span class="to">방사청, 수출 지원 기관</span></div>
+  <div><span class="n">③</span><b>리튬+AIP와 전지 수명주기 지원을 수출 패키지 기본값으로</b><small>S1 = 4 · S2 = 4 · 독일 우선공급자 선정의 "군수지원·동맹 패키지" 해석 · 제안 A3</small><span class="to">체계업체, 방사청</span></div>
+  <div><span class="n">④</span><b>다국 공동개발 참여 기회 확보(페루 설계 공동개발 등)</b><small>4-2-2 = 4(미·영·프 열위) · 1-1-2 86</small><span class="to">방사청, 국방부</span></div>
+  <div><span class="n">⑤</span><b>디젤 엔진 제2 공급원 확보로 수출 허가 리스크 점검</b><small>1-2-2 = 4(디젤만 독일) · 국가 단위 4-4-2 수출 규제 대응 5위</small><span class="to">체계업체, 방사청</span></div>
+  <div><span class="n">⑥</span><b>수출금융·계약 안전장치 — 수주는 곧 발효가 아님</b><small>3-3-1(인니 2차 3척 2019 계약 미발효)</small><span class="to">수출금융 기관, 방사청</span></div>
+  <div><span class="n">⑦</span><b>주요 수출 무기체계에 체계 단위 보조 평가 병행</b><small>핵심 7개 중 4개 지표가 국가 단위와 다름</small><span class="to">국방기술진흥연구소(KRIT 수준조사), 평가체계 운영 주체</span></div>
+ </div>
+ <h3>평가체계 개선안</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>구분</th><th>대상</th><th>근거</th></tr></thead>
+  <tbody>
+   <tr><td><span class="chip c-up">추가</span></td><td>S1 수중 지속·에너지 저장 단계(1-1 LV3), S3 셀 소재 공급망 자립도(2-2 LV3)</td><td>강점(S1)·약점(S3)을 가장 크게 가름. 동력원 자립은 항공기·전차에도 공통 적용 가능</td></tr>
+   <tr><td><span class="chip c-up">추가(선택)</span></td><td>S2 주전지 안전 검증·인증 체계(2-1 LV3)</td><td>신기술 탑재 무기체계에 한해 선택 적용</td></tr>
+   <tr><td><span class="chip c-up">추가</span></td><td>선순환 지표 A1~A3 · B1~B3</td><td>수출 → 후속물량, 수익 → 재투자, 소재 → 전시 생산 구간 측정</td></tr>
+   <tr><td><span class="chip c-gold">분리</span></td><td>2-3-2 생산 연속성의 무기체계별 측정 기준</td><td>155mm 포탄 증산 기준은 지상 탄약에 한정 → 함정·항공기는 라인 가동·잔량·공급 기반</td></tr>
+   <tr><td><span class="chip c-gold">이동</span></td><td>3-3-1 국가 점유율 → 배경지표</td><td>체계 단위에서는 인도 실적(TIV)이 본지표</td></tr>
+   <tr><td><span class="chip c-eq">통합 검토</span></td><td>S3와 2-2-2 핵심 전략물자 해외 의존도</td><td>체계 단위는 S3, 국가 단위는 2-2-2로 역할 구분</td></tr>
+  </tbody></table></div>
+ <p class="src">적용 단위는 국가(정책 비교) → 무기체계(수출 경쟁 판단) → 기업(공급망·투자 판단)으로 나누고, 체계 단위 평가는 총점보다 우위·대등·열위 판정을 권합니다. 비교국은 독일(212CD)을 정식 비교국으로, 스웨덴(A26)·스페인(S-80)·인도(Scorpène 현지건조국) 추가 검토.</p>
+</div></section>
+
+<style>
+.rel{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:6px 0 8px;font-size:12.5px;font-weight:600;color:#fff}
+.rel span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+</style>
+<section id="limits"><div class="wrap">
+ <div class="num">07 · 한계와 판정이 바뀌는 조건</div>
+ <h2>판정은 조건과 함께 읽어야 합니다</h2>
+ <div class="card">
+  <b>자료 신뢰도 — 핵심 지표 8개 × 8개국 64칸</b>
+  <div class="rel" role="img" aria-label="상 24칸, 중 17칸, 하 12칸, 미평가·미조사 7칸, 해당 없음 4칸">
+   <span style="width:37.5%;background:#0e7c7b">상 24</span><span style="width:26.6%;background:#5aa9a5">중 17</span><span style="width:18.8%;background:#c8962a">하 12</span><span style="width:10.9%;background:#8a929c">7</span><span style="width:6.2%;background:#b9c1c8">4</span>
+  </div>
+  <div class="legend"><span><i style="background:#0e7c7b"></i>상(KRIT·SIPRI 등 공식 원자료)</span><span><i style="background:#5aa9a5"></i>중</span><span><i style="background:#c8962a"></i>하(9칸은 합산 지표 보정값)</span><span><i style="background:#8a929c"></i>미평가·미조사</span><span><i style="background:#b9c1c8"></i>해당 없음</span></div>
+ </div>
+ <h3>판정이 바뀌는 조건 — 한국 기준</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>지표</th><th>현재 판정</th><th>바뀌는 조건</th><th>예상 판정</th><th>성격</th></tr></thead>
+  <tbody>
+   <tr><td><b>1-2-2</b></td><td>4점(디젤만 독일)</td><td>KSS-III 디젤 국산 확인</td><td>5점, 미·영·일과 대등</td><td>자료</td></tr>
+   <tr><td><b>2-2-1</b></td><td>일본과 대등(4/4)</td><td>일본 전동기 해외 공급 확인</td><td>일본 3/4, 한국 우위</td><td>자료</td></tr>
+   <tr><td><b>2-3-2</b></td><td>미국과 대등(4점)</td><td>공급 기반 요건 제외</td><td>미국 5점, 한국 열위</td><td>척도</td></tr>
+   <tr><td><b>2-3-2</b></td><td>한국 4점</td><td>캐나다·폴란드 수주</td><td>한국 5점, 중·프와 대등</td><td>미래 사건</td></tr>
+   <tr><td><b>3-1-2</b></td><td>3위(1~3위 차 0.15)</td><td>±0.10 대등 기준 · TIV 합산 처리</td><td>순위 변동 가능</td><td>산식</td></tr>
+   <tr><td><b>3-3-1</b></td><td>일본 대비 우위</td><td>일본 함정 수출이 잠수함으로 확대</td><td>일본 상승 가능</td><td>미래 사건</td></tr>
+   <tr><td><b>4-2-2</b></td><td>4점</td><td>페루 설계 공동개발 건조·인도</td><td>5점, 미·영·프와 대등</td><td>미래 사건</td></tr>
+   <tr><td><b>S3</b></td><td>1점(중국 92.9%)</td><td>최대 단일국 기준 적용</td><td>영국과 대등(1·1)</td><td>산식</td></tr>
+  </tbody></table></div>
+ <p class="src">직접 설계한 5점 척도(1-2-2·2-3-2·4-2-2·S1~S3)는 평정자 1인 판정으로 평정자 간 일치도를 확인하지 못했습니다. S3에서 중국 5점은 "자국 생산"이라는 뜻이며 공급망 안보 우위를 뜻하지 않습니다. 북한은 공개자료로 체계 값을 확인할 수 없어 미평가를 유지했습니다.</p>
+</div></section>
+
+<style>
+.refs{columns:2 360px;column-gap:28px;font-size:13.5px;margin:0;padding-left:1.4em}
+.refs li{break-inside:avoid;margin-bottom:5px}
+.arcb{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;background:var(--hero);color:#fff;border-radius:14px;padding:20px 24px;margin-bottom:22px}
+.arcb p{margin:4px 0 0;color:#cfe6ea;font-size:14.5px}
+.arcb a{background:#7fd1c7;color:#0f2a33;font-weight:600;text-decoration:none;padding:11px 18px;border-radius:8px;white-space:nowrap}
+@media(max-width:600px){.arcb{grid-template-columns:1fr}}
+footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+<section id="refs"><div class="wrap">
+ <div class="num">08 · 자료</div>
+ <h2>근거와 작업 기록</h2>
+ <div class="arcb"><div><b style="font-size:17px">KSS-III 추진·에너지 체계 자료 아카이브</b><p>지표별 원자료·국가별 근거·출처 원문 링크, 발표 준비와 보고서 보완 과정을 모은 기록입니다.</p></div><a href="archive/index.html">아카이브 열기 ↗</a></div>
+ <h3>주요 참고문헌</h3>
+ <ol class="refs">
+  <li>국방기술진흥연구소(KRIT) (2024). 「2024 국가별 국방과학기술 수준조사서(요약본)」 (2018·2021 조사 비교 포함)</li>
+  <li>국방부 (2023). 「2022 국방백서」</li>
+  <li>방위사업청 (2018.11.7). 잠수함용 리튬전지 체계 TRA 합격 관련 보도자료</li>
+  <li>방위사업청 (2020.9.24). 잠수함 리튬전지 안전성 시험(화염·해수 침수) 관련 보도자료</li>
+  <li>방위사업청 (2023.12). 장보고-Ⅲ Batch-Ⅱ 3번함 건조 계약 관련 보도자료</li>
+  <li>방위사업청·해군 (2026.11.3). 장보고-Ⅲ Batch-Ⅱ 관련 보도자료(국산화 장비 70종)</li>
+  <li>방위사업청 (2025). 「2025 방위사업 통계연보」</li>
+  <li>관계부처 합동. 「공급망 안정화 기본계획」</li>
+  <li>SIPRI. Arms Transfers Database — Trade Registers (2026.11.1 조회)</li>
+  <li>SIPRI (2026.3). Trends in International Arms Transfers, 2025 (Fact Sheet)</li>
+  <li>SIPRI (2026.12). The SIPRI Top 100 Arms-producing and Military Services Companies, 2025</li>
+  <li>Lowy Institute (2026.11). Asia Power Index 2026</li>
+  <li>UN Comtrade (2024). 흑연·리튬 등 셀 소재 수입 통계</li>
+  <li>중국 상무부 공고 2023-39호(흑연 품목 수출 통제, 2023.12.1 시행)</li>
+  <li>DNV. Rules for Classification of Naval Vessels, Pt.6 Ch.2</li>
+  <li>U.S. Congressional Research Service. Navy Virginia-Class Submarine Program (RL32418)</li>
+  <li>U.S. GAO (2026.7). Weapon Systems Annual Assessment (GAO-26-108457)</li>
+  <li>U.S. Senate·House 증언(General Dynamics Electric Boat 2017.5.24; Huntington Ingalls Industries 2024.11.19)</li>
+  <li>U.S. Bureau of Industry and Security. Offsets in Defense Trade (제28차 보고서)</li>
+  <li>OECD·JRC (2008). Handbook on Constructing Composite Indicators</li>
+  <li>Bitzinger, R. A. (1994). 무기 생산 국제화 유형(면허생산·공동생산·공동개발) 연구</li>
+  <li>TKMS (2026.1.30). Type 212CD 자료; 캐나다 정부 CPSP 발표(2026.7)</li>
+  <li>산업연구원. i-KIET 산업경제이슈 제217호(캐나다 잠수함 사업)</li>
+  <li>기술혁신세미나1 2기 국가 단위 결과(2026.11~12) · 2·3기 AHP 가중치 통합 자료(2026.11.17)</li>
+ </ol>
+ <p class="src">최종보고서 참고문헌 33건 중 주요 자료. 전체 목록과 원문 링크는 아카이브의 출처 섹션에 있습니다.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">연세대학교 방위산업혁신공학과 3기 김주원 · 2026-2학기 기술혁신세미나1 최종보고서(2026.12.21 제출) 요약 · 공개자료만 사용, 업무상 취득 정보 미사용 · 그래픽·사진 출처는 각 그림 아래 표기 · 장비 그림은 이해를 돕는 단순 도식으로 실제 형상과 다릅니다.</div></footer>
+
+<script>
+{
+const C=['한국','미국','중국','북한','영국','튀르키예','일본','프랑스'];
+const D=[
+ {id:'112',n:'1-1-2 기술성숙도',m:'원자료',v:[86,100,92,null,94,null,90,93],t:['86','100','92','미조사','94','미조사','90','93'],max:100,ex:'KRIT 잠수함체계 점수(미국=100). 한국은 조사 6개국 중 최하이나 2018 → 2021 → 2024년 84 → 85 → 86으로 매번 오른 유일한 국가입니다.'},
+ {id:'122',n:'1-2-2 기술의존도',m:'5점',v:[4,5,4,null,5,1,5,4],t:['4','5','4(하)','미평가','5','1','5','4'],max:5,ex:'4개 핵심 구성품 중 해외 의존 개수로 판정. 한국·프랑스는 디젤 엔진만 독일 기종에 의존하는 같은 구조이고, 튀르키예는 독일 214급 면허생산입니다.'},
+ {id:'221',n:'2-2-1 국산화율',m:'원자료',v:[4,null,3.5,null,null,0.5,4,3],t:['4/4(함 80%)','해당 없음','3~4(하)','미평가','해당 없음','0~1','4/4','3/4'],max:4,ex:'4개 핵심 구성품 중 자국 기업이 공급하는 개수. 한·일 대등, 프랑스(디젤 독일)·튀르키예보다 우위. 금액 기준 국산화율에는 셀 소재(흑연·리튬) 원산지가 드러나지 않아 S3로 보완했습니다.'},
+ {id:'232',n:'2-3-2 생산 연속성',m:'5점',v:[4,4,5,null,4,4,4,5],t:['4','4','5','미평가','4','4','4','5'],max:5,ex:'생산라인 가동·수주잔량·공급 기반으로 판정. 한국은 국내 물량은 안정적이나 수출 수주잔량이 없어 4점이고, 캐나다·폴란드 수주가 변수입니다.'},
+ {id:'312',n:'3-1-2 가격 경쟁력',m:'합산',v:[4.61,3.76,4.71,null,4.12,3.94,4.76,4.27],t:['4.61','3.76','4.71','미평가','4.12','3.94','4.76','4.27'],max:5,ex:'배수량당 단가(국내 60% + 수출 40%). 국내 획득 단가만 보면 한국 1위, 수출 단가를 합치면 일본·중국 다음 3위이고 1~3위 차이는 0.15 이내입니다.'},
+ {id:'331',n:'3-3-1 해외 진출',m:'원자료',v:[443,null,120,0,null,0,0,2696],t:['443','해당 없음','120','0','해당 없음','0','0','2,696'],max:2696,ex:'잠수함 인도 TIV(2010~2025, SIPRI). 한국은 인니 3척(1척 현지건조)으로 프랑스 다음 2위. 인니 2차 3척은 미발효, 캐나다 CPSP는 예비 공급업체라 반영하지 않았습니다.'},
+ {id:'422',n:'4-2-2 기술 동맹',m:'5점',v:[4,5,3,1,5,3,1,5],t:['4','5','3','1(하)','5','3','1','5'],max:5,ex:'잠수함 분야 협력 단계. 한국은 면허생산 수혜국에서 독자 설계·현지건조 제공국으로 발전했으나 다국 차세대 공동개발은 없어 4점입니다.'},
+ {id:'423',n:'4-2-3 절충교역',m:'합산',v:[3.38,3.11,2.39,null,3.17,2.54,2.92,3.00],t:['3.38','3.11(하)','2.39(하)','미평가','3.17(하)','2.54(하)','2.92(하)','3.00'],max:5,ex:'현지건조 실적 60% + 산업협력 체크리스트 40%. 한국은 현지건조 인도율이 가장 높아 1위이며, 가중치를 50:50·70:30으로 바꿔도 1위를 유지합니다.'},
+ {id:'s1',n:'S1 수중 지속',m:'5점',v:[4,5,2,1,5,2,3,3],t:['4*','5','2','1','5','2','3','3'],max:5,ex:'1 납축 / 2 납축+AIP / 3 리튬 / 4 리튬+AIP / 5 핵추진. 한국은 재래식 중 유일한 리튬+AIP 단계입니다(1번함 2027년 말 인도 예정).'},
+ {id:'s2',n:'S2 안전 검증',m:'5점',v:[4,null,null,null,null,null,3,3],t:['4','해당 없음','해당 없음','해당 없음','해당 없음','해당 없음','3','3'],max:5,ex:'리튬 탑재국만 판정하는 선택 지표. 한국은 TRA 시험 항목과 전용 육상시험시설 검증을 공개했고, 일·프는 탑재·공급 사실만 공개했습니다.'},
+ {id:'s3',n:'S3 소재 공급망',m:'5점',v:[1,3,5,null,4,4,2,4],t:['1','3','5','미평가','4','4','2','4'],max:5,ex:'천연흑연 수입액 중 중국 비중(UN Comtrade 2024): 한국 92.9% · 일본 85.7 · 미국 66.4 · 프랑스 36.7 · 튀르키예 34.6 · 영국 22.7%. 중국 5점은 "자국 생산"이라는 뜻입니다.'}
+];
+const pick=document.getElementById('pick'),bars=document.getElementById('bars'),ex=document.getElementById('ex');
+function show(id){
+ const d=D.find(x=>x.id===id);
+ for(const b of pick.children)b.setAttribute('aria-pressed',b.dataset.id===id);
+ bars.innerHTML=C.map((c,i)=>{const v=d.v[i];const w=v==null?0:Math.max(2,v/d.max*100);
+  return `<div class="bar${i===0?' kr':''}${v==null?' na':''}"><b>${c}</b><div class="tr"><i style="width:${w}%"></i></div><span class="v">${d.t[i]}</span></div>`}).join('');
+ ex.textContent=d.ex;
+}
+pick.innerHTML=D.map(d=>`<button type="button" data-id="${d.id}" aria-pressed="false">${d.n}</button>`).join('');
+pick.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.id)});
+show('331');
+document.querySelector('#mx tbody').innerHTML=D.map(d=>`<tr><td>${d.n}</td><td>${d.m}</td>${d.t.map((t,i)=>`<td${i===0?' class="k"':''}>${t}</td>`).join('')}</tr>`).join('');
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+}
+</script>
+</body>
+</html>

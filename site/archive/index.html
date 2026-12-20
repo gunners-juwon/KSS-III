@@ -1,0 +1,1420 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+<title>KSS-III 추진·에너지 체계 아카이브</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@600;700&display=swap">
+<style>
+/* Layout: sticky section rail on top, single reading column of section blocks; data tables scroll in their own frames */
+:root{
+  --bg:#f5f7f8; --panel:#ffffff; --fg:#14232b; --muted:#56666f; --line:#d6dee2;
+  --accent:#0b6e7f; --accent-soft:#e1f0f2; --amber:#a5620a; --amber-soft:#fbefdc;
+  --ok:#1f7a45; --ok-soft:#e3f2e8; --warn:#9a5b00; --warn-soft:#fdf0d8; --na:#6b7680; --na-soft:#eceff1; --bad:#a3352b; --bad-soft:#f8e3e0;
+  --f-display:"Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e171c; --panel:#152229; --fg:#e3ecef; --muted:#9aaab2; --line:#28383f;
+  --accent:#56c2d2; --accent-soft:#163740; --amber:#e3a24a; --amber-soft:#3a2a12;
+  --ok:#6fcf97; --ok-soft:#173326; --warn:#f0b65a; --warn-soft:#3a2b10; --na:#9aa6ae; --na-soft:#223038; --bad:#ef8b80; --bad-soft:#3d1f1c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e171c; --panel:#152229; --fg:#e3ecef; --muted:#9aaab2; --line:#28383f;
+  --accent:#56c2d2; --accent-soft:#163740; --amber:#e3a24a; --amber-soft:#3a2a12;
+  --ok:#6fcf97; --ok-soft:#173326; --warn:#f0b65a; --warn-soft:#3a2b10; --na:#9aa6ae; --na-soft:#223038; --bad:#ef8b80; --bad-soft:#3d1f1c; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.65;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto}
+header.top{padding-block:28px 14px;display:grid;gap:8px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+h1{font-family:var(--f-display);font-size:clamp(26px,4vw,36px);line-height:1.25;margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:68ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.meta span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--panel);color:var(--muted)}
+nav.rail{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+nav.rail .in{max-width:1040px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+nav.rail a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-size:13.5px;padding:5px 10px;border-radius:6px;white-space:nowrap}
+nav.rail a:hover,nav.rail a:focus-visible{background:var(--accent-soft);color:var(--fg);outline:none}
+nav.rail a b{font-family:var(--f-mono);font-weight:500;color:var(--accent);margin-right:5px}
+section{padding-block:30px 6px;scroll-margin-top:60px;display:grid;gap:14px}
+section>h2{font-family:var(--f-display);font-size:23px;margin:0;display:flex;gap:10px;align-items:baseline;text-wrap:balance}
+section>h2 .k{font-family:var(--f-mono);font-size:13px;color:var(--accent);font-weight:500}
+h3{font-size:16.5px;margin:6px 0 0}
+p{margin:0;max-width:72ch}
+.note{font-size:13.5px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:grid;gap:8px;min-width:0}
+.card h3{margin:0}
+ul.tight{margin:0;padding-left:1.15em;display:grid;gap:4px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;color:var(--muted);font-weight:600;background:var(--accent-soft);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.c{white-space:nowrap;font-weight:600}
+.num{font-family:var(--f-mono)}
+.chip{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 7px;border-radius:999px;white-space:nowrap;vertical-align:1px}
+.ok{background:var(--ok-soft);color:var(--ok)} .part{background:var(--warn-soft);color:var(--warn)} .need{background:var(--bad-soft);color:var(--bad)} .na{background:var(--na-soft);color:var(--na)} .ref{background:var(--amber-soft);color:var(--amber)}
+.code{font-family:var(--f-mono);font-size:12.5px;color:var(--accent);font-weight:500}
+details.ind{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+details.ind>summary{cursor:pointer;list-style:none;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline}
+details.ind>summary::-webkit-details-marker{display:none}
+details.ind>summary::before{content:"+";font-family:var(--f-mono);color:var(--accent);width:1ch}
+details.ind[open]>summary::before{content:"−"}
+details.ind>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+details.ind .body{padding:0 16px 16px;display:grid;gap:10px}
+.kv{display:grid;grid-template-columns:7.5em 1fr;gap:4px 12px;font-size:14px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;min-width:0}
+.callout{border-left:3px solid var(--amber);background:var(--amber-soft);padding:10px 14px;border-radius:0 6px 6px 0;font-size:14px}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3em;gap:8px;align-items:center;font-size:13.5px}
+.bar .t{height:12px;background:var(--na-soft);border-radius:3px;position:relative;overflow:hidden}
+.bar .t i{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:3px}
+.bar.kr .t i{background:var(--amber)}
+.bar .v{font-family:var(--f-mono);text-align:right}
+table.mx td{font-size:12.5px;min-width:6.5em}
+table.mx td b.u{color:var(--ok)} table.mx td b.d{color:var(--bad)} table.mx td b.e{color:var(--muted)}
+footer{padding-block:34px 40px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:30px}
+@media (max-width:560px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;overflow-wrap:break-word}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow"><a href="../index.html" style="color:inherit">← KSS-III 잠수함 추진·에너지 체계 경쟁력(대표 페이지)</a> · 기술혁신세미나1 · 잠수함 분야</div>
+  <h1>KSS-III 추진·에너지 체계 경쟁력 평가 아카이브</h1>
+  <p class="lede">방위산업 경쟁력 평가체계를 구성 요소 단위로 적용하기 위해 모은 자료를 발표 장표 순서대로 묶었다. 평가 8개국을 기본으로 하고, 캐나다 수주전의 실제 경쟁국인 독일은 별도 장표(9개국 요약)용으로 함께 정리했다. 2026.12.21 제출한 최종보고서의 결과·선순환체계·정책 제안은 맨 위 ★3에 모았다.</p>
+  <div class="meta"><span>기준일 2026.10.24 (수출통제·절충교역 원문 대조, DNV 안전기준, 천연흑연 무역통계 반영)</span><span>2026.11.14 최종 발표 완료(최종발표본 19장 기준 반영)</span><span>2026.12.7 최종보고서 보완(2기 대조·SIPRI·로위, 보완본 21장)</span><span>2026.12.21 최종보고서 제출(선순환체계·정책 제안 반영)</span><span>공개자료만 사용</span><span>정부·기관 자료 우선</span></div>
+</header>
+</div>
+
+<nav class="rail" aria-label="섹션"><div class="in">
+  <a href="#report"><b>★3</b>최종보고서(12.21)</a>
+  <a href="#final"><b>★</b>최종 발표 결과</a>
+  <a href="#supp"><b>★2</b>보고서 보완(12.7)</a>
+  <a href="#overview"><b>A</b>개요</a>
+  <a href="#scope"><b>B</b>평가 대상</a>
+  <a href="#indicators"><b>C</b>공통 지표 8개</a>
+  <a href="#nuclear"><b>D</b>미·영 보정</a>
+  <a href="#national"><b>E</b>국가 단위 기준값</a>
+  <a href="#special"><b>F</b>특화 지표</a>
+  <a href="#canada"><b>G</b>캐나다 사례·제언</a>
+  <a href="#method"><b>H</b>방법론 근거</a>
+  <a href="#sources"><b>I</b>출처</a>
+  <a href="#todo"><b>J</b>남은 과제</a>
+  <a href="#eval"><b>K</b>지표별 평가점수</a>
+  <a href="#more"><b>L</b>추가 확보 자료</a>
+  <a href="#qa"><b>M</b>질의응답 대비</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="report">
+  <h2><span class="k">★3</span>최종보고서 제출 (2026.12.21)</h2>
+  <div class="callout">「기술혁신세미나1 최종 보고서 — 방위산업 경쟁력 평가체계의 무기체계 적용: KSS-III Batch-II 잠수함 추진·에너지 체계 8개국 비교 및 국방력–방위산업 선순환체계」(14쪽)를 제출했다. 구성은 Part 1 결과물 정리(1장 개요 · 2장 평가 설계 · 3장 평가 결과 · 4장 개선 방향 및 제한점)와 Part 2 해석과 제안(5장 국방력–방위산업 선순환체계 · 6장 개발, 적용 및 확산방안)이다. 12.7 보완본(★2)의 국가 단위 대조·신뢰도·판정 변경 조건을 3.5·4.4절에 넣었고, 선순환체계(5장)와 평가체계 개선·정책 제안(6장)은 보고서에서 새로 정리했다. 종합 순위와 총점은 내지 않고 지표별 우위·대등·열위와 그 이유만 제시한다.</div>
+
+  <h3>한눈에 — 한국의 위치</h3>
+  <div class="grid2">
+    <div class="card">
+      <h3><span class="chip ok">강점</span></h3>
+      <ul class="tight">
+        <li><b>3-3-1 해외 진출</b> 재래식 잠수함 인도 TIV 443, 프랑스 다음 2위</li>
+        <li><b>4-2-3 절충교역</b> 현지건조 인도율 1위(3.38, 보정)</li>
+        <li><b>S1 수중 지속</b> 재래식 중 유일한 리튬+AIP 단계(4점*, 전력화 전)</li>
+        <li><b>S2 안전 검증</b> 주전지 시험 항목 공개 범위 최대(4점)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><span class="chip part">중간</span></h3>
+      <ul class="tight">
+        <li><b>1-2-2 기술의존도</b> 디젤 엔진만 독일 기종(4점)</li>
+        <li><b>2-2-1 국산화율</b> 4개 핵심 구성품 국내 공급(4/4, 함 약 80%)</li>
+        <li><b>2-3-2 생산 연속성</b> 국내 물량은 있으나 수출 수주잔량 없음(4점)</li>
+        <li><b>3-1-2 가격 경쟁력</b> 국내 획득 단가 1위, 수출 포함 3위(4.61)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><span class="chip need">약점</span></h3>
+      <ul class="tight">
+        <li><b>1-1-2 기술성숙도</b> KRIT 잠수함체계 86, 조사 6개국 중 최하(3회 연속 상승)</li>
+        <li><b>4-2-2 기술 동맹</b> 다국 차세대 공동개발 없음(4점)</li>
+        <li><b>S3 소재 공급망</b> 천연흑연 중국 의존 92.9%(정부 공표 97.9%), 1점</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">한 줄 정리(보고서 3.4): "가격·이행·리튬은 선도, 기술수준·다국 공동개발·소재 공급망은 추격형". 강점은 국내에서 먼저 운용·획득한 결과가 수출과 이행 실적으로 이어진 지표이고, 약점은 체계 통합 기술·국제 공동개발·소재처럼 국내 획득만으로는 채워지지 않는 지표에 몰린다 — 5장 선순환 관점의 출발점.</p>
+
+  <h3>5장 국방력–방위산업 선순환체계</h3>
+  <p>선순환은 한국군의 국산 무기체계 운용이 방위산업의 성장으로 이어지고(<b>① 국방력 → 방위산업</b>), 방위산업의 성장이 다시 군 전력 증강으로 이어지는(<b>② 방위산업 → 국방력</b>) 관계로 정의했다. 잠수함 추진·에너지 체계에서는 해군의 리튬전지 탑재 결정이 국산 전지·연료전지 산업과 수출 패키지를 만들고, 그 산업의 기술·공급망이 다음 함정의 수중 지속 능력과 전시 지속 생산을 좌우한다.</p>
+  <figure style="margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px">
+    <img src="img/fig5-1.jpg" alt="그림 5-1. 국방력과 방위산업 사이 두 방향의 지표 체계: ① 국방력→방위산업 방향 지표 5개와 제안 A1~A3, ② 방위산업→국방력 방향 지표 5개와 제안 B1~B3, 한국의 우위·대등·열위 표시" style="width:100%;height:auto;display:block" loading="lazy">
+    <figcaption class="note" style="margin-top:8px">그림 5-1. KSS-III 추진·에너지 체계의 국방력–방위산업 선순환 지표 체계. ▲ 한국 우위 · = 중간·대등 · ▼ 한국 열위, 점선 칸은 보고서 제안 지표. S2(안전 검증)는 리튬 탑재국만 판정하는 선택 지표라 제외.</figcaption>
+  </figure>
+  <div class="tw"><table>
+    <thead><tr><th>방향</th><th>선정 지표와 선정 사유</th><th>강점</th><th>중간</th><th>약점</th></tr></thead>
+    <tbody>
+      <tr><td class="c">① 국방력 → 방위산업</td><td>2-2-1 해군의 국산 구성품 채택이 국내 공급망을 만듦(Batch-I 76% → Batch-II 약 80%) · 2-3-2 국내 물량이 생산라인·협력업체 유지 · 3-1-2 연속 건조로 낮춘 단가가 수출 가격 경쟁력 · 3-3-1 자국 운용 실적이 수출 신뢰 근거(209 운용 → 인니 수출) · 4-2-3 국내 건조 경험이 현지건조·기술이전 역량으로</td><td>3-3-1 인도 TIV 2위 · 4-2-3 현지건조 1위(3.38)</td><td>2-2-1 4/4 대등 · 2-3-2 4점 · 3-1-2 3위(국내 1위)</td><td>– (수출 잔량이 없어 2-3-2가 4점에 머묾)</td></tr>
+      <tr><td class="c">② 방위산업 → 국방력</td><td>1-1-2 산업 기술수준이 전력의 질을 결정 · 1-2-2 구성품 자립이 운용 자율성·수출 허가 리스크를 낮춤 · 4-2-2 공동개발 참여가 차세대 전력 확보 경로를 넓힘 · S1 국산 리튬전지·연료전지가 수중 작전 능력으로 직결 · S3 셀 소재 조달 안정성이 전시 지속 생산·정비 좌우</td><td>S1 리튬+AIP(4점*)</td><td>1-2-2 4점</td><td>1-1-2 86(조사국 최하) · 4-2-2 4점(미·영·프 열위) · S3 1점(최하)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">① 방향은 강점이 몰려 국산 운용이 수출·이행으로 이어지는 고리는 작동한다. 다만 수출이 일회성(구매국 인니 유일, 국가 단위 3-4-3 수출 다변화 6위/8)이고 후속 물량이 없어 생산 연속성으로 이어지지 못한다. ② 방향은 약점이 몰려 산업의 기술·공급망이 전력 증강으로 되돌아오는 고리가 약하고, 특히 소재(S3)가 리튬전지가 높인 수중 지속(S1)을 전시 지속 생산 측면에서 다시 제약한다. 담당 영역 밖 2기 원우 지표(3-4-3 수출 다변화, 3-1-3 납기 준수, 2-2-2 핵심 전략물자 해외 의존도)는 해석 보조로만 출처를 밝혀 썼다.</p>
+  <h3>측정되지 않는 구간 — 선순환 지표 6개 제안</h3>
+  <div class="tw"><table>
+    <thead><tr><th>방향</th><th>측정되지 않는 부분</th><th>제안 지표</th><th>산식(안)</th></tr></thead>
+    <tbody>
+      <tr><td class="c">①</td><td>국내 운용 실적이 실제 수출로 바뀌는 속도</td><td class="c">A1 운용실적 수출 전환율</td><td>국내 전력화 후 10년 안에 체결·발효된 수출 계약 척수 ÷ 같은 기간 국내 전력화 척수</td></tr>
+      <tr><td class="c">①</td><td>국내 물량이 생산 기반을 얼마나 예측 가능하게 유지하는가</td><td class="c">A2 국내 획득물량 예측성</td><td>향후 5년 확정 계약 물량 ÷ 중기계획 반영 물량(또는 확정 물량 기간, 년)</td></tr>
+      <tr><td class="c">①</td><td>수출 이후 후속지원이 산업 매출로 이어지는가</td><td class="c">A3 후속지원 매출 비중</td><td>수출 체계의 후속군수지원(MRO·부품·교육) 계약액 ÷ 수출 계약 총액</td></tr>
+      <tr><td class="c">②</td><td>수출·양산 수익이 차세대 기술로 재투자되는가</td><td class="c">B1 방산 수익 R&amp;D 재투자율</td><td>주계약업체 방산 부문 자체 R&amp;D 투자액 ÷ 방산 부문 매출(3년 평균)</td></tr>
+      <tr><td class="c">②</td><td>소재 의존이 전시 생산을 얼마나 버틸 수 있는가</td><td class="c">B2 핵심 소재 비축 일수</td><td>핵심 셀 소재(흑연·리튬) 공공·민간 비축량 ÷ 월평균 소요량 × 30</td></tr>
+      <tr><td class="c">②</td><td>국산 구성품이 자국 함정에 탑재되기까지 걸리는 시간</td><td class="c">B3 국산 구성품 탑재 주기</td><td>핵심 구성품 개발 완료(TRA 등)부터 자국 함정 진수·탑재까지 기간(리튬전지: 2018.11 TRA → 2025.10 1번함 진수, 약 7년)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">제안 지표 6개는 두 방향 사이에서 끊기기 쉬운 구간 — 수출 → 후속물량, 수익 → 재투자, 소재 → 전시 생산 — 을 채운다.</p>
+
+  <h3>6장 평가체계 개선 — 개발·적용</h3>
+  <div class="tw"><table>
+    <thead><tr><th>구분</th><th>대상</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td class="c">추가</td><td>S1 수중 지속·에너지 저장 단계(1-1 LV3), S3 셀 소재 공급망 자립도(2-2 LV3)</td><td>특화 지표가 강점(S1)·약점(S3)을 가장 크게 가름. 동력원 자립은 항공기·전차에도 공통 적용 가능</td></tr>
+      <tr><td class="c">추가(선택)</td><td>S2 주전지 안전 검증·인증 체계(2-1 LV3)</td><td>리튬 탑재국에만 판정 → 신기술 탑재 무기체계에 한해 선택 적용</td></tr>
+      <tr><td class="c">추가</td><td>A1~A3 · B1~B3 선순환 지표</td><td>수출 → 후속물량, 수익 → 재투자, 소재 → 전시 생산 구간 측정</td></tr>
+      <tr><td class="c">분리</td><td>2-3-2 생산 연속성의 무기체계별 측정 기준</td><td>155mm 포탄 증산 기준은 지상 탄약에 한정 → 함정·항공기는 라인 가동·잔량·공급 기반 기준</td></tr>
+      <tr><td class="c">이동</td><td>3-3-1 국가 점유율 → 배경지표</td><td>체계 단위에서는 인도 실적(TIV)이 본지표, 국가 점유율은 맥락 정보</td></tr>
+      <tr><td class="c">통합 검토</td><td>S3와 2-2-2 핵심 전략물자 해외 의존도</td><td>같은 소재 의존을 다른 단위로 측정 — 체계 단위는 S3, 국가 단위는 2-2-2</td></tr>
+    </tbody>
+  </table></div>
+  <details class="ind"><summary><b>지표 측정 보완 — 산식·출처·추정 방법</b><span class="note">8개 지표</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>지표</th><th>측정 한계(4장)</th><th>보완 방안</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1-1-2</td><td>체계 분야 점수만 있음, 미조사국 처리 규칙 없음</td><td>KRIT 구성품 분야 세분 요청, 미조사국은 "비교표 추정" 칸으로 분리 표기</td></tr>
+        <tr><td class="c">1-2-2</td><td>구성품 원산지가 2차 자료</td><td>구성품별 원산지 확인 절차(공시·조달 자료) 명시, 확신도 병기 의무화</td></tr>
+        <tr><td class="c">2-2-1</td><td>금액 기준·개수 기준 혼재, 소재 원산지 미반영</td><td>산정 기준 병기 의무화, 셀 소재 원산지를 국산화 산정 주석에 포함</td></tr>
+        <tr><td class="c">2-3-2</td><td>공급 기반(협력업체·인력) 미측정</td><td>협력업체 수 변화·단일 공급원 비중을 하위 요건으로 명시(GAO·CRS 같은 정부 기록 기준)</td></tr>
+        <tr><td class="c">3-1-2</td><td>배수량 정규화, 여러 줄 TIV 합산 규칙 없음</td><td>합산 규칙 명시, 현지건조·기술이전·군수지원 포함 여부를 계약별로 표기</td></tr>
+        <tr><td class="c">3-3-1</td><td>수주와 인도의 구분</td><td>계약 체결 · 발효 · 인도 3단계 표기, TIV는 인도분만</td></tr>
+        <tr><td class="c">4-2-3</td><td>이행률 비공개</td><td>현지건조 실적 대리값 유지 + 이행률 공개국 자료로 보정 범위 표시</td></tr>
+        <tr><td class="c">S3</td><td>자국 생산국이 구조적 1위</td><td>"비동맹 공급원 의존도" 기준을 민감도 대안으로 병기</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+  <div class="grid2">
+    <div class="card">
+      <h3>적용 단위 · 대상 국가</h3>
+      <ul class="tight">
+        <li><b>국가 → 무기체계 → 기업</b> 국가 단위는 정책 비교, 무기체계 단위는 수출 경쟁 판단, 기업 단위는 공급망·투자 판단. 체계종합(조선소)·전지·연료전지·전동기 업체로 나누면 B1·A3 측정 가능</li>
+        <li><b>대상 국가 확대</b> 독일(212CD)을 정식 비교국으로, 스웨덴(A26)·스페인(S-80)·인도(Scorpène 현지건조국) 추가 검토. 핵추진국은 별도 묶음</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>비교 방식</h3>
+      <ul class="tight">
+        <li>체계 단위 평가는 총점보다 <b>우위·대등·열위 판정</b>이 맞음 — 핵추진 보정·해당 없음·미평가 칸이 섞여 총점이 왜곡됨</li>
+        <li><b>전체 지표</b>(국가 종합 순위·평가체계 검증) · <b>일부 영역</b>(수출 정책 점검 → 3·4영역) · <b>특정 지표</b>(소재 공급망 → S3·2-2-2·2-3-1, 수주 협상 대비 → 3-1-2·4-2-3)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>6.3 정책 제안 7가지 — 근거 지표와 대상</h3>
+  <div class="tw"><table>
+    <thead><tr><th>정책 제안</th><th>근거 지표 · 결과</th><th>관련 기관(대상)</th></tr></thead>
+    <tbody>
+      <tr><td><b>①</b> 셀 소재(흑연·리튬)를 방산 비축·대체 조달 대상으로 지정하고, 주전지 소재 원산지를 국산화 산정에 반영</td><td>S3 = 1(천연흑연 중국 92.9%, 정부 97.9%) · 국가 단위 2-2-2 4위(희토류 79.8%) · <span class="code">제안 B2</span></td><td>방사청, 공급망·원자재 비축 소관 부처</td></tr>
+      <tr><td><b>②</b> 수출 후속물량을 생산 연속성과 시장 다변화의 공통 과제로 관리(캐나다·폴란드 등)</td><td>2-3-2 = 4(수출 잔량 없음) · 3-3-1 2위(구매국 1곳) · 국가 단위 3-4-3 6위 · <span class="code">제안 A1</span></td><td>방사청, 수출 지원 기관</td></tr>
+      <tr><td><b>③</b> 리튬+AIP와 전지 수명주기 지원을 수출 패키지 기본값으로</td><td>S1 = 4 · S2 = 4 · 독일 우선공급자 선정의 "군수지원·동맹 패키지" 해석 · <span class="code">제안 A3</span></td><td>체계업체, 방사청</td></tr>
+      <tr><td><b>④</b> 다국 공동개발 참여 기회 확보(페루 설계 공동개발 등)</td><td>4-2-2 = 4(미·영·프 열위) · 1-1-2 86</td><td>방사청, 국방부</td></tr>
+      <tr><td><b>⑤</b> 디젤 엔진 제2 공급원 확보로 수출 허가 리스크 점검</td><td>1-2-2 = 4(디젤만 독일) · 국가 단위 4-4-2 수출 규제 대응 5위</td><td>체계업체, 방사청</td></tr>
+      <tr><td><b>⑥</b> 수출금융·계약 안전장치(수주 ≠ 발효)</td><td>3-3-1(인니 2차 3척 미발효)</td><td>수출금융 기관, 방사청</td></tr>
+      <tr><td><b>⑦</b> 주요 수출 무기체계에 체계 단위 보조 평가 병행</td><td>핵심 7개 중 4개 지표가 국가 단위와 다름(표 3-3)</td><td>국기연(KRIT 수준조사), 평가체계 운영 주체</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tw"><table>
+    <thead><tr><th>확산 채널</th><th>전달 형식</th><th>전달 내용</th></tr></thead>
+    <tbody>
+      <tr><td class="c">국방기술진흥연구소(KRIT)</td><td>정책 보고서 · 수준조사 발전제언 의견</td><td>1-1-2 구성품 분야 세분, 체계 단위 보조 평가(⑦)</td></tr>
+      <tr><td class="c">방위사업청 정책 자문·간담회</td><td>요약 자료(1쪽 인포그래픽) + 근거 표</td><td>소재 비축(①), 수출 후속물량(②), 공동개발(④)</td></tr>
+      <tr><td class="c">학술대회·국방 정책 세미나</td><td>컨퍼런스 발표</td><td>국가 단위 vs 체계 단위 대조(3.5), 선순환 지표 체계(그림 5-1)</td></tr>
+      <tr><td class="c">과정 내 공유(2·3기, 다음 기수)</td><td>평가 결과 데이터 · 척도 설계서</td><td>5점 척도 기준표, 판정이 바뀌는 조건(표 4-1), 지표 개선안(6.1)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">전달 원칙: 공개자료만 쓰고, 정부 원문 확인값과 보도 기준값(⚠)을 구분해 표시하며, 종합 순위 대신 "판정과 그 조건"을 함께 전달한다.</p>
+
+  <details class="ind"><summary><b>보고서에서 확정·보강된 수치와 근거</b><span class="note">12.7 보완본 대비</span></summary><div class="body">
+    <ul class="tight">
+      <li><b>평가 대상 확정값</b> KSS-III Batch-II 3척 — 1·2번함 2025.10·2026.11 진수, 2027년 말·2028년 인도 예정, 3번함 2031년 인도 예정, 총사업비 약 3조 4,100억원(2016~2029), 3번함 계약 1조 1,019억원(방사청, 2023.12)</li>
+      <li><b>리튬전지 근거</b> 세계 2번째 잠수함 탑재(방사청) · 2016.7 공동개발 착수, 2018.11 TRA 합격 · 납축전지 대비 수명 2배 이상·최고속력 기동시간 3배(방사청 2018.11.7) · 화염 800℃·해수 침수 1시간 시험(방사청 2020.9.24)</li>
+      <li><b>3-1-2 산식</b> 척당 계약·예산 단가 ÷ 배수량, 미 조선 PPI로 2024년 달러 환산, 핵추진 할증 1.50, 종합 = 0.6 국내 + 0.4 수출, ±0.10 이내 대등</li>
+      <li><b>4-2-3 산식</b> A 현지건조 = (인도 + 4 × 평균 62%) ÷ (기한 도래 + 4) → 1 + 4 × 값, B 체크리스트 가중평균, 종합 = 0.6A + 0.4B(OECD-JRC 2008 참고) — 한국 A 4.33 · B 1.96</li>
+      <li><b>2-3-2 미국</b> 협력업체 약 1만 7,000곳 → 3,000곳, 버지니아급 건조율 연 1.13척(목표 2척, CRS RL32418; GAO-26-108457도 연 1척 페이스)</li>
+      <li><b>3-3-1</b> 인니 209/1400 3척(1척 현지건조) TIV 443, 인니 2차 3척(2019 계약) 미발효, 캐나다 CPSP(2026.7) 예비 공급업체, 페루 설계 공동개발 건조 전 — TIV 미반영</li>
+      <li><b>S3</b> UN Comtrade 2024 천연흑연 수입액 기준 중국 비중 한 92.9% · 일 85.7 · 미 66.4 · 프 36.7 · 튀 34.6 · 영 22.7%</li>
+      <li><b>기준연도 혼재</b> 2-2-1 국가 값 77.2%(방사청 2021) · 함정 방산물자 88.5%(2025 방위사업 통계연보, 2023 기준) · Batch-II 함 약 80%</li>
+    </ul>
+    <p class="note">참고문헌 33건(정부·기관 원문 우선, 2기 원우 발표는 2차 자료로 명시). 출처 목록 전체는 I 섹션과 보고서 참고문헌을 함께 본다.</p>
+  </div></details>
+</section>
+
+<section id="final">
+  <h2><span class="k">★</span>최종 발표 결과 (2026.11.14 발표 완료)</h2>
+  <div class="callout">2026.11.14. 「기술혁신세미나1」 3기 원우 최종 발표를 마쳤다. 발표에는 최종발표본(19장, 「KSS3 … 20261114」)을 수정 없이 그대로 사용했다. <b>이 섹션의 값이 최종 기준이다.</b> 아래 A~M은 준비 과정 기록(10/21~11/10)이어서, 특히 K 섹션은 일부 산식과 값이 최종과 다르다.</div>
+  <div class="grid2">
+    <div class="card">
+      <h3>평가 구성(최종)</h3>
+      <ul class="tight">
+        <li>담당 영역: 10대 무기체계 중 ⑤ 수상함·잠수함</li>
+        <li>평가 대상: KSS-III Batch-II(장영실급, 약 3,600t) <b>추진·에너지 체계</b>. 디젤발전기·AIP(연료전지)·주전지·추진전동기의 4개 핵심 구성품</li>
+        <li>특화 대상: 추진용 리튬이온 전지를 특화 지표 S1~S3로 별도 평가</li>
+        <li>비교: 한·미·중·북·영·튀·일·프 8개국. 독일(212CD)은 참고 장표(16장, 조교 확인 후 포함)</li>
+        <li>평가 방식: 공통 핵심 8개(원자료 3 · 합산 2 · 5점 3)와 특화 3개. 종합 순위와 총점은 내지 않았다</li>
+        <li>참고 장표: 17장 미 해군 잠수함 사업관리(GAO-26-108457). 2-3-2의 공급 기반 요건과 토론 Q3의 근거로 썼다</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>한 줄 결론과 강·약점</h3>
+      <ul class="tight">
+        <li><b>결론</b>: 가격·이행·리튬은 선도, 기술수준·소재 공급망은 추격형</li>
+        <li><b>강점(4)</b>: 3-3-1 잠수함 인도 TIV 443(프랑스 다음 2위), 4-2-3 현지건조 인도율 1위(3.38), S1 재래식 중 유일한 리튬+AIP, S2 시험 항목 공개 범위 최대</li>
+        <li><b>중간(4)</b>: 1-2-2 · 2-2-1 · 2-3-2 · 3-1-2</li>
+        <li><b>약점(3)</b>: 1-1-2 KRIT 86(조사국 중 최하위, 3회 연속 상승), 4-2-2 다국 차세대 공동개발 없음, S3 천연흑연 중국 92.9%(정부 공표 97.9%)</li>
+        <li><b>바뀔 조건</b>: 캐나다·폴란드·페루 수주, 디젤 면허 여부</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>평가 지표(LV3)</th><th>방식</th><th>한국</th><th>미국</th><th>중국</th><th>북한</th><th>영국</th><th>튀르키예</th><th>일본</th><th>프랑스</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1-1-2 기술성숙도 격차</td><td>원자료</td><td><b>86</b></td><td>100</td><td>92</td><td>미조사</td><td>94</td><td>미조사</td><td>90</td><td>93</td></tr>
+      <tr><td class="c">1-2-2 기술의존도 집중</td><td>5점</td><td><b>4</b></td><td>5</td><td>4(하)</td><td>미평가</td><td>5</td><td>1</td><td>5</td><td>4</td></tr>
+      <tr><td class="c">2-2-1 부품 국산화율</td><td>원자료</td><td><b>4/4(함 80%)</b></td><td>해당 없음</td><td>3~4(하)</td><td>미평가</td><td>해당 없음</td><td>0~1</td><td>4/4</td><td>3/4</td></tr>
+      <tr><td class="c">2-3-2 생산 연속성</td><td>5점</td><td><b>4</b></td><td>4</td><td>5</td><td>미평가</td><td>4</td><td>4</td><td>4</td><td>5</td></tr>
+      <tr><td class="c">3-1-2 가격 경쟁력</td><td>합산</td><td><b>4.61</b></td><td>3.76</td><td>4.71</td><td>미평가</td><td>4.12</td><td>3.94</td><td>4.76</td><td>4.27</td></tr>
+      <tr><td class="c">3-3-1 해외 진출 성과(TIV)</td><td>원자료</td><td><b>443</b></td><td>해당 없음</td><td>120</td><td>0</td><td>해당 없음</td><td>0</td><td>0</td><td>2,696</td></tr>
+      <tr><td class="c">4-2-2 기술 동맹·공동개발</td><td>5점</td><td><b>4</b></td><td>5</td><td>3</td><td>1(하)</td><td>5</td><td>3</td><td>1</td><td>5</td></tr>
+      <tr><td class="c">4-2-3 절충교역 이행</td><td>합산</td><td><b>3.38</b></td><td>3.11(하)</td><td>2.39(하)</td><td>미평가</td><td>3.17(하)</td><td>2.54(하)</td><td>2.92(하)</td><td>3.00</td></tr>
+      <tr><td class="c">(특화) S1 수중 지속·에너지</td><td>5점</td><td><b>4*</b></td><td>5</td><td>2</td><td>1</td><td>5</td><td>2</td><td>3</td><td>3</td></tr>
+      <tr><td class="c">(특화) S2 안전 검증</td><td>5점</td><td><b>4</b></td><td>해당 없음</td><td>해당 없음</td><td>해당 없음</td><td>해당 없음</td><td>해당 없음</td><td>3</td><td>3</td></tr>
+      <tr><td class="c">(특화) S3 소재 공급망</td><td>5점</td><td><b>1</b></td><td>3</td><td>5</td><td>미평가</td><td>4</td><td>4</td><td>2</td><td>4</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">최종발표본 5장 기준이다. S1 한국 *는 전력화 전을 뜻한다(1번함 2027년 말, 2번함 2028년 인도 예정). 미·영은 핵추진 보정을 적용했다(3-1-2 할증 1.50, 2-2-1·3-3-1·S2는 해당 없음, 4-2-3은 보정값). 독일 참고값은 1-1-2 91, 1-2-2 5, 2-2-1 4/4, 2-3-2 5(중), 3-3-1 6,519, 4-2-2 5, 4-2-3 4.01, S1 4, S3 4이며, 3-1-2는 미산출이다.</p>
+  <h3>K 섹션(10/21 v2)과 달라진 산식</h3>
+  <div class="tw"><table>
+    <thead><tr><th>지표</th><th>준비 단계(K 섹션)</th><th>최종 발표</th></tr></thead>
+    <tbody>
+      <tr><td class="code">1-2-2</td><td>핵심부품 4종(셀·모듈·BMS·체계통합) 수출통제 대상 비율(%)</td><td>4개 핵심 구성품의 해외 의존 개수에 따른 5점 척도. 한국은 디젤만 독일 기종이라 4점</td></tr>
+      <tr><td class="code">2-2-1</td><td>국산화율(%), 부품 100</td><td>한국은 함 단위 공표치 약 80%, 타국은 4개 구성품 중 자국 공급 개수(/4)</td></tr>
+      <tr><td class="code">2-3-2</td><td>최초 계획 대비 인도 지연(년)</td><td>5점 척도(라인 가동·수주잔량·공급 기반). 지연은 감점하지 않음. 미국은 공급 기반 축소로 4점</td></tr>
+      <tr><td class="code">4-2-2</td><td>한국 3(잠정)</td><td>한국 4(면허생산에서 독자 설계·수출 현지건조로 전환). 근거는 Bitzinger(1994) 유형화</td></tr>
+      <tr><td class="code">특화</td><td>소재 공급망 1개(천연흑연 중국 비중 95%)</td><td>S1 수중 지속·에너지, S2 안전 검증, S3 소재 공급망(UN Comtrade 2024 기준 92.9%)의 3개</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>종합 제언(19장)</h3>
+      <ul class="tight">
+        <li><b>산업·기업</b>: ① 디젤 엔진 제2 공급원 확보로 수출 허가 리스크 점검 ② 리튬+AIP와 전지 수명주기 지원을 수출 패키지 기본값으로 ③ 수출 수주잔량 확보</li>
+        <li><b>정책·제도</b>: ① 셀 소재(흑연·리튬)를 방산 비축·대체 조달 대상으로 ② 다국 공동개발 참여 기회 확보 ③ 수출금융·계약 안전장치(수주와 발효를 구분)</li>
+        <li><b>평가체계</b>: S1(1-1)·S3(2-2)를 LV3로 신설(항공기 엔진·전차 파워팩·드론 전지에도 적용 가능), 2-3-2에 공급 기반 요건 추가 검토</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>토론 질문(19장)</h3>
+      <ul class="tight">
+        <li>Q1 추진 동력원 자립(S1·엔진 자립)을 항공기·전차·잠수함의 공통 지표로 둘 수 있는가</li>
+        <li>Q2 셀은 국산, 소재는 특정국 의존인 구조를 금액 기준 국산화율만으로 평가해도 되는가</li>
+        <li>Q3 생산 연속성(2-3-2)을 수주잔량만으로 볼 것인가, 협력업체·인력 같은 공급 기반까지 함께 볼 것인가(미국 잠수함 사례, GAO 2026)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="supp">
+  <h2><span class="k">★2</span>최종보고서 보완 (2026.12.7)</h2>
+  <div class="callout">최종보고서(12.21 제출) 대비 보완. 2기 원우 최종발표(8명, 2026.11~12)의 국가 단위 결과와 외부 지표(SIPRI Top 100 2025, 로위 아시아 파워지수 2026)를 핵심 지표에 대응시켰다. 발표자료는 보완본(21장, 「KSS3 … 20261207_보완」)으로 갱신했고 16쪽(국가 단위 대조)·17쪽(신뢰도와 판정 변경 조건)을 새로 넣었다. 보완본에서는 독일 참고 장표가 18쪽, GAO 장표가 19쪽으로 밀렸다. 최종보고서 공지가 나오면 2기 최종발표 요약과 연계해 작성한다.</div>
+  <h3>핵심 지표 8개 — 국가 단위 대조</h3>
+  <div class="tw"><table>
+    <thead><tr><th>지표</th><th>가중치(영역 내)</th><th>국가 단위 한국(2기 결과)</th><th>본 평가 한국(체계 단위)</th><th>대조</th><th>출처</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1-1-2 기술성숙도 격차</td><td class="num">0.314</td><td>KRIT 종합 82, 일본과 공동 5위/8</td><td>86, 조사 6개국 중 최하(일본 90)</td><td><span class="chip ok">같음</span></td><td>2기 국가 단위 결과</td></tr>
+      <tr><td class="c">1-2-2 기술의존도 집중</td><td class="num">–</td><td>자료 미확보(1-2 영역 발표자료 미업로드)</td><td>4(디젤만 독일)</td><td><span class="chip na">보류</span></td><td>–</td></tr>
+      <tr><td class="c">2-2-1 부품 국산화율</td><td class="num">0.346</td><td>77.2%(방사청 2021), 4위/7</td><td>4/4, 일본과 대등</td><td><span class="chip need">다름</span></td><td>2기 국가 단위 결과 · 금액 vs 개수 기준</td></tr>
+      <tr><td class="c">2-3-2 생산 연속성</td><td class="num">0.362</td><td>공동 4위(미·영·프 1위, 중·일 최하위)</td><td>4(중·프 5)</td><td><span class="chip need">다름</span></td><td>2기 국가 단위 결과 · 155mm 증산 이행 vs 잠수함 라인·잔량</td></tr>
+      <tr><td class="c">3-1-2 가격 경쟁력</td><td class="num">0.203</td><td>3위/6(천궁 TIV 합산 기준, 미합산 6위)</td><td>4.61, 3위</td><td><span class="chip ok">같음</span></td><td>2기 국가 단위 결과 · 중국 우위 공통</td></tr>
+      <tr><td class="c">3-3-1 해외 진출 성과</td><td class="num">0.469</td><td>점유율 3.0%(9위, 2021~25), 5위/8</td><td>잠수함 인도 TIV 2위</td><td><span class="chip need">다름</span></td><td>2기 국가 단위 결과 · SIPRI 2026.3</td></tr>
+      <tr><td class="c">4-2-2 기술 동맹</td><td class="num">0.382</td><td>5위(일본 우위) · 로위 방위 네트워크 한국 4위(일본 3위)</td><td>4(미·영·프 열위)</td><td><span class="chip ok">같음</span></td><td>2기 국가 단위 결과 · Lowy 2026</td></tr>
+      <tr><td class="c">4-2-3 절충교역 이행</td><td class="num">0.174</td><td>4위(4-2 안 최저 가중치)</td><td>3.38, 1위(보정)</td><td><span class="chip need">다름</span></td><td>2기 국가 단위 결과</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">7개 중 3개 같은 방향, 4개 다름 → 국가 단위 평가만으로 체계 경쟁력을 설명하기 어렵다. 가중치는 2·3기 AHP 통합(조교 배포 2026.11.17), 공통 LV1 0.501·0.220·0.169·0.110(2기 일부 발표 자료는 LV1 0.320·0.270으로 달라 전체 가중치 인용 제외). 2기 결과는 2차 자료이고 추정 칸 순위는 ⚠. 표준점수가 아니라 순위·우열로만 비교한다.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>특화 지표·해석 보강용 국가 단위 결과</h3>
+      <ul class="tight">
+        <li><b>S3 ↔ 2-2-2</b>(2기 국가 단위 결과, 영역 내 0.403): 희토류 대중 의존 79.8%, 한국 4위/6 — 체계·국가 공통 약점. 중국 5점은 자국 생산이라는 뜻(공급망 안보 우위 아님)</li>
+        <li><b>S3 ↔ 2-3-1</b>(2기 국가 단위 결과): 수입의존도 50.4%, 6위/8. 공급국 집중도 제언은 S3 민감도(최대 단일국)와 같은 방향</li>
+        <li><b>S2 ↔ 2-1-3</b>(2기 국가 단위 결과, 0.407): 국가 단위 한국 값은 추정(하) — 잠수함 리튬전지는 TRA 시험 항목 공개. 단, S2는 공개 수준 지표</li>
+        <li><b>3-1-3 납기</b>(2기 국가 단위 결과): 한국 1위(초도 인도 평균 1.2년) vs 인니 잠수함 약 3년 지연</li>
+        <li><b>3-3-3</b>: 현지생산 비중 27%(최고) — 4-2-3 현지건조 1위와 같은 방향</li>
+        <li><b>3-4-3</b>(2기 국가 단위 결과): HHI 0.496, 폴란드 58% — 잠수함도 구매국 인니 한 곳</li>
+        <li><b>3-2-2·3-2-3</b>(2기 국가 단위 결과): MRO·ILS 한국 1위 ⚠ — 잠수함 4-2-3 B 1.96과 대비</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>외부 지표 (원문 확인)</h3>
+      <ul class="tight">
+        <li><b>SIPRI Top 100 2025</b>(2026.12): 한국 4개사 163억달러(+18%, 3년 연속 두 자릿수), Top 100의 2.1%(일본 2.3%). 한화그룹 20위 91.9억달러 — 성장 요인은 포병 수출(폴란드)·국내 납품, 잠수함 언급 없음. HD현대중공업 100위 밖</li>
+        <li>잠수함 건조사: GD 6위 365.6억달러(+5.8%, Columbia·Virginia 건조가 성장 요인) · CSSC 15위(+5.8%) · BAE 4위 · MHI 28위(+37%, 함정 포함, 호주 호위함 = 일본 첫 대형 방산 수출) · Naval Group 38위(+6.3%) · ThyssenKrupp 65위(무기 비중 6.7%)</li>
+        <li><b>로위 2026</b>(2026.11): 한국 종합 7위 31.0(△0.5) · 군사력 5위 32.5 · 회복력 9위 35.1 · 방위 네트워크 4위 38.1. 일본 종합 4위 38.6 · 방위 네트워크 3위 56.9. 회복력의 '자원 안보'에 희토류 공급 포함 → S3 방향 참고만(총점에 핵 억제 포함)</li>
+        <li>로위 군사력(한 5위·일 7위)은 기술 동맹과 성격이 달라 핵심 지표에 대응시키지 않음. 영·프·튀는 로위 평가 대상 밖</li>
+      </ul>
+    </div>
+  </div>
+  <h3>자료 신뢰도와 판정이 바뀌는 조건</h3>
+  <p class="note">핵심 8개 × 8개국 64칸: 상 24 · 중 17 · 하 12 · 미평가·미조사 7 · 해당 없음 4. 하 12칸 중 9칸은 합산 지표(3-1-2·4-2-3) 보정값. 북한은 공개자료로 체계 값을 확인할 수 없어 미평가 유지(2기 사례: 중앙값 대체 시 2-3-2 한국·북한 48.4점 동점).</p>
+  <div class="tw"><table>
+    <thead><tr><th>지표</th><th>현재 판정(한국 기준)</th><th>바뀌는 조건</th><th>바뀐 판정</th><th>성격</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1-2-2</td><td>4점(디젤만 독일)</td><td>KSS-III 디젤 국산 확인</td><td>5점, 미·영·일과 대등</td><td>자료</td></tr>
+      <tr><td class="c">2-2-1</td><td>일본과 대등(4/4)</td><td>일본 전동기 해외 공급 확인</td><td>일본 3/4, 한국 우위</td><td>자료</td></tr>
+      <tr><td class="c">2-3-2</td><td>미국과 대등(4점)</td><td>공급 기반 요건 제외</td><td>미국 5점, 한국 열위</td><td>척도</td></tr>
+      <tr><td class="c">2-3-2</td><td>한국 4점</td><td>캐나다·폴란드 수주</td><td>한국 5점, 중·프와 대등</td><td>미래 사건</td></tr>
+      <tr><td class="c">3-1-2</td><td>3위(1~3위 차 0.15)</td><td>±0.10 대등 기준 · 수출 대리값 TIV 여러 줄 합산 처리</td><td>순위 변동 가능 — 재확인 필요</td><td>산식</td></tr>
+      <tr><td class="c">3-3-1</td><td>일본 대비 우위</td><td>일본 함정 수출(호주 호위함)이 잠수함으로 확대</td><td>일본 상승 가능</td><td>미래 사건</td></tr>
+      <tr><td class="c">4-2-2</td><td>4점</td><td>페루 설계 공동개발 건조·인도</td><td>5점, 미·영·프와 대등</td><td>미래 사건</td></tr>
+      <tr><td class="c">S3</td><td>1점(중국 92.9%)</td><td>최대 단일국 기준 적용</td><td>영국과 대등(1·1)</td><td>산식</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">4-2-3은 가중치 50:50·70:30에서도 한국 1위 유지(영·미·프 순서만 변동). S1은 1번함 인도(2027년 말) 지연 시 * 표시 기간만 연장. 보완본 반영: 3-3-1 배경지표를 SIPRI Fact Sheet 2026.3(2021~25) 한국 3.0%(9위)·프랑스 9.8%·독일 5.7%로 갱신, 평가체계 제언에 "주요 수출 무기체계는 체계 단위 보조 평가 병행" 추가.</p>
+  <div class="callout">처리 결과(12.21): 이 대조와 신뢰도·판정 변경 조건은 최종보고서 3.5절(표 3-3)·4.4절(표 4-1)에 반영해 제출했다(★3). 3-1-2 여러 줄 TIV 합산 여부는 보고서 4.3절에 순위 변동 가능성(2기 사례: 한국 3위 ↔ 6위)으로 밝혔고, 1-2-2 국가 단위 대조는 자료 미확보로 "보류" 유지.</div>
+</section>
+
+<section id="overview">
+  <h2><span class="k">A</span>개요와 결정 사항</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>과제 요건 (조교 안내 10.12·10.14)</h3>
+      <ul class="tight">
+        <li>평가 단위는 무기체계의 구성 요소 1개, 국외 비교 요소 2~3종</li>
+        <li>공통 핵심지표 8개 전원 필수, 추가 지표 12개 중 선택, 특화 영역 제안</li>
+        <li>원자료 비교 우선, 자료가 없을 때만 5점 리커트 척도(이유·1·3·5점 기준·근거 문헌)</li>
+        <li>종합 순위·총점 없음, 지표별 우위(▲)·대등(=)·열위(▼)</li>
+        <li>발표 20분(15분+질의 5분), 템플릿 11장</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>지금까지 정한 것</h3>
+      <ul class="tight">
+        <li>대상: KSS-III Batch-II(장영실급) <b>추진용 리튬이온 전지</b> <span class="chip ok">확정(10/21)</span></li>
+        <li>비교: 평가 8개국 본 장표, 독일 포함 9개국은 별도 요약 장표</li>
+        <li>핵잠수함 보유국(미·영)은 2층 비교로 보정(D)</li>
+        <li>산업연구원(2022) 수치는 직접 인용하지 않고 방법론·경향 근거로만 사용(H)</li>
+        <li>캐나다 평가 가중치를 활용한 정책제언(G)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">리튬전지를 고른 이유: 잠수함 리튬전지 운용국은 일본·한국뿐이고 프랑스는 수출 계약 단계라 변별력이 크다. 운용 시점·공급사·셀 생산 기반 등 공개 원자료가 소나보다 많다(원자료 4~5개 vs 1~2개). KRIT 2024 한국 발전제언에 “에너지원 기술 고도화 필요”가 들어 있다.</div>
+</section>
+
+<section id="scope">
+  <h2><span class="k">B</span>평가 대상과 9개국 비교 체계</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>KSS-III Batch-II 개요</h3>
+      <dl class="kv">
+        <dt>건조</dt><dd>한화오션, 3척. 1번함 장영실함(SS-087): 2019 건조계약 → 2021 착공 → 2023 기공 → 2025.10.22. 진수 → 시험평가 후 2027년 말 인도(방사청·해군 공동보도자료 2025.10.22.). <b>2번함 서희함(SS-088)</b>: 2021 건조계약·착공 → 2024 기공 → <b>2026.11.3. 진수</b>(거제 옥포) → 시운전 후 <b>2028년 인도</b>(방사청·해군 공동보도자료 2026.11.3.)</dd>
+        <dt>제원</dt><dd>약 3,600톤급, 길이 약 89m</dd>
+        <dt>추진</dt><dd>디젤 + 연료전지 AIP + 리튬이온 전지(Batch-I은 납축전지)</dd>
+        <dt>전지</dt><dd>한화지상방산 주관, 삼성SDI 등 6개 업체 + 한국전기연구원 등 5개 기관 공동개발(2016.7.~). 2018.11. 기술성숙도평가(TRA) 합격. 화염 800℃·해수 침수 1시간 시험, 육상시험장 검증(방사청)</dd>
+        <dt>성능</dt><dd>납축전지 대비 수명 2배 이상, 최고속력 기동시간 3배(방사청 2018.11.7.). “세계에서 2번째로 리튬전지 탑재”(방사청 2023.12.22.). “리튬전지 탑재로 도산안창호급 대비 수중작전지속일수 향상”, 제원 비교표에 Batch-I “디젤/납축전지+AIP” → Batch-II “디젤/리튬전지+AIP”(공동보도자료 2025.10.22.). ‘잠항거리 160%’·‘최고속도 기동 3.3배’(블로그 등)는 원문 없음 → 정부 수치(3배) 사용</dd>
+        <dt>국산화</dt><dd>국산화 장비 <b>총 70종</b> — 도산안창호급 대비 리튬전지체계 등 12종 추가 국산화. 리튬전지는 다중 안전설계와 전용 육상시험시설 사전 검증을 거쳤다고 명시. 보조추진기·관통형 잠망경 탑재(공동보도자료 2026.11.3.)</dd>
+        <dt>사업비</dt><dd>Batch-II 약 3.41조 원(2016~2029), 3번함 계약 1조1,019억 원(방사청)</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>평가 범위</h3>
+      <ul class="tight">
+        <li>포함: 추진용 주전지(셀·모듈·BMS·전지실 통합)</li>
+        <li>제외: AIP 연료전지, 디젤발전기, 추진전동기. 같은 추진계통이지만 별도 구성 요소</li>
+        <li>MIL-STD-881F 하위 요소 수준으로 단위를 좁힘</li>
+      </ul>
+      <p class="note">소나는 대안 후보로 함께 수집했으나, 성능 비공개와 한국 제품의 해외 실적 부재로 5점 척도 비중이 커서 보조로 둔다.</p>
+    </div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>국가</th><th>추진용 리튬전지 비교 체계</th><th>운용 단계</th><th>전지 공급사</th><th>처리</th></tr></thead>
+    <tbody>
+      <tr><td class="c">한국</td><td>KSS-III Batch-II</td><td>2027년 말 인도 예정</td><td>삼성SDI(한)</td><td><span class="chip ok">평가 대상</span></td></tr>
+      <tr><td class="c">일본</td><td>소류급 11·12번함, 타이게이급</td><td>2020.3. 오류함 세계 최초 운용, 타이게이급 5척 취역</td><td>GS유아사(일), NCA 계열</td><td><span class="chip ok">비교</span></td></tr>
+      <tr><td class="c">프랑스</td><td>Scorpène Evolved Full LiB</td><td>2024.4. 인니 2척 계약, 2025 발효(프랑스 의회보고서 2026). “리튬 배터리 스코르펜”을 정부 보고서가 명시. 수출용 선적용</td><td>Saft(프), 2026.7. 차세대 공급사 선정</td><td><span class="chip ok">비교</span></td></tr>
+      <tr><td class="c">튀르키예</td><td>MILDEN(약 2,700톤)</td><td>2025.12. 건조 착수, 1번함 2032 인도 계획. 메탄올·PEM 연료전지 AIP + 리튬이온(국방부 관계자)</td><td>미공개(ASPILSAN 유력 후보)</td><td><span class="chip part">부분 비교</span></td></tr>
+      <tr><td class="c">중국</td><td>재래식 잠수함</td><td>리튬 전환 연구 보도, 탑재 미확인</td><td>미상</td><td><span class="chip part">5점 척도</span></td></tr>
+      <tr><td class="c">미국</td><td>해당 없음(전 함대 핵추진)</td><td>—</td><td>—</td><td><span class="chip ref">보정(D)</span></td></tr>
+      <tr><td class="c">영국</td><td>해당 없음(전 함대 핵추진)</td><td>—</td><td>—</td><td><span class="chip ref">보정(D)</span></td></tr>
+      <tr><td class="c">북한</td><td>해당 없음</td><td>로미오급·소형 잠수함정 70여 척(납축 재래식), SLBM 운용 잠수함은 개발 단계(2022 국방백서)</td><td>—</td><td><span class="chip na">해당 없음</span></td></tr>
+      <tr><td class="c">독일(참고)</td><td>Type 212CD / 212A 부분 리튬전지</td><td>TKMS 팩트시트: “Fitted for lithium ion battery technology”(탑재 대비). 2024년 리튬이온 전환은 보도. 초도함 인도 2029(노르웨이) → 운용 실적 없음. 212A 부분 탑재 실함 시연 2028</td><td>TKMS 자체 개발(2023.9. 완료), 셀 공급사 미공개(2023 보도는 Saft 협력)</td><td><span class="chip na">9개국 장표</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="indicators">
+  <h2><span class="k">C</span>공통 핵심지표 8개 — 리튬전지 적용</h2>
+  <p class="note">각 지표를 펼치면 평가체계 산식, 우리 적용 방식, 9개국 자료 현황, 근거가 보인다. 상태: <span class="chip ok">확보</span> <span class="chip part">부분</span> <span class="chip need">수집 필요</span> <span class="chip na">해당 없음·자료 없음</span></p>
+
+  <details class="ind" open>
+    <summary><span class="code">1-1-2</span><b>기술성숙도 격차 지수</b><span class="chip ok">원자료</span></summary>
+    <div class="body">
+      <dl class="kv"><dt>평가체계</dt><dd>전문가 패널 평가, 기준국(미국=100) 대비 상대점수</dd><dt>우리 적용</dt><dd>KRIT 2024 <b>잠수함체계</b> 분야 점수 + 리튬전지 운용·전력화 시점 병기</dd></dl>
+      <div class="bars" aria-label="KRIT 2024 잠수함체계 기술수준">
+        <div class="bar"><span>미국</span><span class="t"><i style="width:100%"></i></span><span class="v">100</span></div>
+        <div class="bar"><span>영국</span><span class="t"><i style="width:94%"></i></span><span class="v">94</span></div>
+        <div class="bar"><span>프랑스</span><span class="t"><i style="width:93%"></i></span><span class="v">93</span></div>
+        <div class="bar"><span>중국</span><span class="t"><i style="width:92%"></i></span><span class="v">92</span></div>
+        <div class="bar"><span>독일(참고)</span><span class="t"><i style="width:91%"></i></span><span class="v">91</span></div>
+        <div class="bar"><span>일본</span><span class="t"><i style="width:90%"></i></span><span class="v">90</span></div>
+        <div class="bar kr"><span>한국</span><span class="t"><i style="width:86%"></i></span><span class="v">86</span></div>
+      </div>
+      <p class="note">튀르키예·북한은 KRIT 조사대상(12개국) 아님 → 5점 척도·구간 추정. 한국은 ’18→’21→’24 84→85→86으로 매 조사 상승한 유일한 국가, 독일(93→91)·일본(91→90)은 하락. 출처: KRIT 「국가별 국방과학기술 수준조사서(요약본)」 2024, pp.140–143.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">1-2-2</span><b>기술의존도 집중 지수</b><span class="chip ok">원자료</span></summary>
+    <div class="body">
+      <dl class="kv"><dt>평가체계</dt><dd>ITAR/EL 의존 무기체계 비율(%)</dd><dt>우리 적용</dt><dd>셀·모듈·BMS 공급사의 국적과 수출통제 해당 여부로 직접 판정. 구성 요소 단위라 국가 단위보다 판단이 쉽다</dd></dl>
+      <ul class="tight">
+        <li>자국 기업이 셀을 만드는 나라: 한국(삼성SDI)·일본(GS유아사)·프랑스(Saft)</li>
+        <li>독일: TKMS 자체 리튬전지 체계(셀 공급사 미공개, 2023 보도는 Saft 협력). 212CD는 공식 팩트시트상 ‘리튬이온 탑재 대비(Fitted for)’, 2024년 채택은 보도. TKMS는 2026.4. 캐나다 E3 Lithium과 리튬 공급 협력 체결. 열폭주 우려로 납축을 오래 유지했던 나라가 전환 → 리튬전지가 재래식 잠수함 표준이 되는 흐름. 초도함 2029 인도로 운용 실적은 한·일보다 늦음</li>
+        <li>사례: 한국의 튀르키예 209급 현대화 참여 무산. 원천기술 보유국(독일 TKMS)이 IP를 이유로 제3국 개조·수출 승인에 배타적(KRIT 튀르키예 가이드북 2025)</li>
+        <li>사례: 중국 S26(Hangor) 독일 MTU 엔진 수출제한 → 중국산 엔진 대체</li>
+      </ul>
+      <div class="tw"><table>
+        <thead><tr><th>구성품</th><th>미국 (eCFR 2026.10.22. 현행)</th><th>한국 「전략물자수출입고시」(제2026-101호)</th><th>EU 이중용도 규정 2021/821(2026.9.21. 통합본) — 프랑스·독일</th></tr></thead>
+        <tbody>
+          <tr><td class="c">팩·BMS·체계통합</td><td>USML 제20류 (c): 군용 잠수함에 ‘특별히 설계된’ 부품 → ITAR. CCL 8A620.d 주석: “USML 제20류 물품용으로 특별히 설계된 추진계통은 XX(b)·(c)로 통제”</td><td>별표 3 ML9.a.1: 군용 전용 설계 함정의 구성품(군용물자, 방사청 허가)</td><td>규정 대상 아님. 부속서 I 일반주석 1: 군용 설계·개조 물품은 EU 공통군용물자목록(ML9)과 회원국 군용 목록으로 통제(국가 허가)</td></tr>
+          <tr><td class="c">셀</td><td>CCL 3A001.e.1.b(2차 셀 350Wh/kg 초과) / 3A991.j.2(이하). “배터리(팩)는 통제하지 않음” 주석</td><td>별표 2 3A001.e.1.b: <b>500Wh/kg 초과</b>. 이하 셀은 별표 2의2 상황허가(러시아·벨라루스)</td><td>부속서 I 3A001.e.1.b: <b>350Wh/kg 초과</b>(▼M7, 2025/2003 개정 반영 문안). “배터리(단셀 배터리 포함)는 통제하지 않음” 주석 — 미국과 동일</td></tr>
+          <tr><td class="c">AIP·전동기(범위 밖)</td><td>USML 제13류 (h)(1) 연료전지, 제20류 (b)(2) 0.75MW 초과 잠수함 전동기</td><td>ML9.b.4 잠수함용 AIP 명시, ML9.b.2 전동기(사양 동일)</td><td>8A002.j.3: 2kW 초과 연료전지 AIP 중 10kHz 이하 소음저감 장치 등을 갖춘 것(이중용도). 8A002.a.2 직류 추진기·전동기는 수심 1,000m 초과 잠수정용만</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="tight">
+        <li>22 CFR 120.41 ‘특별히 설계된’: 방산물자용 부품은 일단 해당(a)(2), 양산 중인 민수품과 같거나(b)(3)·군민 겸용으로 개발했거나(b)(4)·범용 개발(b)(5)이면 제외(개발 당시 문서로 입증). → 민수 셀은 EAR, 잠수함 전용 팩·BMS·체계통합은 ITAR. 1-2-2 ‘핵심부품 4종’ 구분이 수출통제 체계와 맞는다는 근거</li>
+        <li>재수출: 15 CFR 734.4 de minimis — 일반 25%(E:1·E:2행 10%), 600-시리즈 품목을 D:5(중·북 등)로 보낼 때는 0%. 한국 고시 제18조의3②(2026.9.1. 신설): 재수출 동의 요구 시 허가기관 협의</li>
+        <li>EU 규정(2021/821, 부속서 I은 바세나르 목록 기반): 셀 기준은 미·EU 350Wh/kg, 한국 별표 2는 500Wh/kg 초과(10/24 사용자 원문 확인: “‘2차셀’로 20 °C에서 ‘에너지밀도’가 500Wh/kg을 초과하는 것”). 따라서 350~500Wh/kg 셀은 미·EU에서는 목록 통제, 한국 별표 2에서는 비통제(차이의 원인은 미확인). KSS-III 셀이 350Wh/kg 이하라면 세 체계 모두 셀은 목록 통제 밖. 군용물자 통제는 회원국 권한, 무기금수 대상국의 군사 최종용도는 제4조①(b) 캐치올. EUR-Lex 통합본은 법적 효력 없는 문서화 도구라 인용 시 관보(OJ) 원문 병기</li>
+        <li>판정 변동 없음: 한·일·프 0%. KSS-III는 전지 단위에서 한국 방사청 수출허가(고시 제5조)만 필요하고 미국 재수출 승인은 불요. 조문 대조에 따른 해석이며 공식 분류는 미 정부 판정(CJ·CCATS)으로 정해짐</li>
+      </ul>
+      <p class="note">2기 국가 단위 값(한국 70% 등)은 ‘구조적 추정’이므로 참고만 한다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">2-2-1</span><b>부품 국산화율</b><span class="chip part">부분</span></summary>
+    <div class="body">
+      <dl class="kv"><dt>평가체계</dt><dd>정부·조달기관 공표 국산화율(산정기준 병기)</dd><dt>우리 적용</dt><dd>2기가 제안한 ‘핵심부품 리스트 기준’: 셀·양극재·음극재·BMS·팩별 국산 여부</dd></dl>
+      <ul class="tight">
+        <li>한국(방사청 원문): 함 단위 국산화율 장보고급 33.7% → 손원일급 38.6% → KSS-III Batch-I 76%(2021.8.) → Batch-II 약 80% 목표(2018.12.·2023.12.). 리튬전지는 “순수 국내 기술로 개발”. 방산물자 국산화율(방사청 통계연보 2025, 방진회 조사): 전체 89.6%, 함정 88.5%(2023). 함정은 2019년 76.0%에서 5년 연속 상승</li>
+        <li>산정식(무기체계 부품국산화개발 관리규정 제17조): 완성장비는 (총조달가격 − 외화총지출액)/총조달가격이며 외화는 <b>계약상대자와 1차 협력업체</b> 지출만 집계. 부품 단위 산식은 소재 외화까지 포함 → ‘함정 88.5%’와 ‘천연흑연 중국 97.9%’가 동시에 성립하는 이유. 전지는 부품 단위 산식으로 본다</li>
+        <li>KRIT: “전투체계, 소나체계, 유도무기, 선유도중어뢰, 자항기뢰, 기만기 등 주요 장비 국산화 성공”</li>
+        <li>Janes 산업역량 지수(5점): 함정 한국 4.00 · 독일 4.50 · 튀르키예 3.75 · 미국 5.00</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">2-3-2</span><b>생산 연속성 확보 능력</b><span class="chip part">재해석</span></summary>
+    <div class="body">
+      <dl class="kv"><dt>평가체계</dt><dd>155mm 포탄 증산 계획 달성률</dd><dt>우리 적용</dt><dd>잠수함에 맞지 않으므로 ‘탑재함 연간 건조·인도 실적(목표 대비)’과 ‘전지 제조사 셀 생산능력’으로 재해석</dd></dl>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>건조·인도 실적</th><th>상태</th></tr></thead>
+        <tbody>
+          <tr><td class="c">한국</td><td>Batch-II 3척: 선도함·2번함 2021.5.·12. 착공, 1번함 2025.10. 진수(2027년 말 인도), 2번함 서희함 2026.11.3. 진수(2028 인도), 3번함 2031 인도(방사청). Batch-I 3번함을 HD현대중공업이 건조 → 잠수함 조선소 2곳</td><td><span class="chip ok">확보</span></td></tr>
+          <tr><td class="c">일본</td><td>타이게이급 매년 3월 1척 취역(2022~2026 5척), 10척 계획</td><td><span class="chip ok">확보</span></td></tr>
+          <tr><td class="c">프랑스</td><td>인니 2척 현지건조(PT PAL)</td><td><span class="chip part">부분</span></td></tr>
+          <tr><td class="c">튀르키예</td><td>MILDEN 6척 계획, 2025.12. 건조 착수, 1번함 2032 인도 계획(ASFAT 2026.8.)</td><td><span class="chip part">부분</span></td></tr>
+          <tr><td class="c">중국</td><td>파키스탄 Hangor 8척(1번함 2026.4.30. 취역)</td><td><span class="chip part">부분</span></td></tr>
+          <tr><td class="c">미국(보정)</td><td>버지니아급 2024 건조율 연 1.15척, 목표 1.5 → 2030년대 초 2.3. 콜럼비아급 2024.11. 일정 기준선 위반(GAO-25-107569). 미 해군 「FY2027 건조계획」(2026.5.) 표 A1-3: 콜럼비아급 첫 인도 FY2029, 버지니아급 인도 FY2027~31 2·1·1·2·1척(연 1.4척, 같은 기간 조달은 연 2척). 계획서는 “건조 일정이 지나치게 낙관적이었다”고 자인. <b>10/24 갱신</b>: 콜럼비아 1번함 — 계약 인도(84개월 건조) 대비 12개월(해군 계획 2028.10., GAO 2025.6.) → 17개월(FY2026 예산서) → <b>“최소 18개월”(GAO-26-108457, 2026.7.)</b>, GAO는 최대 2029.3.까지 지연 가능 언급. 원인: 터빈발전기 2년 이상 지연, 작업 순서 어긋남·재작업. 첫 초계 임무(2030 말~2031) 일정에 여유가 거의 없고, 오하이오급 최대 5척 수명연장으로 대비(CRS R41129 원문 v283, 2025.12.4., 사용자 제공). 버지니아급 — 인도 24~36개월 지연 전망(해군 2024.4.), 건조율 2024년 말 연 1.13척(해군 증언, CRS RL32418) → 미국 값을 약 +1.3에서 +1.5년 이상(콜럼비아 1번함)으로 갱신</td><td><span class="chip ok">확보</span></td></tr>
+          <tr><td class="c">영국(보정)</td><td>아스튜트급 7척 중 5척 인도, 6번함 2024.10. 진수, 7번함 건조 중. 드레드노트급 2030년대 초 취역 계획. AUKUS로 SSN 최대 12척 확대(영 국방부 연차보고서 2024-25)</td><td><span class="chip ok">확보</span></td></tr>
+          <tr><td class="c">북한</td><td>—</td><td><span class="chip na">자료 없음</span></td></tr>
+          <tr><td class="c">독일(참고)</td><td>212CD 독일 6척(2021·2024.12.)·노르웨이 6척(2021·2026.1.). 노르웨이 2029~2035 인도, 캐나다에는 ‘2036년까지 4척’ 제안</td><td><span class="chip ok">확보</span></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">3-1-2</span><b>가격 경쟁력</b><span class="chip ok">합산(국내 60+수출 40, EPA·핵 할증 보정)</span></summary>
+    <div class="body">
+      <h4 style="margin:6px 0">10/24 최종 확정: 4차 개편(EPA·핵 할증) + 수출 결측은 대안 E2(국가 대리값)</h4>
+      <p class="note">사용자 결정(10/24): 수출 실적이 없는 미·영·프·튀는 각국의 전 무기 수출 가격 수준(SIPRI 거래등록부 계약액÷TIV, 2024$) × 환산계수 86.9로 수출 단가를 추정, 일본은 계약액 기재 거래가 1건뿐이라 평가국 평균. 설명용으로 국내 점수만의 순위를 별도 제시.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th class="num">국내(EPA·핵 할증)</th><th>수출 $M/천t(EPA)</th><th class="num">수출</th><th class="num">종합 60:40</th><th>한국 기준</th><th class="num">국내만 순위</th></tr></thead>
+        <tbody>
+          <tr><td class="c">일본</td><td class="num">4.92 (248)</td><td>평균</td><td class="num">4.51</td><td class="num"><b>4.76</b>(하)</td><td><b class="d">▼</b></td><td class="num">2</td></tr>
+          <tr><td class="c">중국</td><td class="num">4.52 (평균)</td><td>Hangor → 파키스탄 248</td><td class="num">5.00</td><td class="num"><b>4.71</b>(하)</td><td><b class="d">▼</b></td><td class="num">(4, 평균)</td></tr>
+          <tr><td class="c"><b>한국</b></td><td class="num"><b>5.00</b> (243)</td><td>209/1400 → 인니 328</td><td class="num">4.02</td><td class="num"><b>4.61 (3위)</b></td><td>–</td><td class="num"><b>1</b></td></tr>
+          <tr><td class="c">프랑스</td><td class="num">4.81 (382→255)</td><td>대리 4.64 × 86.9 = 403</td><td class="num">3.46</td><td class="num"><b>4.27</b>(하)</td><td><b class="u">▲</b></td><td class="num">3</td></tr>
+          <tr><td class="c">영국</td><td class="num">4.49 (417→278)</td><td>대리 4.44 × 86.9 = 386</td><td class="num">3.57</td><td class="num"><b>4.12</b>(하)</td><td><b class="u">▲</b></td><td class="num">5</td></tr>
+          <tr><td class="c">튀르키예</td><td class="num">3.81 (345)</td><td>대리 3.65 × 86.9 = 317</td><td class="num">4.12</td><td class="num"><b>3.94</b>(하)</td><td><b class="u">▲</b></td><td class="num">7</td></tr>
+          <tr><td class="c">미국</td><td class="num">4.07 (474→317)</td><td>대리 4.94 × 86.9 = 429</td><td class="num">3.31</td><td class="num"><b>3.76</b>(하)</td><td><b class="u">▲</b></td><td class="num">6</td></tr>
+          <tr><td class="c">북한</td><td colspan="6">미평가(자료 없음)</td></tr>
+          <tr><td class="c">독일(참고, 2차분)</td><td class="num">2.91 (509)</td><td>214TN → 튀르키예 345</td><td class="num">3.88</td><td class="num"><b>3.30</b>(하)</td><td><b class="u">▲</b></td><td class="num">(참고)</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">해석: 같은 잣대(EPA·핵 할증)의 국내 획득 단가는 한국이 1위. 종합은 수출 단가(328)가 중국(248)보다 높아 3위 — 일본·중국에 열위, 프랑스·영국·튀르키예·미국보다 우위. 국내만 순위의 중국은 단가 비공개로 평균값이라 순위에서 괄호 처리.</p>
+      <p class="note">11.8 재산출(영국): 아스튜트급 배수량을 7,800t에서 영국 정부 공표치 수중 7,400t(<a href="https://www.gov.uk/government/news/uks-most-powerful-submarine-joins-the-navy" target="_blank" rel="noopener">GOV.UK</a>)으로 바꿈 → 국내 396→417 $M/천t, 핵 보정 278, 국내 4.67→4.49, 종합 4.23→4.12. 중국 국내 평균대체값도 4.55→4.52, 종합 4.73→4.71로 연동. 한국 종합 3위·한국 기준 판정은 변동 없음. 아래 이전 개편안 표는 당시 값 그대로 둠.</p>
+      <h4 style="margin:14px 0 6px">4차 개편 상세(수출 결측 ‘해당 없음’ 처리 당시, 참고): EPA(조선 PPI)로 기준연도 통일 + 프랑스 수출 제외</h4>
+      <p class="note">3차 개편 대비 변경 두 가지. ① 기준연도 왜곡 보정: 계약·예산 연도가 2009~2026로 흩어져 있어, 계약연도 환율로 달러 환산한 뒤 미 노동통계국(BLS) 생산자물가지수 ‘Ship Building and Repairing’(NAICS 336611, 1985.12.=100)을 EPA 지수로 써 2024년 기준으로 통일. 연평균 2009 187.38 · 2011 194.96 · 2015 203.89 · 2019 210.86 · 2021 218.35 · 2023 242.57 · 2024 251.37 · 2025 257.52 · 2026(1~9월) 259.76(<a href="https://fred.stlouisfed.org/series/PCU336611336611">FRED</a>). 조선 PPI는 소비자물가보다 덜 올라(2011→2024: 조선 1.29배, 미 CPI 1.39배) 오래된 계약의 부풀림이 줄어듦. ② 프랑스 수출(2005 인도 스코르펜)은 20년 전 거래이고 프랑스도 자국 해군은 핵추진만 운용 → 미·영과 같이 수출 ‘해당 없음’.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>국내 $M/천t(EPA) → 핵 보정</th><th class="num">국내</th><th>수출 $M/천t(EPA)</th><th class="num">수출</th><th class="num">종합</th><th>한국 기준</th></tr></thead>
+        <tbody>
+          <tr><td class="c">프랑스</td><td>382 → 255</td><td class="num">4.81</td><td>해당 없음(핵추진 전용)</td><td class="num">–</td><td class="num"><b>4.81</b>(하)</td><td><b class="d">▼</b></td></tr>
+          <tr><td class="c">일본</td><td>248 (9번함 1,140억 엔, 재무성)</td><td class="num">4.92</td><td>실적 없음 → 평균</td><td class="num">4.51</td><td class="num"><b>4.76</b>(하)</td><td><b class="d">▼</b></td></tr>
+          <tr><td class="c">중국</td><td>비공개 → 평균</td><td class="num">4.55</td><td>Hangor → 파키스탄 248</td><td class="num">5.00</td><td class="num"><b>4.73</b>(하)</td><td><b class="d">▼</b></td></tr>
+          <tr><td class="c">영국</td><td>396 → 265</td><td class="num">4.67</td><td>해당 없음(핵추진 전용)</td><td class="num">–</td><td class="num"><b>4.67</b>(하)</td><td><b class="e">=</b></td></tr>
+          <tr><td class="c"><b>한국</b></td><td><b>243</b></td><td class="num"><b>5.00</b></td><td>209/1400 → 인니 328</td><td class="num">4.02</td><td class="num"><b>4.61</b> (5위)</td><td>–</td></tr>
+          <tr><td class="c">미국</td><td>474 → 317</td><td class="num">4.07</td><td>해당 없음(핵추진 전용)</td><td class="num">–</td><td class="num"><b>4.07</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">튀르키예</td><td>345</td><td class="num">3.81</td><td>대리값 3.65 × 86.9 = 317</td><td class="num">4.12</td><td class="num"><b>3.94</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">북한</td><td colspan="6">미평가(자료 없음)</td></tr>
+          <tr><td class="c">독일(참고)</td><td>2차분 4척 509 (1차분 762)</td><td class="num">2.91</td><td>214TN → 튀르키예 345</td><td class="num">3.88</td><td class="num"><b>3.30</b>(하)</td><td><b class="u">▲</b></td></tr>
+        </tbody>
+      </table></div>
+      <div class="tw"><table>
+        <thead><tr><th>민감도</th><th class="num">한</th><th class="num">미</th><th class="num">중</th><th class="num">영</th><th class="num">튀</th><th class="num">일</th><th class="num">프</th><th>한국 순위</th></tr></thead>
+        <tbody>
+          <tr><td><b>확정안: EPA, 할증 1.50</b></td><td class="num"><b>4.61</b></td><td class="num">4.07</td><td class="num">4.73</td><td class="num">4.67</td><td class="num">3.94</td><td class="num">4.76</td><td class="num">4.81</td><td><b>5위</b></td></tr>
+          <tr><td>자국 물가(원·엔 CPI, 유로 HICP, 영 CPI → 2024년 환율), 할증 1.60</td><td class="num">4.53</td><td class="num">4.07</td><td class="num">4.77</td><td class="num">5.00</td><td class="num">4.20</td><td class="num">4.60</td><td class="num">4.84</td><td>5위</td></tr>
+          <tr><td>계약연도 환율 → 미 CPI(이전 방식), 할증 1.48</td><td class="num">4.60</td><td class="num">4.08</td><td class="num">4.66</td><td class="num">4.37</td><td class="num">3.78</td><td class="num">4.74</td><td class="num">4.64</td><td>4위</td></tr>
+          <tr><td>EPA, 할증 없음</td><td class="num">4.61</td><td class="num">3.05</td><td class="num">4.38</td><td class="num">3.45</td><td class="num">3.94</td><td class="num">4.76</td><td class="num">3.54</td><td>2위</td></tr>
+          <tr><td>EPA, 할증 1.72</td><td class="num">4.40</td><td class="num">4.22</td><td class="num">4.69</td><td class="num">4.86</td><td class="num">3.79</td><td class="num">4.55</td><td class="num">5.00</td><td>5위</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">해석: 같은 잣대(EPA·핵 할증)로 본 국내 단가는 한국이 1위(243, 5.00). 종합 순위가 5위로 내려간 이유는 한국 수출 단가(328)가 중국(248)보다 높기 때문이며, 상위 5개국 차이는 0.20 이내. 수출이 ‘해당 없음’(미·영·프)이거나 평균 대체(일)인 나라는 수출 감점이 없어, 수출 실적이 있는 한국·중국·튀르키예와 비교할 때 구조적 한계가 남음 → 발표에서는 국내 점수(한국 1위)와 종합 점수(5위)를 함께 제시. 자국 물가 방식 지수: 유로 HICP(2025=100) 2009 71.22·2019 81.44·2021 83.75·2024 97.93(<a href="https://fred.stlouisfed.org/data/CP0000EZ19M086NEST">FRED/Eurostat</a>), 영국 CPI(2015=100) 2024 132.9(<a href="https://fred.stlouisfed.org/data/GBRCPIALLAINMEI.txt">FRED/OECD</a>), 한국 2024 +2.3%, 일본 2025 +3.2%(통계청·총무성 발표 기준, 원문 대조 필요). 2024년 평균환율 원 1,364·엔 151.4·유로 1.0824·파운드 1.2781.</p>
+      <h4 style="margin:10px 0 4px">10/24 추가 확보 · 독일 2차분 · 수출 결측 보정 대안</h4>
+      <p class="note"><b>독일 2차분(한국 Batch-II와 비교용)</b>: 2024.12.18. 연방하원 예산위원회 승인 추가 4척 기본 조달비 47억 € — 국방부 25백만 유로 이상 조달 승인안 기준(<a href="https://www.tagesspiegel.de/politik/im-wert-von-47-milliarden-euro-pistorius-will-vier-neue-u-boote-bestellen-12791348.html">Tagesspiegel·AFP</a>, <a href="https://suv.report/vier-weitere-u-212-cd-fuer-die-marine/">S&amp;V 2024.12.18.</a>), 변경 요구 최대 24.4억 €는 별도. 척당 11.75억 € × 1.0824 ÷ 2,500t(수상) = 509 $M/천t → 국내 2.91, 종합 3.30(1차분 기준 2.91). 1번함 2032·2번함 2034 인도 계획. 2차분도 한국(243)의 약 2.1배.<br><b>일본 원문 확인</b>: 재무성 「令和7年度防衛関係予算のポイント」(<a href="https://www.mof.go.jp/public_relations/finance/202504/202504d.html">2025.4.</a>) “たいげい型潜水艦の9番艦を建造（1隻：1,140億円）” → 보도 인용에서 정부 원문으로 격상.</p>
+      <div class="tw"><table>
+        <thead><tr><th>수출 결측 보정 대안</th><th class="num">한</th><th class="num">미</th><th class="num">중</th><th class="num">영</th><th class="num">튀</th><th class="num">일</th><th class="num">프</th><th>한국</th><th class="num">독(참고)</th></tr></thead>
+        <tbody>
+          <tr><td>A 현행: 핵추진 전용 해당 없음 · 일본 평균</td><td class="num">4.61</td><td class="num">4.07</td><td class="num">4.73</td><td class="num">4.67</td><td class="num">3.94</td><td class="num">4.76</td><td class="num">4.81</td><td>5위</td><td class="num">3.30</td></tr>
+          <tr><td>B 국내 점수만(수출은 별도 참고)</td><td class="num">5.00</td><td class="num">4.07</td><td class="num">4.55</td><td class="num">4.67</td><td class="num">3.82</td><td class="num">4.92</td><td class="num">4.81</td><td>1위</td><td class="num">2.91</td></tr>
+          <tr><td>C 결측 = 관측 최저 수출점수(4.02, 보수적)</td><td class="num">4.61</td><td class="num">4.05</td><td class="num">4.73</td><td class="num">4.41</td><td class="num">3.94</td><td class="num">4.56</td><td class="num">4.50</td><td>2위</td><td class="num">3.30</td></tr>
+          <tr><td>E2 결측 = 국가 대리값(미·영·프·튀), 일본 평균</td><td class="num">4.61</td><td class="num">3.76</td><td class="num">4.71</td><td class="num">4.12</td><td class="num">3.94</td><td class="num">4.76</td><td class="num">4.27</td><td>3위</td><td class="num">3.30</td></tr>
+          <tr><td>F 신뢰도 가중(실적 40 · 대리 20 · 없음 0)</td><td class="num">4.61</td><td class="num">4.07</td><td class="num">4.73</td><td class="num">4.67</td><td class="num">3.88</td><td class="num">4.92</td><td class="num">4.81</td><td>5위</td><td class="num">3.30</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">E2의 대리값 추정 수출 단가(EPA, $M/천t): 미 429 · 영 386 · 프 403 · 튀 317(계약액÷TIV × 환산계수 86.9). 일본은 계약액 기재 거래 1건(2.42)뿐이라 대리값을 쓰면 210으로 최저가 돼(대안 E: 일본 4.95, 한국 3위) 평균 유지. → 10/24 사용자 결정: E2 확정(위 최종 표).</p>
+      <h4 style="margin:14px 0 6px">10/24 3차 개편(이전안, 참고): 핵추진 할증 보정 + 미·영 수출 해당 없음 + 중국은 파키스탄 실적</h4>
+      <p class="note">2차 개편의 한계 세 가지를 보정. ① 국내 단가를 추진방식 그룹별로 따로 환산해 핵·재래식이 한 잣대가 아님 → 핵추진 단가를 할증 1.48(핵추진 그룹 평균 428 ÷ 재래식 그룹 평균 288 $M/천t)로 나눈 뒤 7개국을 한 기준(최저 한국 241)으로 환산. ② 미·영은 핵추진만 건조해 잠수함 수출이 구조적으로 불가(AUKUS 호주 이전은 가격 미공개·2030년대 인도) → 수출 ‘해당 없음’, 국내만 반영(3-3-1 등 시장 지표의 ‘시장 부재’ 처리와 같음). 프랑스는 재래식 스코르펜 수출 실적을 그대로 사용. ③ 중국 수출을 실제 인도가 시작된 파키스탄 Hangor 8척(2015, 40~50억 $ 추정 중간값 45억 $, 2,800t → 266 $M/천t)으로 변경. 태국 S26T(196)는 민감도로.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>국내 $M/천t → 보정</th><th class="num">국내 점수</th><th>수출</th><th class="num">수출 점수</th><th class="num">종합</th><th>한국 기준</th></tr></thead>
+        <tbody>
+          <tr><td class="c">중국</td><td>비공개</td><td class="num">4.42 (평균)</td><td>Hangor → 파키스탄 266</td><td class="num">5.00</td><td class="num"><b>4.65</b>(하)</td><td><b class="e">=</b></td></tr>
+          <tr><td class="c"><b>한국</b></td><td>241</td><td class="num">5.00</td><td>209/1400 → 인니 355</td><td class="num">4.00</td><td class="num"><b>4.60</b> (2위)</td><td>–</td></tr>
+          <tr><td class="c">일본</td><td>247</td><td class="num">4.90</td><td>실적 없음 → 평균</td><td class="num">3.94</td><td class="num"><b>4.52</b>(하)</td><td><b class="e">=</b></td></tr>
+          <tr><td class="c">영국</td><td>425 → 287 (핵)</td><td class="num">4.36</td><td>해당 없음(핵추진 전용)</td><td class="num">–</td><td class="num"><b>4.36</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">미국</td><td>465 → 314 (핵)</td><td class="num">4.07</td><td>해당 없음(핵추진 전용)</td><td class="num">–</td><td class="num"><b>4.07</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">프랑스</td><td>393 → 265 (핵)</td><td class="num">4.64</td><td>스코르펜 → 인도 583</td><td class="num">2.83</td><td class="num"><b>3.91</b></td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">튀르키예</td><td>377</td><td class="num">3.56</td><td>대리값 3.65 × 104.3 = 381</td><td class="num">3.80</td><td class="num"><b>3.65</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">북한</td><td colspan="6">미평가(자료 없음)</td></tr>
+          <tr><td class="c">독일(참고)</td><td>767</td><td class="num">2.26</td><td>214TN → 튀르키예 377</td><td class="num">3.82</td><td class="num"><b>2.88</b>(하)</td><td><b class="u">▲</b></td></tr>
+        </tbody>
+      </table></div>
+      <div class="tw"><table>
+        <thead><tr><th>민감도</th><th class="num">한</th><th class="num">미</th><th class="num">중</th><th class="num">영</th><th class="num">튀</th><th class="num">일</th><th class="num">프</th><th>한국 순위</th></tr></thead>
+        <tbody>
+          <tr><td><b>확정안(할증 1.48)</b></td><td class="num"><b>4.60</b></td><td class="num">4.07</td><td class="num">4.65</td><td class="num">4.36</td><td class="num">3.65</td><td class="num">4.52</td><td class="num">3.91</td><td><b>2위</b></td></tr>
+          <tr><td>할증 1.72(그룹 중앙값비 425÷247)</td><td class="num">4.47</td><td class="num">4.38</td><td class="num">4.70</td><td class="num">4.70</td><td class="num">3.57</td><td class="num">4.40</td><td class="num">4.13</td><td>3위</td></tr>
+          <tr><td>할증 없음(1.0)</td><td class="num">4.60</td><td class="num">3.07</td><td class="num">4.33</td><td class="num">3.27</td><td class="num">3.65</td><td class="num">4.52</td><td class="num">3.20</td><td>1위</td></tr>
+          <tr><td>미·영 수출 평균대체</td><td class="num">4.60</td><td class="num">4.02</td><td class="num">4.65</td><td class="num">4.19</td><td class="num">3.65</td><td class="num">4.52</td><td class="num">3.91</td><td>2위</td></tr>
+          <tr><td>중국 Hangor 50억 $(236)</td><td class="num">4.46</td><td class="num">4.07</td><td class="num">4.65</td><td class="num">4.36</td><td class="num">3.56</td><td class="num">4.45</td><td class="num">3.83</td><td>2위</td></tr>
+          <tr><td>중국 태국 S26T(196)</td><td class="num">4.28</td><td class="num">4.07</td><td class="num">4.65</td><td class="num">4.36</td><td class="num">3.42</td><td class="num">4.35</td><td class="num">3.72</td><td>4위</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">할증 근거와 한계: 1.48은 이 지표의 국내 단가 표본에서 나온 그룹 평균비. 외부 비교로 ASPI(Hellyer, <a href="https://www.aspistrategist.org.au/going-nuclear-would-us-submarines-be-a-cheaper-option/">2018.9.</a>)는 버지니아급(약 8,000t, 32.5억 $)과 Shortfin Barracuda(재래식 4,500~5,000t) 비교에서 톤당 단가가 건조국 생산 규모에 따라 역전될 수 있다고 봄 → 할증은 고정값이 아니므로 1.0~1.72 범위를 함께 제시. Hangor 금액은 FT 보도 인용(호위함 포함 여부 불명, 척당 2.5~3.25억 $ 하향 추정도 있음), 1번함 2026년 취역·나머지 3척 인도 마무리 단계(Quwa 2026.9.). 대리값 환산계수 104.3 = 한(99.7)·프(125.6)·중(87.5) 평균.</p>
+      <h4 style="margin:14px 0 6px">10/24 2차 개편(이전안, 참고): 국내·수출 모두 배수량당 단가 + 결측은 국가 대리값(없으면 평균)</h4>
+      <p class="note">1차 개편(아래)의 구조적 한계 두 가지를 보정. ① 수출 실적이 없는 나라(일·튀·영·미)는 수출 감점이 없고 중국은 중고 1건만 반영돼 유리 → 잠수함 수출이 없는 나라는 그 나라의 전 무기 수출 가격 수준(아래 ③ 국가 대리값)으로 수출 단가를 추정하고, 대리값도 없으면(일본, 거래 1건) 평가국 평균으로 대체(OECD-JRC 핸드북 2008 평균대체, 4-2-3 B 결측 처리와 같은 논리). ② 수출 $M/TIV는 연도별 명목가와 TIV 모델값(중고는 신품의 40%, 개조품 66%)이 섞여 동시대 비교가 안 됨 → 수출도 계약금액 ÷ 배수량(천t), 2024년 달러, 신조함만, 중국이 수중 배수량만 공개해 수출은 모두 수중 기준. 점수 = 1 + 4 × (최저값 ÷ 자국값), 60:40 합산, 대등 ±0.10.</p>
+      <div class="tw"><table>
+        <thead><tr><th>수출 거래(신조)</th><th>원자료(근거)</th><th class="num">$M/천t (2024$)</th><th class="num">수출 점수</th></tr></thead>
+        <tbody>
+          <tr><td>중 S26T → 태국 1척(2017)</td><td>135억 바트(무장·교육·정비 포함), 수중 2,600t — 태국 부총리 발표(<a href="https://www.bangkokpost.com/thailand/general/1200669/prawit-confirms-b13-5bn-sub-order">Bangkok Post</a>), 단일 출처(하), 미인도</td><td class="num">196</td><td class="num">5.00</td></tr>
+          <tr><td><b>한 209/1400 → 인니 3척(2011)</b></td><td>10.7억 $, 1,400t — 인니 국방부 대변인(<a href="https://www.thejakartapost.com/news/2011/12/22/ri-orders-3-submarines-worth-1b-regional-catch">Jakarta Post 2011.12.22.</a>), 1척 현지건조 포함</td><td class="num"><b>355</b></td><td class="num"><b>3.21</b></td></tr>
+          <tr><td>프 스코르펜 → 인도 6척(2005)</td><td>SIPRI TIV 1,797 × 1.8~2.5 $M/TIV 중간값 역산, 수중 1,775t, 전량 현지건조(하)</td><td class="num">583 (488~678)</td><td class="num">2.34</td></tr>
+          <tr><td>독 214TN → 튀르키예 6척(참고)</td><td>20.6억 €, 1,860t — 튀르키예 국내 단가와 같은 거래(이중 사용 주의)</td><td class="num">377</td><td class="num">3.08</td></tr>
+          <tr><td>(민감도) 중 Hangor → 파키스탄 8척(2015)</td><td>40~50억 $ 추정(FT 2015 인용), 2,800t</td><td class="num">236~295</td><td class="num">–</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th class="num">국내 점수</th><th class="num">수출 점수</th><th class="num">종합 60:40</th><th>한국 기준 판정</th></tr></thead>
+        <tbody>
+          <tr><td class="c"><b>한국</b></td><td class="num">5.00 (241)</td><td class="num">3.21 (355)</td><td class="num"><b>4.28</b> (3위)</td><td>–</td></tr>
+          <tr><td class="c">중국</td><td class="num">4.59 (평균대체)</td><td class="num">5.00 (196)</td><td class="num"><b>4.75</b>(하)</td><td><b class="d">▼</b></td></tr>
+          <tr><td class="c">일본</td><td class="num">4.91 (247)</td><td class="num">3.52 (평균대체)</td><td class="num"><b>4.35</b>(하)</td><td><b class="e">=</b></td></tr>
+          <tr><td class="c">영국</td><td class="num">4.70 (425, 핵)</td><td class="num">2.83 (대리 429)</td><td class="num"><b>3.95</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">미국</td><td class="num">4.38 (465, 핵)</td><td class="num">2.64 (대리 477)</td><td class="num"><b>3.69</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">프랑스</td><td class="num">5.00 (393, 핵)</td><td class="num">2.34 (583)</td><td class="num"><b>3.94</b></td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">튀르키예</td><td class="num">3.56 (377)</td><td class="num">3.22 (대리 353)</td><td class="num"><b>3.43</b>(하)</td><td><b class="u">▲</b></td></tr>
+          <tr><td class="c">북한</td><td colspan="4">미평가(자료 없음)</td></tr>
+          <tr><td class="c">독일(참고)</td><td class="num">2.26 (767)</td><td class="num">3.08 (377)</td><td class="num"><b>2.59</b>(하)</td><td><b class="u">▲</b></td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">독일 국내: 212CD 1차분 2척 약 28억 € (2021, 여당 예산 대변인 발표 인용, <a href="https://esut.de/2021/07/meldungen/28286/milliarden-euro-deutsche-marine/">ESUT</a>; 같은 기사에 정부 답변 12.7억 €, 부대비용 포함 31.9억 € 병기) ÷ 약 2,500t → 767 $M/천t. 2024.12. 추가 4척 47억 €(<a href="https://gcaptain.com/german-lawmakers-approve-e4-7-billion-order-for-submarines/">gCaptain</a>)는 계약변경 대비·운영비 포함 총액이라 민감도(509 → 종합 3.74). 1차분은 초도함·공동개발 분담 포함, 한국 값은 후속함 → 한국에 유리한 비교. 독일은 참고국이라 최저값 기준에 넣지 않음.</p>
+      <h4 style="margin:10px 0 4px">민감도 — 방안별 종합 점수</h4>
+      <div class="tw"><table>
+        <thead><tr><th>방안</th><th class="num">한국</th><th class="num">미</th><th class="num">중</th><th class="num">영</th><th class="num">튀</th><th class="num">일</th><th class="num">프</th><th>한국 순위</th><th class="num">독(참고)</th></tr></thead>
+        <tbody>
+          <tr><td>1차 개편(TIV, 단일값만)</td><td class="num">4.61</td><td class="num">4.38</td><td class="num">4.91</td><td class="num">4.70</td><td class="num">3.56</td><td class="num">4.91</td><td class="num">5.00</td><td>5위</td><td class="num">3.35</td></tr>
+          <tr><td>① 결측 평균대체만</td><td class="num">4.61</td><td class="num">4.48</td><td class="num">4.72</td><td class="num">4.68</td><td class="num">3.99</td><td class="num">4.80</td><td class="num">5.00</td><td>5위</td><td class="num">3.35</td></tr>
+          <tr><td>독일 수출가(2.0)를 기준값에 포함</td><td class="num">4.52</td><td class="num">4.38</td><td class="num">4.64</td><td class="num">4.70</td><td class="num">3.56</td><td class="num">4.91</td><td class="num">4.89</td><td>5위</td><td class="num">3.35</td></tr>
+          <tr><td>② $M/천t만</td><td class="num">4.28</td><td class="num">4.38</td><td class="num">5.00</td><td class="num">4.70</td><td class="num">3.56</td><td class="num">4.91</td><td class="num">3.94</td><td>5위</td><td class="num">2.59</td></tr>
+          <tr><td>①+② (결측 모두 평균)</td><td class="num">4.28</td><td class="num">4.03</td><td class="num">4.75</td><td class="num">4.23</td><td class="num">3.54</td><td class="num">4.35</td><td class="num">3.94</td><td>3위</td><td class="num">2.59</td></tr>
+          <tr><td>①+②, 중국 Hangor</td><td class="num">4.60</td><td class="num">4.20</td><td class="num">4.75</td><td class="num">4.40</td><td class="num">3.71</td><td class="num">4.52</td><td class="num">4.13</td><td>2위</td><td class="num">2.88</td></tr>
+          <tr><td><b>①+②+③ 확정안(결측은 국가 대리값)</b></td><td class="num"><b>4.28</b></td><td class="num">3.69</td><td class="num">4.75</td><td class="num">3.95</td><td class="num">3.43</td><td class="num">4.35</td><td class="num">3.94</td><td><b>3위</b></td><td class="num">2.59</td></tr>
+          <tr><td>확정안, 한국만 환산 기준(계수 99.7)</td><td class="num">4.28</td><td class="num">3.66</td><td class="num">4.75</td><td class="num">3.93</td><td class="num">3.40</td><td class="num">4.35</td><td class="num">3.94</td><td>3위</td><td class="num">2.59</td></tr>
+        </tbody>
+      </table></div>
+      <h4 style="margin:10px 0 4px">③ 국가 대리값 — SIPRI 거래등록부 계약액 ÷ TIV (전 무기, 2024$)</h4>
+      <p class="note">2018~25 인도분 거래 중 비고란에 계약액이 적힌 신품 거래(‘part of’·타 품목 포함 거래 제외)만 사용. 유로·파운드는 주문연도 환율, 미 CPI로 2024년 달러. 국가값 = 계약액 합 ÷ TIV 합(가중). 잠수함 수출 단가로 바꾸는 환산계수 = 한·프·중의 (잠수함 수출 $/천t ÷ 국가 대리값) 평균 96.6(한 99.7·프 125.6·중 64.5). 미·영·튀 수출 단가 추정 = 대리값 × 96.6.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th class="num">거래 수</th><th class="num">가중 $M/TIV</th><th class="num">중앙값</th><th class="num">사분위(25~75%)</th><th>쓰임</th></tr></thead>
+        <tbody>
+          <tr><td class="c">중국</td><td class="num">7</td><td class="num">3.04</td><td class="num">2.98</td><td class="num">2.0~5.3</td><td>환산계수 산정</td></tr>
+          <tr><td class="c"><b>한국</b></td><td class="num">18</td><td class="num"><b>3.56</b></td><td class="num">4.32</td><td class="num">2.3~5.7</td><td>환산계수 산정</td></tr>
+          <tr><td class="c">튀르키예</td><td class="num">20</td><td class="num">3.65</td><td class="num">5.11</td><td class="num">2.6~6.5</td><td>수출 추정 353 → 3.22</td></tr>
+          <tr><td class="c">영국</td><td class="num">9</td><td class="num">4.44</td><td class="num">4.07</td><td class="num">3.0~5.0</td><td>수출 추정 429 → 2.83</td></tr>
+          <tr><td class="c">프랑스</td><td class="num">32</td><td class="num">4.64</td><td class="num">5.90</td><td class="num">3.9~10.3</td><td>환산계수 산정</td></tr>
+          <tr><td class="c">독일(참고)</td><td class="num">14</td><td class="num">4.65</td><td class="num">3.80</td><td class="num">2.2~8.0</td><td>참고</td></tr>
+          <tr><td class="c">미국</td><td class="num">131</td><td class="num">4.94</td><td class="num">4.60</td><td class="num">3.0~6.5</td><td>수출 추정 477 → 2.64</td></tr>
+          <tr><td class="c">일본</td><td class="num">1</td><td class="num">2.42</td><td class="num">–</td><td class="num">–</td><td>표본 부족 → 평균 3.52</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">자료: SIPRI Arms Transfers Database 거래등록부(2026.10.24. 생성; 미·영·튀는 사용자 제공 CSV와 동일, 한·프·독·중·일은 같은 조건으로 조회). 계약액에는 교육·군수지원·현지생산이 섞여 있고 사분위 범위가 국가 간에 크게 겹쳐, 국가값은 순위가 아니라 결측 보정용 추정치로만 사용(확신도 하). 중앙값 기준이면 한국(4.32)은 영국(4.07) 다음이라 결론 문구는 “한국 전 무기 가격 수준은 중국 다음 또는 중위권”.</p>
+      <h4 style="margin:10px 0 4px">(참고, 미채택) 공식 수출액 ÷ SIPRI TIV</h4>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>공식 수치(SIPRI 재정가치, 2024.11.)</th><th>기간</th><th class="num">TIV 합</th><th class="num">$M/TIV</th><th>적용</th></tr></thead>
+        <tbody>
+          <tr><td class="c">한국</td><td>인도액 52.6억 $(2022$)</td><td>2018~20</td><td class="num">2,558</td><td class="num">2.20</td><td>비교 기준</td></tr>
+          <tr><td class="c">미국</td><td>인도액 FMS+DCS 622억 $</td><td>2016~17</td><td class="num">21,271</td><td class="num">3.14</td><td>미채택</td></tr>
+          <tr><td class="c">프랑스</td><td>인도액 502억 $</td><td>2018~22</td><td class="num">14,970</td><td class="num">3.59</td><td>참고(잠수함 수출 실적 있음)</td></tr>
+          <tr><td class="c">독일(참고)</td><td>인도액(전쟁무기만) 78억 $</td><td>2018~22</td><td class="num">5,589</td><td class="num">1.50</td><td>미적용(범위 좁음)</td></tr>
+          <tr><td class="c">튀르키예</td><td>산업계 수출액(민수 항공 포함) 160억 $</td><td>2018~22</td><td class="num">1,972</td><td class="num">8.68</td><td>미적용(집계 기준 상이)</td></tr>
+          <tr><td class="c">영국</td><td>수주액(항공·서비스 포함) 739억 $</td><td>2018~22</td><td class="num">4,599</td><td class="num">17.23</td><td>미적용(수주·서비스 포함)</td></tr>
+          <tr><td class="c">일본 · 중국</td><td colspan="5">일본 공식 수치 없음(TIV 6) · 중국 수출액 비공개 → 산출 불가</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">자료: SIPRI 「Financial value of the global arms trade」 1994–2022(2024.11. 갱신, 사용자 제공 엑셀, 불변 2022$ → 미 CPI로 2024$), SIPRI 수출 TIV 국가별 연도 합계(2026.10.24. 조회). 국가별로 인도·수주·허가·산업계 수치가 섞여 값 차이(1.5~17.2)의 대부분이 집계 기준 차이 → 점수로는 쓰지 않고, 인도액 기준이 같은 한·미·프만 비교. 한국이 가장 낮아(2.20) 국가 단위 가격 경쟁력은 확정안 판단과 같은 방향. 사용자 제공 거래등록부 CSV(미·영·튀)는 지대공 체계만 담겨 국가 합계에는 쓰지 않음.</p>
+      <h4 style="margin:14px 0 6px">10/24 1차 개편(참고): 국내 획득 단가(60%) + 수출 TIV당 가격(40%)</h4>
+      <p class="note">수출 실적만으로는 3개국만 평가돼, 각국이 자국 해군에 인도·계약한 잠수함 단가를 추가. 국내 단가 = 1척 획득가 ÷ 배수량(천t), 계약·예산 연도 환율 → 미 CPI로 2024년 달러. 재래식(수상 배수량)과 핵추진(수중 배수량)은 그룹을 나눠 그룹 최저값 기준 환산: 점수 = 1 + 4 × (그룹 최저값 ÷ 자국값). 수출도 같은 식(최저 2.15). 가중치 60:40 = 자료 신뢰도(국내 정부 예산·계약 1.0 : 수출 SIPRI 모델값 0.6) 비례. 한쪽 자료만 있으면 그 값만 반영(하). 대등 판정은 ±0.10.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>국내 획득(근거)</th><th class="num">$M/천t (2024$)</th><th class="num">국내 점수</th><th>수출</th><th class="num">수출 점수</th><th class="num">종합 60:40</th></tr></thead>
+        <tbody>
+          <tr><td class="c">한국</td><td>KSS-III B-II 3번함 1조1,019억 원, 3,600t(방사청 2023.12.)</td><td class="num">241</td><td class="num">5.00</td><td>209/1400→인니 2.85</td><td class="num">4.02</td><td class="num"><b>4.61</b></td></tr>
+          <tr><td class="c">일본</td><td>たいげい형 R7 함 1,140억 엔, 3,000t(방위성 R7 예산, 보도)</td><td class="num">247</td><td class="num">4.91</td><td>없음</td><td class="num">–</td><td class="num"><b>4.91</b>(하)</td></tr>
+          <tr><td class="c">튀르키예</td><td>Reis 6척 20.6억 €(2009), 1,860t</td><td class="num">377</td><td class="num">3.56</td><td>없음</td><td class="num">–</td><td class="num"><b>3.56</b>(하)</td></tr>
+          <tr><td class="c">프랑스</td><td>Suffren급 6척 91억 €, 수중 5,300t(2차 자료)</td><td class="num">393</td><td class="num">5.00</td><td>스코르펜→인도 2.15</td><td class="num">5.00</td><td class="num"><b>5.00</b></td></tr>
+          <tr><td class="c">영국</td><td>Astute 7번함 16.4억 £(NAO 2015), 수중 7,800t</td><td class="num">425</td><td class="num">4.70</td><td>없음</td><td class="num">–</td><td class="num"><b>4.70</b>(하)</td></tr>
+          <tr><td class="c">미국</td><td>Virginia(VPM) 약 50억 $(해군 FY2026 예산, CRS), 수중 10,200t</td><td class="num">465</td><td class="num">4.38</td><td>없음</td><td class="num">–</td><td class="num"><b>4.38</b>(하)</td></tr>
+          <tr><td class="c">중국</td><td>비공개</td><td class="num">–</td><td class="num">–</td><td>035G→방글라데시 2.2(중고)</td><td class="num">4.91</td><td class="num"><b>4.91</b>(하)</td></tr>
+          <tr><td class="c">북한</td><td colspan="6">미평가(자료 없음)</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">해석: 재래식 국내 단가는 한국이 가장 낮음(일본과 근접). 수출 TIV당 가격은 프랑스·중국보다 높아 종합 4.61(50:50이면 4.51, 40:60이면 4.41). 한계: 국내 단가는 계약 범위(정부 지급 장비·개발비 포함 여부)가 국가마다 다르고, 핵추진 그룹(미·영·프)은 재래식과 직접 비교하지 않음. 일본 단가는 보도 인용이라 방위성 예산서 원문 대조 필요. 프랑스 91억 €는 2차 자료.</p>
+      <dl class="kv"><dt>평가체계</dt><dd>실제 계약금액 / SIPRI TIV (백만$/TIV, 낮을수록 우위)</dd><dt>우리 적용</dt><dd>2기는 8개국 모두 미확보. 잠수함 거래로 좁혀 산출을 시도하는 것이 우리 과제의 기여 지점</dd></dl>
+      <ul class="tight">
+        <li>한국: 3번함 1조1,019억 원(방사청, 2023.12.)</li>
+        <li>일본: 타이게이급 척당 697억 엔은 원문 미확인. 방위성 정책평가는 연도별 분할액만 공개, 방위성 예산 개요를 인용한 보도로 소류급 12번함 토류 636억 엔(2016년도) 확인. 일본은 수출 실적이 없어 산식에는 영향 없음</li>
+        <li>독일: 212CD 6척 €55억(개발 포함, 2021) → 척당 약 €9억</li>
+        <li>중국: Hangor 8척 약 40~50억 달러(추정 폭 큼)</li>
+        <li>프랑스: 인니 2척 $22억(SIPRI 비고), 네덜란드 Orka 4척 €56억(프랑스 2024년 네덜란드 수주액 59.0억 유로와 정합). 의회보고서는 국가별 합계만 공개하고 계약별 금액은 없음. 2025년 인니 수주액 16.3억 유로와 $22억(≈€19.5~20.3억)의 차이는 환율과 현지 건조분 제외 가능성. 두 건 모두 TIV 미부여</li>
+      </ul>
+      <div class="tw"><table>
+        <thead><tr><th>잠수함 수출 거래(주문연도)</th><th>척당 TIV</th><th>백만$/TIV</th></tr></thead>
+        <tbody>
+          <tr><td>독→포르투갈 214 ×2 (2004)</td><td class="num">275</td><td class="num">1.9*</td></tr>
+          <tr><td>프→인도 스코르펜 ×6 (2005)</td><td class="num">299.5</td><td class="num">1.8–2.5</td></tr>
+          <tr><td>독→이탈리아 212 ×2 (2008)</td><td class="num">275</td><td class="num">2.4–2.5*</td></tr>
+          <tr><td><b>한→인니 209/1400 ×3 (2011)</b></td><td class="num">147.5</td><td class="num"><b>2.5–3.2</b></td></tr>
+          <tr><td>독→튀르키예 214TN ×6 (2011)</td><td class="num">275</td><td class="num">1.9–2.1*</td></tr>
+          <tr><td>중→방글라데시 035G ×2 (2013, 중고)</td><td class="num">46.2</td><td class="num">2.2</td></tr>
+          <tr><td>독→이탈리아 212NFS ×2 (2021)</td><td class="num">275</td><td class="num">3.0*</td></tr>
+          <tr><td>독→노르웨이 212CD ×4 (2021)</td><td class="num">275</td><td class="num">3.9*</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">SIPRI 무역등록부(2026.10.20. 추출). * 유로 계약은 주문연도 평균환율 환산 추정. 같은 해(2011) 비교에서 한국이 독일보다 TIV당 가격이 높아 ‘가격 우위’는 지지되지 않는다. SIPRI가 한국 209/1400에 낮은 TIV(147.5)를 매긴 것, 현지건조·기술이전 포함이 원인 후보. 계약액은 명목이라 연도가 다른 거래끼리는 비교하지 않는다. 최근 계약(인니 스코르펜 LiB, 파키스탄 S-26, 페루 HDS-1500)은 TIV 미부여.</p>
+      <div class="callout">발표 판정 권고: 원자료 표를 그대로 보여주고 ‘동시대 비교 기준 한국 ▼ 또는 =(범위 겹침)’로 적는다. 산식 한계(TIV 등급 차이, 계약 범위 차이, 명목·고정 단위 혼재)를 한 줄로 병기. KSS-III는 수출 실적이 없어 ‘국가의 잠수함 수출 가격 수준’으로 읽는다. 2기가 8개국 모두 미확보한 지표를 실제 산출한 것이 기여 지점.</div>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">3-3-1</span><b>해외 진출 성과</b><span class="chip ok">원자료(잠수함 인도 TIV, 10/25 변경)</span></summary>
+    <div class="body">
+      <dl class="kv"><dt>평가체계</dt><dd>수출 TIV / 글로벌 수출 TIV(SIPRI, %), 5년 이동평균 병기</dd><dt>우리 적용</dt><dd>국가 단위 점유율 + 리튬전지 탑재 잠수함 수출 실적(전지 단독 수출이 아니라 탑재함 수출로 읽음)</dd></dl>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>SIPRI 점유율 2021~25</th><th>잠수함 수출 실적</th></tr></thead>
+        <tbody>
+          <tr><td class="c">미국</td><td class="num">42% (1위)</td><td>AUKUS로 호주에 버지니아급 최대 5척</td></tr>
+          <tr><td class="c">프랑스</td><td class="num">9.8% (2위)</td><td>스코르펜: 칠레·말레이시아·인도·브라질·인니</td></tr>
+          <tr><td class="c">독일(참고)</td><td class="num">5.7% (4위)</td><td>209·214급 다수, 212CD 노르웨이·캐나다, 인도 6척 주문(SIPRI 2026 기술)</td></tr>
+          <tr><td class="c">중국</td><td class="num">5.6% (5위)</td><td>파키스탄 8척, 태국 S26T</td></tr>
+          <tr><td class="c">영국</td><td class="num">3.4% (8위)</td><td>SSN-AUKUS 공동</td></tr>
+          <tr><td class="c">한국</td><td class="num">3.0% (9위)</td><td>인니 나가파사급 3척(1차). 2차 3척(2019)은 미발효. 페루: 차세대 잠수함 <b>설계 공동개발 계약</b>(2025.12.19., 페루 해군·SIMA, 2026.1.부터 11개월 — <a href="https://naval-special.hhi.co.kr/ko/media01_view/123" target="_blank" rel="noopener">HD현대중공업 보도자료</a>, <a href="https://www.kotra.or.kr/kodits/board/read?topMenuNo=3&amp;boardManagementNo=24&amp;levl=3&amp;menuNo=13&amp;boardNo=1965" target="_blank" rel="noopener">KOTRA 리마무역관</a>). 건조 계약 전 — SIPRI는 HDS-1500 2척 주문으로 기재. KSS-III 폴란드·캐나다 미선정</td></tr>
+          <tr><td class="c">튀르키예</td><td class="num">1.8% (11위)</td><td>신조 수출 없음</td></tr>
+          <tr><td class="c">일본</td><td class="num">상위 25위 밖</td><td>없음(2016 호주 탈락)</td></tr>
+          <tr><td class="c">북한</td><td class="num">상위 25위 밖</td><td>—</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">10/25 갱신: SIPRI 팩트시트 2026.3.판(2021~25)으로 교체(<a href="https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf" target="_blank" rel="noopener">원문 PDF</a>). 원우 중간발표 검토에서 착안. 국가 점유율은 배경지표이고 탑재함 실적은 잠수함 인도 TIV로 읽는다. <b>판정 기준 변경(10/25, 사용자 결정)</b>: 잠수함 인도 TIV 2010~25로 판정 — 한국 443(인니 3척)은 프랑스 2,696(9척) 다음 2위, 중국 120(035G 중고 3척)·튀·일·북(0)보다 앞서고 미·영은 핵추진이라 해당 없음. 국가 점유율 기준이면 미·프·중·영에 열위였음. 진행 중 주문(중→파 8척 2026~, 인니 2차 미발효, 페루 2척)은 인도 시 반영. 페루는 10/25 확인 결과 설계 공동개발 계약 단계(건조 계약 전)라 실적에서 제외. HDS-1500(1,500t, 리튬이온전지 탑재·AIP 미탑재, DNV 기본승인)은 아르헨티나에도 제안 중(<a href="https://www.news2day.co.kr/article/20260816500063" target="_blank" rel="noopener">뉴스투데이 2026.8.16.</a>, 언론).</p>
+      <p class="note">잠수함 인도 TIV 2010~2025(SIPRI 무역등록부): 독일 6,519(27척) · 프랑스 2,696(9척) · 한국 443(3척) · 중국 120(3척, 중고). 일본·튀르키예·북한은 잠수함 수출 없음, 미·영은 AUKUS 주문만.</p>
+      <p class="note">함정(잠수함 포함) 수출 대기 물량(2024년 말): 영국 29 · 독일 26 · 프랑스 22 · 중국 10 · 미국 7 · 한국 4척. 장원준(2026)의 한국 3.0%는 2021~25 기간 값.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">4-2-3</span><b>절충교역 이행 성과</b><span class="chip ok">합산(현지건조 60+체크리스트 40)</span></summary>
+    <div class="body">
+      <h4 style="margin:6px 0">10/24 개편: 수출 현지건조 이행 실적(A) + 산업협력 체크리스트(B) — 함정 전체</h4>
+      <div class="tw"><table>
+        <thead><tr><th>수출국</th><th>사례(구매국·계약)</th><th>현지건조 약정 → 인도(기한 도래분)</th><th>근거</th></tr></thead>
+        <tbody>
+          <tr><td class="c" rowspan="3">한국</td><td>인니 마카사르급 LPD(2004)</td><td>PT PAL 2척 → 2척(2009·2011)</td><td>위키·인니 해군 기록. 이후 PT PAL이 같은 설계로 5번함(2019)·병원선 2척 자체 건조, 필리핀 2척(2016~17) 수출, UAE 수주</td></tr>
+          <tr><td>인니 209/1400 잠수함(2011)</td><td>PT PAL 1척 → 1척(2021.3., 계획 2019 대비 약 2년 지연)</td><td>인니 해군·DSME. 인니 논문(2019)은 독자 건조 능력 부족 지적</td></tr>
+          <tr><td>페루 Pisco급 LPD(2012 선정, 한국 설계)</td><td>SIMA 2척 → 2척(2018.6., 2025.7.)</td><td>페루 해군·Expreso(2025.7.26.). 2번함 착공 후 약 7.5년</td></tr>
+          <tr><td class="c" rowspan="5">프랑스</td><td>인도 P-75 Scorpène(2005)</td><td>MDL 6척 → 6척(2017~2025)</td><td>인도 해군</td></tr>
+          <tr><td>브라질 PROSUB(2008)</td><td>4척 → 3척(2022.9., 2024.1., 2025.11.), 4번함 진수</td><td>Naval Group 보도자료(2025.11.27.)</td></tr>
+          <tr><td>파키스탄 Agosta 90B(1994)</td><td>KSEW 2척 → 2척</td><td>위키(파키스탄 해군 함정 목록)</td></tr>
+          <tr><td>이집트 Gowind(2014)</td><td>알렉산드리아 3척 → 1척 확인(Port Said 2021.1.), 2척 확인 필요</td><td>Baird Maritime(2021.1.)</td></tr>
+          <tr><td>말레이시아 LCS(2011·2014)</td><td>5척(6→5 축소) → 0척. 1번함 인도 2026.12.~2027.4. 전망</td><td>Janes·위키. 지연 주원인은 현지 조선소(Boustead)로 보도</td></tr>
+          <tr><td class="c" rowspan="2">중국</td><td>파키스탄 F-22P(2005)</td><td>KSEW 1척 → 1척(Aslat)</td><td>위키</td></tr>
+          <tr><td>파키스탄 Hangor(2015)</td><td>KSEW 4척 → 0척(1번함 2022.12. 착공). 기한 도래 1척으로 잡음(하)</td><td>위키. 중국 건조 1번함 취역 2026.4.</td></tr>
+          <tr><td class="c">튀르키예</td><td>파키스탄 MILGEM(2018)</td><td>KSEW 2척 → 0척(Badr 2026.6., Tariq 2027 1분기 예정)</td><td>위키. 원 계획 대비 지연(하)</td></tr>
+          <tr><td class="c">영국</td><td>호주 Hunter·캐나다 CSC·폴란드 Miecznik·인니 Arrowhead 140</td><td>모두 건조 중, 기한 도래분 없음</td><td>각국 발표</td></tr>
+          <tr><td class="c">일본</td><td>호주 모가미급(2026.4. 1차 3척 계약, 일본 건조)</td><td>현지건조분 미계약</td><td>호주 국방장관 발표(2026.4.18.)</td></tr>
+          <tr><td class="c">독일(참고)</td><td>한국 KSS-I·II, 그리스 214, 인도 209, 튀르키예 Reis</td><td>28척 → 24척(Reis 6척 중 2척 인도)</td><td>이스라엘과 절충 미이행 → 3억 유로 5년 이행 합의(Janes)</td></tr>
+        </tbody>
+      </table></div>
+      <h4 style="margin:10px 0 4px">10/24 보완 산식 (최종)</h4>
+      <ul class="tight">
+        <li><b>A 축소 보정</b>: A = (인도 + k×평균) ÷ (기한 도래 + k), k = 4 = 국가별 기한 도래 척수 중앙값(3.5) 반올림 → "보통 크기 표본의 나라는 자기 실적과 전체 평균(18/29 = 62%)을 반반 반영". 5점 환산 1+4×A. 민감도 k = 1.5(경험적 베이즈 추정)·5(1척이 20%p 넘게 흔들리지 않는 최소 표본)</li>
+        <li><b>B 체크리스트</b>(자료 확보 수준별 가중치, 상 1.0·중 0.6·하 0.3): 기술이전 단계 0/0.5/1(1.0) · 일정 준수(인도 지연 2년 미만, 1.0) · 구매국 재수출 연결(0.6) · 합작·현지 조선소 투자(0.6) · 현지 MRO(0.6) · 공식 이행 미달 없음(0.3). B = 1 + 4 × Σ(가중치×점수) ÷ Σ(자료 있는 항목 가중치). 자료 없는 항목은 분모에서 제외, 충족률 50% 미만이면 평가국 B 평균(2.1)으로 대체</li>
+        <li><b>종합 가중치</b>: A와 B의 자료 신뢰도에 비례 — A 1.0(공식 인도 기록) : B 0.68(항목 가중치 평균) → <b>A 60 : B 40</b>. 민감도 50:50(OECD·JRC 복합지표 핸드북 2008의 동일 가중 기준선)·70:30</li>
+        <li><b>점수 산정이 어려웠던 국가 보정</b>: ① 영·일 = 현지건조 약정은 있으나 기한 전(호주 Hunter·캐나다 CSC·폴란드 Miecznik·인니 Arrowhead 140 / 호주 모가미 현지건조 계획) → A = 전체 평균 ② 미국 = 함정 현지건조 수출 없음 → 미 상무부 BIS 공식 절충 이행률(1993~2022 실제 이행 1,069.5억 ÷ 의무 1,421.2억 달러 = 75%, 전 무기체계)을 대리지표로, 범위가 달라 신뢰도 0.6만 반영(0.6×75% + 0.4×62%) ③ 북한 = 자료 없음 → <b>미평가로 확정</b></li>
+      </ul>
+      <p class="note"><b>채점 기준 명확화(10/24)</b> — 기술이전·일정은 사례별로 채점해 평균, 나머지(재수출·합작·MRO·이행 미달)는 해당 사례 존재 여부(0/1). ① 기술이전: 0 = 현지건조·조립까지 / 0.5 = 구매국이 원 설계를 바탕으로 파생 설계·건조 / 1 = 구매국이 새 함형을 독자 설계·건조. ② 일정: 원 계약(또는 최초 공표) 일정 대비 실제 인도(또는 현재 전망) 지연 — 12개월 이하 1 / 12~24개월 0.5 / 24개월 초과 0. 원 일정을 확인할 수 없는 사례는 제외.</p>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>기술이전 (1.0) · 사례 평균</th><th>일정 (1.0) · 사례 평균</th><th>재수출 (0.6)</th><th>합작 (0.6)</th><th>MRO (0.6)</th><th>미달 없음 (0.3)</th><th>충족률</th><th>B</th></tr></thead>
+        <tbody>
+          <tr><td class="c">한국</td><td>0.17 = 인니 상륙함 0.5(PT PAL의 163m 상륙함은 Dae Sun 기반 선형에서 파생 — Janes 2020. PT PAL은 "신규 설계"라 밝힘, Naval News 2025) · 인니 잠수함 0(조립 수준, 논문은 독자 건조 능력 부족 지적, 2차 3척 계약은 신용장 미개설로 정체 — DSME 2022) · 페루 0</td><td>0 = 인니 잠수함 0(원 계획 2015~16 인도·2018 상반기 취역 → 2021.3. 인도, 약 3년) · 페루 Pisco 0(2016.3. 인도 예정 → 2018.6. 취역, 27개월). 인니 상륙함은 원 일정 미확인으로 제외</td><td>1 (필리핀·UAE)</td><td>0</td><td>자료 없음</td><td>자료 없음</td><td class="num">78%</td><td class="num">1.96</td></tr>
+          <tr><td class="c">프랑스</td><td>0.10 = 브라질 0.5(핵잠 독자 설계 지원 진행) · 인도·파키스탄·이집트·말레이시아 0</td><td>0 = 인도 P-75(2012 → 2017, 약 5년) · 브라질(2017년대 → 2022) · 말레이시아(2019 → 2026 말 이후) 모두 24개월 초과</td><td>0</td><td>1 (브라질 ICN)</td><td>1 (인도 MDL·브라질 기지)</td><td>자료 없음</td><td class="num">93%</td><td class="num">2.37</td></tr>
+          <tr><td class="c">중국</td><td>0 (F-22P·Hangor 건조)</td><td>0 (Hangor 1번함 원 계획 2022~23 → 2026.4.)</td><td>0</td><td>0</td><td>자료 없음</td><td>자료 없음</td><td class="num">78%</td><td class="num">1.00</td></tr>
+          <tr><td class="c">튀르키예</td><td>0 (MILGEM 건조)</td><td>0.5 = 계약 2018.7. 시 최종함 2025 인도 계획(Naval News 2021.8.) → 최종 Tariq 2027 1분기 예정, 12~24개월. 1번함 Babur는 계획대로 2023.9. 인도</td><td>0</td><td>자료 없음</td><td>1 (파키스탄 Agosta 90B 개량, STM)</td><td>자료 없음</td><td class="num">78%</td><td class="num">2.38</td></tr>
+          <tr><td class="c">영국</td><td>0 (모두 건조)</td><td>0.5 (Hunter 1번함 2031 초 → 2032 중반, 18개월, ANAO 2023)</td><td>기한 전</td><td>1 (BAE 호주 조선소 등)</td><td>기한 전</td><td>자료 없음</td><td class="num">63%</td><td class="num">2.69</td></tr>
+          <tr><td class="c">일본</td><td>0 (건조 계획)</td><td colspan="5">기한 전 · 자료 없음</td><td class="num">24%</td><td class="num">평균 대체</td></tr>
+          <tr><td class="c">미국</td><td colspan="6">함정 현지건조 수출 없음</td><td class="num">0%</td><td class="num">평균 대체</td></tr>
+          <tr><td class="c">독일(참고)</td><td>0.50 = 한국 KSS-I·II 각 1(KSS-III 독자 설계) · 튀르키예 Reis 0.5(독자 잠수함 개발 진행) · 그리스·인도 0</td><td>0.33 = KSS-II 1 · Reis·그리스 0</td><td>1</td><td>1 (Oceana 인수)</td><td>1</td><td>0 (이스라엘)</td><td class="num">100%</td><td class="num">3.57</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tw"><table>
+        <thead><tr><th>국가</th><th>A (k=4)</th><th>B</th><th>종합 60:40</th><th>50:50</th><th>70:30</th><th>확신도</th></tr></thead>
+        <tbody>
+          <tr><td class="c">한국</td><td class="num">4.33</td><td class="num">1.96</td><td class="num"><b>3.38</b></td><td class="num">3.14</td><td class="num">3.62</td><td>중</td></tr>
+          <tr><td class="c">영국</td><td class="num">3.48(평균)</td><td class="num">2.69</td><td class="num"><b>3.17</b></td><td class="num">3.09</td><td class="num">3.25</td><td>하</td></tr>
+          <tr><td class="c">미국</td><td class="num">3.80(대리)</td><td class="num">2.08(평균)</td><td class="num"><b>3.11</b></td><td class="num">2.94</td><td class="num">3.28</td><td>하</td></tr>
+          <tr><td class="c">프랑스</td><td class="num">3.41</td><td class="num">2.37</td><td class="num"><b>3.00</b></td><td class="num">2.89</td><td class="num">3.10</td><td>중</td></tr>
+          <tr><td class="c">일본</td><td class="num">3.48(평균)</td><td class="num">2.08(평균)</td><td class="num"><b>2.92</b></td><td class="num">2.78</td><td class="num">3.06</td><td>하</td></tr>
+          <tr><td class="c">튀르키예</td><td class="num">2.66</td><td class="num">2.38</td><td class="num"><b>2.54</b></td><td class="num">2.52</td><td class="num">2.57</td><td>하</td></tr>
+          <tr><td class="c">중국</td><td class="num">3.32</td><td class="num">1.00</td><td class="num"><b>2.39</b></td><td class="num">2.16</td><td class="num">2.63</td><td>하</td></tr>
+          <tr><td class="c">독일(참고)</td><td class="num">4.31</td><td class="num">3.57</td><td class="num"><b>4.01</b></td><td class="num">3.94</td><td class="num">4.09</td><td>중</td></tr>
+          <tr><td class="c">북한</td><td colspan="6">미평가(자료 없음, 확정)</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">해석: 한국은 현지건조 인도율(A)이 가장 높아 1위(3.38)를 유지하지만, 일정 0점·기술이전 0.17로 B가 낮아 영·미(보정값)와 차이는 0.2~0.3. 세 가중치 모두 한국 1위, 영·미·프 순서는 가중치에 따라 바뀜. 미·영·일 값은 평균 대체·대리지표에 기댄 보정값. 한계: 현지건조라는 '보이는 이행'의 대리 지표이며 계약별 절충 이행률이 아님. B 평가국 평균 = 2.08.</p>
+      <dl class="kv"><dt>평가체계</dt><dd>(2기안) 수출 이행력·수입 제도 이중 트랙 가중 지수</dd><dt>우리 적용</dt><dd>잠수함 수출 계약의 현지건조·기술이전 조건을 가치배율 구분(소스코드 / MRO·JV / 라이선스 / 단순하청)으로 등급화</dd></dl>
+      <ul class="tight">
+        <li>튀르키예: 법정 의무, 주계약의 50~70% 이상, 가치승수 1.0~1.8배</li>
+        <li>독일: 법정 제도 없음, 사실상 산업참여 계획 요구, VSVgV 제9조 최대 30% 제3자 하도급</li>
+        <li>영국: 산업참여정책(IP), 절충교역과 구분</li>
+        <li>캐나다: ITB, CPSP 제안 단계에 이행금액 약 40% 협력계획 요구</li>
+        <li>한국(지침 원문, 방사청 예규 제1047호 2026.2.10.): 제4조 국외구매 1천만 달러 이상 추진 원칙, 제10조 적용비율 경쟁 50% 이상·비경쟁 30% 이상, 제18조 등급 배점 A6·B4·C3·D2·E1(평균 3). A등급 = 핵심기술 이전·부품 제작·수출·공동개발 참여·MRO 능력 확보. 이행보증금 합의가치의 10%. 2021 논문의 ‘비경쟁 10%·가치승수 최대 3배’는 현행과 다름</li>
+        <li>한국(제도): 방위사업관리규정 제119조 ‘국외구매 시 절충교역 추진 원칙’, 국내업체 참여를 제안서 평가에 반영. 제126조는 국외업체 제안서에 후속군수지원·국산부품 계획 요구(훈령 제994호, 2026.9.28.)</li>
+        <li>한국(수입 트랙, 방사청 통계연보 2025 최근 5년): 10.26억 달러·43건. 미 3.14억 · 영 1.19억 · 프 1.07억 · 독 0.21억. 유형은 수출 71%, 장비 획득 20%, 기술이전 9%</li>
+        <li>한국: 절충교역 획득가치 2016~2020 약 8억 달러(직전 5년의 약 10%). 절충교역으로 ‘재래식 잠수함 자체개발능력 확보’(KIET)</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">4-2-2</span><b>기술 동맹 및 공동 개발</b><span class="chip part">확정 후 안내</span></summary>
+    <div class="body">
+      <p>평가체계 반영 여부는 조교 확정 후 안내. 확정 전에는 7개 지표로 진행 가능.</p>
+      <ul class="tight">
+        <li>독자 개발: 한국(KSS-III), 일본</li>
+        <li>현지 공동건조: 프랑스–인니(PT PAL), 프랑스–인도·브라질</li>
+        <li>공동 조달·운용: 독일–노르웨이(212CD), 미·영·호 AUKUS(2025.7.26. 영-호 Pillar 1 조약 서명)</li>
+        <li>전환: 튀르키예(214TN 면허생산 → MILDEN 독자 개발), 한국도 209·214 면허생산 → 독자 설계로 같은 경로</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<section id="nuclear">
+  <h2><span class="k">D</span>핵잠수함 보유국(미·영) 보정</h2>
+  <p>전지 단위로만 비교하면 수중 추진 기술에서 가장 앞선 두 나라가 ‘해당 없음’으로 빠지고 한국의 위치가 실제보다 높아 보인다. 지표 성격에 따라 보정 방식을 달리하는 2층 비교로 처리한다.</p>
+  <div class="tw"><table>
+    <thead><tr><th>지표 성격</th><th>대상</th><th>미·영 처리</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td class="c">기술</td><td class="code">1-1-2</td><td>KRIT 잠수함체계 점수 그대로(미 100, 영 94). 핵추진 기술이 이미 반영됨</td><td>KRIT 2024</td></tr>
+      <tr><td class="c">기술</td><td class="code">1-2-2</td><td>잠수함 보조전지·대형 무인잠수정 전지 공급사 국적으로 판정</td><td>GAO-25-107569(XLUUV), NAVSEA</td></tr>
+      <tr><td class="c">산업</td><td class="code">2-2-1 · 2-3-2</td><td>2-2-1은 1-2-2와 같은 대체 대상(보조전지·대형 무인잠수정 전지)에 4종 기준 적용 — 미국 100(GAO로 XLUUV 배터리 자국 개발 확인, 확신도 하), 영국 100(공급사 미확인, 자국 공급 가정, 하). 2-3-2는 주력 핵잠(콜럼비아·아스튜트) 계획 대비 인도 지연. <b>10/25 발표자료 각주에 명시</b></td><td>GAO-25-107569, GAO-26-108457, NAO(2018)</td></tr>
+      <tr><td class="c">시장</td><td class="code">3-1-2 · 3-3-1 · 4-2-3</td><td>3-3-1은 ‘해당 없음(핵추진, AUKUS 2030년대 인도)’. 3-1-2는 국내 단가를 핵 할증 1.50으로 나눠 비교 + 수출은 국가 대리값(E2, 10/24 결정). 4-2-3은 영=평균, 미=BIS 이행률 반영 보정값(하)</td><td>SIPRI, CRS·NAO, BIS</td></tr>
+      <tr><td class="c">협력</td><td class="code">4-2-2</td><td>원자료 그대로(AUKUS 등)</td><td>AUKUS 발표</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><h3>보정 논리의 선례</h3><p>2기 4-2-3은 수입 절충교역 제도가 없어 ‘해당 없음’이던 미국을 수출·수입 두 트랙으로 나눠 다시 평가했다. 범위를 넓혀 해당 없음을 없애는 같은 논리다.</p></div>
+    <div class="card"><h3>미국도 대형 수중 배터리는 과제</h3><p>GAO: XLUUV 핵심기술로 ‘배터리 지속력’을 지정, 시제품이 배터리 개발 문제로 수년 지연, 목표보다 성능이 낮은 배터리로 시험 예정. 잠수함체계는 100이지만 대형 수중 플랫폼용 배터리는 한·일이 운용 실적에서 앞선다고 나눠 서술할 수 있다.</p></div>
+    <div class="card"><h3>미국도 소재 공급망은 취약</h3><p>GAO-24-106959: 국방 비축 부족 소재가 FY2019 37종 → FY2023 99종(+167%), 그중 90% 이상은 미국 내 공급사 0~1곳. NDAA FY2024는 2035년까지 중·러 핵심광물 의존 해소 전략을 요구. 콜럼비아급은 최대 170억 달러 초과·1번함 16개월 이상 지연(SIPRI).</p></div>
+    <div class="card"><h3>질의 대비</h3><p>핵잠수함은 잠항 지속·속도에서 우위, 재래식+리튬·AIP는 비용과 연안 작전에서 강점. 그래서 핵추진 우위는 기술 지표에만 반영하고 시장 지표에는 섞지 않는다. 민감도 한 줄로 미·영 포함/제외 결과를 비교한다.</p></div>
+  </div>
+</section>
+
+<section id="national">
+  <h2><span class="k">E</span>국가 단위 기준값 — 템플릿 9장 대조용</h2>
+  <div class="tw"><table>
+    <thead><tr><th>국가</th><th>KRIT 종합<br>(미국=100)</th><th>KRIT 잠수함체계</th><th>KRIT 수중감시</th><th>SIPRI 수출 점유율</th><th>Janes 함정 / 소나 (5점)</th></tr></thead>
+    <tbody>
+      <tr><td class="c">미국</td><td class="num">100</td><td class="num">100</td><td class="num">100</td><td class="num">42%</td><td class="num">5.00 / 5.00</td></tr>
+      <tr><td class="c">프랑스</td><td class="num">89</td><td class="num">93</td><td class="num">91</td><td class="num">9.8%</td><td>—</td></tr>
+      <tr><td class="c">영국</td><td class="num">87</td><td class="num">94</td><td class="num">90</td><td class="num">3.4%</td><td>—</td></tr>
+      <tr><td class="c">중국</td><td class="num">86</td><td class="num">92</td><td class="num">83</td><td class="num">5.6%</td><td>—</td></tr>
+      <tr><td class="c">한국</td><td class="num">82</td><td class="num">86</td><td class="num">80</td><td class="num">3.0%</td><td class="num">4.00 / 2.50</td></tr>
+      <tr><td class="c">일본</td><td class="num">82</td><td class="num">90</td><td class="num">82</td><td class="num">25위 밖</td><td>—</td></tr>
+      <tr><td class="c">튀르키예</td><td class="num">약 78*</td><td>조사대상 아님</td><td>—</td><td class="num">1.8%</td><td class="num">3.75 / 2.50</td></tr>
+      <tr><td class="c">북한</td><td class="num">약 60*</td><td>조사대상 아님</td><td>—</td><td class="num">25위 밖</td><td>—</td></tr>
+      <tr><td class="c">독일(참고)</td><td class="num">88**</td><td class="num">91</td><td class="num">86</td><td class="num">5.7%</td><td class="num">4.50 / 4.00</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">* 2기 원우 추정치(KRIT 비대상). ** KRIT 2024 인용 보도(위드뉴스) 기준, 요약본 원문 쪽수 대조 필요. Janes 값은 KRIT 해외국방조달시장 가이드북(독일·튀르키예판 2025)이 인용한 Janes Market Forecast(2025.8.).</p>
+  <div class="tw"><table>
+    <thead><tr><th>SIPRI Top 100 2024</th><th>잠수함 관련 업체(순위, 방산 매출)</th><th>국가 합계 증감</th></tr></thead>
+    <tbody>
+      <tr><td class="c">미국</td><td>GD(5, 336억$) · HII(16, 103억$)</td><td>+3.8%</td></tr>
+      <tr><td class="c">영국</td><td>BAE(4, 338억$) · Babcock(39, 46억$)</td><td>—</td></tr>
+      <tr><td class="c">중국</td><td>CSSC(14, 123억$, 세계 최대 군용 조선)</td><td>감소</td></tr>
+      <tr><td class="c">한국</td><td>한화그룹(21, 80억$) · LIG넥스원(60, 24억$)</td><td>+31%</td></tr>
+      <tr><td class="c">일본</td><td>MHI(32, 50억$) · KHI(55, 27억$)</td><td>+40%</td></tr>
+      <tr><td class="c">프랑스</td><td>Naval Group(36, 47억$, 방산 99%)</td><td>+12%</td></tr>
+      <tr><td class="c">튀르키예</td><td>잠수함 업체 미포함(STM·ASFAT)</td><td>+11%</td></tr>
+      <tr><td class="c">독일(참고)</td><td>ThyssenKrupp(61, 23억$, 그룹 기준)</td><td>+36%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">출처: SIPRI Fact Sheet(2025.12.), 2024년 불변 달러. 잠수함 부문 매출은 따로 공개되지 않아 보조자료로만 쓴다. 한화그룹 증가는 지상장비 수출 영향. 개별 기업 우열보다 국가 단위로 인용한다. <b>12.7 갱신</b>: SIPRI Top 100 2025(2026.12) 값은 ★2 섹션 참조.</p>
+  <div class="callout">‘국가 단위와 다르게 나타난 점’의 핵심 사례: 국가 단위로는 한·일이 기술수준 공동 5위(8개국 중)지만, 잠수함 리튬전지에서는 두 나라가 선도국이다. 독일은 KRIT 잠수함체계 91(한국 86)이지만 212CD의 리튬이온 전환을 2024년에야 결정했고(보도) 초도함 인도는 2029년이다. 납축을 가장 오래 고수한 나라의 전환은 리튬전지가 재래식 잠수함 표준이 되고 있다는 근거이자 이 구성 요소를 고른 이유다.</div>
+</section>
+
+<section id="special">
+  <h2><span class="k">F</span>특화 지표 후보</h2>
+  <div class="tw"><table>
+    <thead><tr><th>후보</th><th>무엇을 보나</th><th>넣을 LV2</th><th>근거</th><th>구분</th></tr></thead>
+    <tbody>
+      <tr><td class="c">안전성 검증 체계</td><td>열폭주·화재·해수 대응 시험 기준과 인증 이력</td><td>1-1 / 2-1</td><td>방사청 2018 TRA 시험 항목, DNV-RU-SHIP Pt.6 Ch.2 Sec.1(2026.7.) 기준 항목</td><td><span class="chip ok">필수</span></td></tr>
+      <tr><td class="c">전지 수명주기 지원</td><td>교체 주기·현지 정비·재활용 체계</td><td>3-2 (3-2-3 구체화)</td><td>캐나다 CPSP 군수지원 비중 50%</td><td><span class="chip ok">필수</span></td></tr>
+      <tr><td class="c">셀 공급망 자립도</td><td>양극재·음극재 등 핵심 소재의 국가별 의존도. 선례: TKMS–E3 Lithium(캐나다 리튬을 잠수함 공급망에 편입, 2026.4.)</td><td>2-2 / 2-3</td><td>UN Comtrade 천연흑연 수입 중국 비중(2022~24), 미 FY2026 예산(배터리를 공급망 리스크로 분류), 제1차 공급망안정화 기본계획(천연흑연 중국 98%, 수산화리튬 84%), 산업연구원(2022) ‘원자재 수급’</td><td><span class="chip ok">필수 · 확정</span></td></tr>
+      <tr><td class="c">민수 산업 연계(spin-on)</td><td>제조사의 민수 2차전지 생산 규모와 기술 이전</td><td>1-1-4 구체화</td><td>KIET 캐나다 이슈(배터리 공급망 협력), ASPI CTT(배터리 연구 한국 3위)</td><td><span class="chip part">선택</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>안전성 검증 — DNV 선급규칙 대조 (10/24)</h3>
+  <p class="note">DNV-RU-SHIP Pt.6 Ch.2 Sec.1 「Electrical energy storage」(2026.7. 판, 8월 개정). 수상함 민간 선급규칙이라 잠수함에 그대로 적용되지 않으며, 국제 해양 배터리 안전의 비교 기준선으로만 쓴다. 원문은 개인 열람 라이선스(재배포 불가)라 조항 번호와 요지만 적는다.</p>
+  <div class="tw"><table>
+    <thead><tr><th>구분</th><th>DNV 요건 요지(조항)</th><th>잠수함에서의 의미(해석)</th></tr></thead>
+    <tbody>
+      <tr><td class="c">적용·등급</td><td>공간당 20 kWh 이상 또는 추진용. 추진용은 Battery(Power) 등급</td><td>KSS-III 추진 전지는 이 등급의 비교 대상</td></tr>
+      <tr><td class="c">셀 형식시험</td><td>IEC 62619 7.2항 시험(Table 11)</td><td>셀 단위 공개 여부가 1차 확인 항목</td></tr>
+      <tr><td class="c">열전파 방지</td><td>셀 간 또는 모듈(≤11 kWh) 간 전파 방지(5.4.1), 전파 시험 3회·45℃ 이상·24시간 관찰(5.13.2)</td><td>잠항 중 외기 배출이 불가해 수상함보다 더 중요</td></tr>
+      <tr><td class="c">BMS</td><td>셀 전압·온도·전류 측정, 과전류·과/저전압·과온 보호, SOC·SOH 통신(5.8)</td><td>한국 공개자료의 '실시간 상태감시'와 대응</td></tr>
+      <tr><td class="c">공간 보호</td><td>공간당 최대 5 MWh, 가스감지기 2개(천장·바닥)·30% LEL에서 차단·경보·배기, 고정식 화재감지·소화(수계 60분 등)</td><td>DNV는 외기 직배기 전제 → 잠수함은 밀폐 소화 설계로 대체 필요</td></tr>
+      <tr><td class="c">시스템 시험</td><td>열전파·과충전·과열·센서 고장·밸런싱·용량(IEC 62620)·절연·냉각 등(Table 12), 환경시험(DNV-CG-0339)</td><td>국가별 공개 범위 비교 항목</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tw"><table>
+    <thead><tr><th>5점 척도(초안)</th><th>기준</th><th>잠정 점수</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1점</td><td>시험·인증 정보 비공개</td><td>중국·튀르키예(자료 없음 → "제안만" 대안 병행)</td></tr>
+      <tr><td class="c">3점</td><td>시험·인증 사실만 공개, 또는 운용 실적</td><td>일본(2020~ 운용, 시험 비공개), 프랑스(2019 자격 인정·IEC 준수)</td></tr>
+      <tr><td class="c">4점</td><td>시험 항목 다수 공개, 열전파 시험 또는 제3자 승인 일부 미공개</td><td>한국(TRA 해수·충격·폭발·화재·온도, 육상시험장, EMC), 독일 참고(BAAINBw 형식승인·TÜV, 3만 시간)</td></tr>
+      <tr><td class="c">5점</td><td>DNV 수준 항목(셀 형식시험·열전파 시험·BMS 보호·가스감지·고정소화) 공개 + 정부·제3자 승인</td><td>해당 국가 없음</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">점수는 공개자료 기준 초안이며 확신도 낮음. 독일은 8개국 밖 참고. 미·영·북은 리튬 추진 전지 해당 없음.</p>
+  <div class="tw"><table>
+    <thead><tr><th>ASPI 핵심기술 추적기(2024.8.)</th><th>1위</th><th>2위</th><th>3위</th><th>4위</th><th>5위</th><th>독점 위험</th></tr></thead>
+    <tbody>
+      <tr><td class="c">전기 배터리</td><td class="num">중 68.3%</td><td class="num">미 10.4%</td><td class="num">한 3.7%</td><td class="num">독 2.4%</td><td class="num">호 2.3%</td><td class="num">10/10 (6.6배)</td></tr>
+      <tr><td class="c">소나·음향센서</td><td class="num">중 49.5%</td><td class="num">미 14.3%</td><td class="num">인 4.3%</td><td class="num">영 4.1%</td><td class="num">한 3.2%</td><td class="num">10/10 (3.5배)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">피인용 상위 10% 논문의 2019~2023 국가별 점유율. 연구 성과 지표이지 생산·군 적용 실적은 아니다. 배터리는 중국이 연구(2023년 75%)와 생산(2022년 77%)을 모두 장악 → ‘셀 공급망 자립도’ 지표의 필요성 근거. 일본은 연구 5위 밖이지만 잠수함 리튬전지 최초 운용, 중국은 연구 1위지만 탑재 미확인 → 연구 경쟁력과 무기체계 적용이 다른 사례.</p>
+  <div class="card">
+    <h3>셀은 국산, 소재는 특정국 의존 (제1차 공급망안정화 기본계획·2025 시행계획)</h3>
+    <ul class="tight">
+      <li>한국의 특정국 수입의존도: 천연흑연 중국 98% · 배터리용 망간 중국 92% · 수산화리튬 중국 84% · 산화코발트 중국 76% · 탄산리튬 칠레 76%. 금속 수입의존도 99%</li>
+      <li>기본계획 목표: 경제안보품목 특정국 의존도 70%(2023) → 60%(2027) → 50% 이하(2030)</li>
+      <li>경제안보품목 등급: 의존도 · 대체 곤란도 · 중요도를 상중하로 평가 → 5점 척도 앵커 선례</li>
+      <li>기본계획 원문: 천연흑연 97.9% · 인조흑연 95.3%(2023, 특정국 수입의존도). 경제안보품목 300여 개, 희소금속 비축 평균 75일분 목표(2027)</li>
+      <li>분야별 비축기준 ‘국방’: “무기체계 활용성, 수급 불안정성, 대체조달 가능성”. 방사청이 방산 비축기준 담당 → 잠수함 전지 소재 비축 제언의 직접 근거, 3개 기준은 5점 척도 항목으로도 사용</li>
+    </ul>
+    <p class="note">국산화율(함정 88.5%)은 금액 기준이라 원료 광물 의존이 드러나지 않는다. ‘셀 국산 + 소재 해외 의존’ 2단계로 나눠 평가한다.</p>
+  </div>
+  <div class="callout">한국 함정 분야 기준값(방위산업 실태조사 2024년 기준): 방산 매출 4조419억 원(12.9%), 인원 5,679명(11.0%), 연구원 725명(5.6%). 매출 비중보다 연구원 비중이 낮다. 품질 시정조치는 함정이 매년 최다(2024년 35.1%), 기품원은 2025년부터 5년간 100대 무기체계 공급망을 조사 → ‘셀 공급망 자립도’·‘안전성 검증’ 후보의 정부 근거.</div>
+  <p class="note">튀르키예 가이드북(2025): 잠수함 장비 수출 유망품목으로 “전기 추진·배터리·AIP 연계 기술”을 첫머리에 꼽고, 한국에 ‘핵심부품 공급 + 공동 정비·시험체계 + 기술교류’ 모델을 권고. 구성 요소 단위 수출 기회의 근거.</p>
+</section>
+
+<section id="canada">
+  <h2><span class="k">G</span>캐나다 CPSP 사례와 정책제언</h2>
+  <div class="callout">프랑스 정부의 경쟁국 평가(의회보고서 2026): 한국은 “매우 경쟁력 있는 제품”과 재고 기반 빠른 납기, 수출 10년간 10배·2027 4대 수출국 목표. 독일은 ‘지원 국가’를 자처하며 공동 구매·G2G 모델 확대. 캐나다에서 한국은 납기를, 독일은 G2G 연합을 내세운 구도와 일치한다.</div>
+  <div class="grid2">
+    <div class="card">
+      <h3>결과</h3>
+      <ul class="tight">
+        <li>2026.7.6. 캐나다 총리실, 독일 TKMS Type 212CD를 우선공급자로 선정(최대 12척, “캐나다 역사상 최대 국방조달”)</li>
+        <li>한국(한화오션·HD현대중공업 원팀)은 ‘예비 공급업체’ 지정</li>
+        <li>캐나다 측 사유: 독일·노르웨이 해군과의 상호운용성, 북극 최적화</li>
+        <li>한국 제안: 리튬이온전지+AIP로 3주 이상 수중작전, 2032 조기 납품(독일 초도함 2034), 밥콕 제휴</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>평가 가중치</h3>
+      <div class="bars" aria-label="CPSP 평가 가중치">
+        <div class="bar"><span>군수지원</span><span class="t"><i style="width:100%"></i></span><span class="v">50%</span></div>
+        <div class="bar kr"><span>성능</span><span class="t"><i style="width:40%"></i></span><span class="v">20%</span></div>
+        <div class="bar"><span>계약·가격</span><span class="t"><i style="width:30%"></i></span><span class="v">15%</span></div>
+        <div class="bar"><span>경제·전략</span><span class="t"><i style="width:30%"></i></span><span class="v">15%</span></div>
+      </div>
+      <p class="note">리튬전지가 걸린 성능 항목은 20%. 출처: i-KIET 217호(2026.4.)·225호(2026.8.).</p>
+    </div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>CPSP 항목(비중)</th><th>대응 지표</th><th>한국의 예상 위치(수집 후 확정)</th></tr></thead>
+    <tbody>
+      <tr><td class="c">성능 20%</td><td>1-1-2, 3-1-1, 리튬전지 특화</td><td>두 제안 모두 리튬이온 + 연료전지 AIP(212CD는 2024 변경, 보도)라 차별화 제한적. 한국은 실함 진수·운용 시점에서 앞섬. KRIT 잠수함체계는 독일 91 > 한국 86</td></tr>
+      <tr><td class="c">군수지원 50%</td><td>3-2-1 상호운용성, 3-2-2 MRO, 3-2-3 ILS/PBL, 4-4-1</td><td>열위 예상. 3-2-1 개정 산식은 NATO 회원 2점·파트너 1점이라 구조적으로 불리</td></tr>
+      <tr><td class="c">계약·가격 15%</td><td>3-1-2, 3-1-3</td><td>납기 우위, 가격은 총수명주기 기준 유사</td></tr>
+      <tr><td class="c">경제·전략 15%</td><td>4-2-3, 4-2-2, 3-3-3</td><td>제안 규모는 크나 독일은 EU SAFE·나토 연계 동맹형</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card">
+    <h3>제언 줄거리(초안)</h3>
+    <ul class="tight">
+      <li>성능: 양측 모두 리튬이온 + 연료전지 AIP라 성능 20%에서는 크게 갈리지 않았을 가능성 → 승부는 상호운용성·군수지원 50%에서 갈렸다는 줄거리와 일치(해석)</li>
+      <li>진단: 3-1 영역과 구성 요소 기술은 경쟁력, 가중치 70%의 3-2·4-4·4-2 영역에서 나토 비회원국의 구조적 한계</li>
+      <li>제도: 한국-나토 조달기본협정(2026.7. 협상 개시, 호주 선례)으로 3-2-1·4-4 한계 완화</li>
+      <li>양자 기반: 한-캐 방산 MOU는 1996년 ‘구매분야 방산협력 및 군수지원’ 이후 갱신 없음(노르웨이·튀르키예는 2022년 추가). 캐나다는 한국의 첫 국제품질보증협정 체결국(1984) → 군수지원·R&amp;D 협력 갱신을 제언 항목으로(방사청 통계연보 2025)</li>
+      <li>대칭성: 한국도 국외구매 때 후속군수지원·국내업체 참여를 평가에 반영한다(방위사업관리규정 제119조·제126조). 캐나다의 군수지원 50%·ITB는 구매국의 표준 요구이므로 수출 패키지의 기본값으로 설계해야 한다</li>
+      <li>수주≠발효: 인니 2차 잠수함(2019)은 구매국 금융 조건 미이행으로 7년간 미발효, 선발주 부품 손실. 재정이 투명한 선진국 시장 다변화와 수출금융·계약 안전장치 제도화의 근거(제도 관점 서술)</li>
+      <li>독일의 패키지 설계: TKMS–E3 Lithium 협약(2026.4.8.)으로 캐나다 리튬을 잠수함 공급망에 편입하고 ITB와 정렬, 현지 MRO·부품·훈련 참여와 G2G 공통 플랫폼을 묶음(team212cd.ca, 제안사 주장: 경제활동 1,670억 캐나다달러). 구매국 자원·산업 전략에 잠수함을 연결해 경제·전략 15%와 군수지원 50%를 동시에 공략</li>
+      <li>시사점: 한국은 셀 강국이나 소재는 특정국 의존. 구매국 핵심광물을 배터리·잠수함 공급망에 편입하는 패키지는 셀 공급망 자립도와 구매국 산업협력을 함께 높일 수 있다</li>
+      <li>산업: 현지 MRO 거점·정비업체 제휴를 패키지 기본값으로, 리튬전지 교체·수명관리 등 구성 요소 단위 후속지원 상품화</li>
+      <li>평가체계: ‘전지 수명주기 지원’ 특화 지표 추가, 구매국 평가 가중치를 반영한 민감도 분석</li>
+    </ul>
+    <p class="note">캐나다의 항목별 실제 점수는 비공개. 공개된 가중치와 지표를 연결한 해석으로만 서술하고, 특정 기업 입장이 아닌 제도·평가체계 수준으로 쓴다.</p>
+  </div>
+</section>
+
+<section id="method">
+  <h2><span class="k">H</span>방법론 근거와 선례</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>5점 척도 설계 앵커</h3>
+      <ul class="tight">
+        <li>산업연구원(2022): 한국 제품=100% 기준 상대평가, 80% 미만(매우 부족)~120% 초과(탁월) 7구간 → 1점 80% 미만, 3점 90~110%, 5점 120% 초과로 변환 가능</li>
+        <li>Janes 산업역량 지수: 끝점이 정해진 5점 단위 선례</li>
+        <li>튀르키예 절충교역 가치승수: 4-2-3 등급 기준</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>산업연구원(2022) 인용 판단</h3>
+      <p>214급(독일 설계 면허생산, 약 1,800톤급)을 U-214·Scorpène과 비교한 결과라 직접 인용하지 않는다. ‘가격은 한국 우위, 원천기술은 독·프 우위’ 구도를 배경으로 두고, 독자 설계 KSS-III와 리튬전지가 원천기술 격차를 얼마나 좁혔는지를 질문으로 삼는다.</p>
+    </div>
+    <div class="card">
+      <h3>2기 중간발표에서 쓸 것과 거를 것</h3>
+      <ul class="tight">
+        <li>쓸 것: KRIT·SIPRI 수치, 방사청 국산화율(공식 통계로 갱신: 2023 함정 88.5%), 4-2-3 이중 트랙 논리, 2-2-1 핵심부품 리스트 제안</li>
+        <li>거를 것: 1-2-2·2-2-1 구조적 추정치, 4-2-2·4-2-3 복합지수 점수(작성자 가중치)</li>
+        <li>원우 미공개 자료 → 외부 공유 금지</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>강의 연결</h3>
+      <p>기술혁신세미나 ‘취사 능력’ 강의의 AHP·쌍대 비교. CPSP 20/50/15/15는 구매국이 공개한 실제 가중치라 토론 질문 소재가 된다. 국방획득 강의의 국내개발 우선·핵심기술 과제와도 연결.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <h2><span class="k">I</span>출처 아카이브</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>정부·조달기관</h3>
+      <ul class="tight">
+        <li>방위사업청·해군 공동보도자료 「세계 최고 수준의 3,600톤급 디젤잠수함 ‘서희함’ 진수」(2026.11.3., 4쪽, 장보고-Ⅱ/Ⅲ 제원 비교표 포함) — 사용자 제공 원문</li>
+        <li>방위사업청·해군 공동보도자료 「장영실함 진수식」(2025.10.22., 6쪽, 제원 비교표 포함) — 사용자 제공 원문 · <a href="https://www.heraldk.com/article/2025102118133029992" target="_blank" rel="noopener">헤럴드경제 보도</a></li>
+        <li><a href="https://view.asiae.co.kr/article/2024013114543339383" target="_blank" rel="noopener">방사청 Batch-II 3번함 계약·리튬전지 발표</a></li>
+        <li>방사청 보도자료: 도산안창호함 진수(2018.9.14.) · 리튬전지 TRA 합격(2018.11.7.) · Batch-II 기본설계(2018.12.26.) · 인니 2차 수출(2019.4.12.) · 리튬이온전지 탑재(2020.9.24.) · 도산안창호함 취역(2021.8.13.) · 신채호함 진수(2021.9.28.) · Batch-II 3번함 계약(2023.12.22.) · 수중 핵심기술 세미나(2025.4.24.)</li>
+        <li><a href="https://news.usni.org/2026/07/08/canada-selects-german-firm-to-build-12-attack-boats-for-royal-canadian-navy" target="_blank" rel="noopener">캐나다 총리실 CPSP 발표(2026.7.6., USNI 인용)</a></li>
+        <li>프랑스 정부 「Rapport au Parlement sur les exportations d’armement」 2025·2026 — 국가별 수주액 부록표, 경쟁국 분석(1.2절)</li>
+        <li>TKMS 보도자료: 노르웨이 212CD 6척으로 확대(2026.1.30.) · TKMS–E3 Lithium 팀이닝 협약(2026.4.8.) · HDW Class 212CD Factsheet · <a href="https://team212cd.ca/" target="_blank" rel="noopener">team212cd.ca</a>(제안사 홍보)</li>
+        <li><a href="https://comptroller.war.gov/Portals/45/Documents/defbudget/FY2026/FY2026_Budget_Request_Overview_Book.pdf" target="_blank" rel="noopener">미 국방예산 FY2026 개요</a> · <a href="https://comptroller.war.gov/Portals/45/Documents/defbudget/FY2026/FY2026_r1.pdf" target="_blank" rel="noopener">R-1</a></li>
+        <li><a href="https://www.gao.gov/assets/gao-25-107569.pdf" target="_blank" rel="noopener">GAO-25-107569 무기체계 연례평가</a></li>
+        <li><a href="https://www.gao.gov/assets/gao-24-106959.pdf" target="_blank" rel="noopener">GAO-24-106959 국가비축(National Defense Stockpile)</a></li>
+        <li><a href="https://www.gov.uk/government/publications/ministry-of-defence-annual-report-and-accounts-2024-to-2025" target="_blank" rel="noopener">영 국방부 연차보고서 2024-25</a></li>
+        <li><a href="https://www.naval-group.com/sites/default/files/2024-04/PR_20240402_Naval%20Group%20and%20PT%20PAL%20have%20signed%20a%20contract%20with%20Indonesia%20for%202%20locally%20built%20Scorp%C3%A8ne%C2%AE%20Evolved%20Full%20LiB%20submarines.pdf" target="_blank" rel="noopener">Naval Group 인니 계약 보도자료(2024.4.)</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>기관 DB·국책연구</h3>
+      <ul class="tight">
+        <li>KRIT 「국가별 국방과학기술 수준조사서(요약본)」 2024 — 잠수함 pp.140–143, 수중감시 pp.110–111</li>
+        <li>KRIT 해외국방조달시장 가이드북 — 독일·튀르키예(2025), 영국(2024), 터키(2021)</li>
+        <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf" target="_blank" rel="noopener">USGS Mineral Commodity Summaries 2026 — Graphite</a> · <a href="https://www.nao.org.uk/wp-content/uploads/2011/11/10121520es.pdf" target="_blank" rel="noopener">NAO Major Projects Report 2011</a> · <a href="https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE91542.pdf" target="_blank" rel="noopener">프랑스 하원 서면질의 91542 답변(2011)</a> · <a href="https://www.kais99.org/jkais/journal/Vol22No07/vol22no07p37.pdf" target="_blank" rel="noopener">이강산·정순조(2021) 절충교역 제도</a></li>
+        <li>국방부 「2022 국방백서」 — 북한 수중전력, 도표 1-1 주요국 군사력(IISS 2022 인용)</li>
+        <li>관계부처합동 「제1차 공급망안정화 기본계획(2025~2027)」(2024.12.19.)</li>
+        <li>방위사업청 훈령 「방위사업관리규정」 제994호(2026.9.28.) — 제25조의2, 제116조, 제119조, 제126조, 제167조</li>
+        <li>방위사업청 예규 「절충교역 지침」 제1047호(2026.2.10.) — 제4조, 제10조, 제13조, 제18조</li>
+        <li>산업통상부고시 「전략물자수출입고시」 제2026-101호(2026.9.1. 시행) — 제5조, 제18조의3, 별표 2·2의2·3·6</li>
+        <li>UN Comtrade(comtradeplus.un.org), HS 2504.10·3801.10·3801.90·3824.99 수입, 보고국 한·일·미·프·영·튀·중, 2022~2025(2026.10.24. 내려받기) — 각국 정부 제출 통계</li>
+        <li>EU Regulation 2021/821 통합본(EUR-Lex CELEX 02021R0821-20260921, M8=2026/1405까지 반영) — 부속서 I 일반주석, 3A001.e.1, 8A002.j, 제4조. 사용자 제공</li>
+        <li>미 eCFR(2026.10.22. 현행): 22 CFR Part 121(USML)·§120.41, 15 CFR Part 774 Supp. No.1(CCL)·§734.4</li>
+        <li>DNV-RU-SHIP Pt.6 Ch.2 Sec.1 「Electrical energy storage」(2026.7., 8월 개정) — 사용자 등록 열람본, 재배포 불가 라이선스라 조항 번호·요지만 인용(<a href="https://www.dnv.com/rules-standards/">DNV 규칙 포털</a>)</li>
+        <li>방위사업청 훈령 「무기체계 부품국산화개발 관리규정」 제983호(2026.8.13.) — 제17조(국산화율 산정), 제19조(인증 기준)</li>
+        <li>관계부처합동 「2025 공급망안정화 시행계획」·「핵심광물 재자원화 활성화 추진방향」(제4차 공급망안정화위원회, 2025.3.25.)</li>
+        <li>방사청 「2025년도 방위사업 통계연보」 — 국산화율 p.162, 절충교역 pp.88–89, MOU pp.156–158</li>
+        <li>국방기술품질원 「2025 통계연감」 — 시정조치 p.32, 공급망 p.66</li>
+        <li><a href="https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3054&amp;bbsSeq=761" target="_blank" rel="noopener">방사청 방위산업통계 게시판</a> — 방위산업 실태조사 2023년 기준(2025.12.22.)·2024년 기준(2026.2.3.)</li>
+        <li><a href="https://www.sipri.org/sites/default/files/2025-03/fs_2503_at_2024.pdf" target="_blank" rel="noopener">SIPRI Fact Sheet 2025 Arms Transfers</a> · <a href="https://www.sipri.org/databases/armstransfers/sources-and-methods" target="_blank" rel="noopener">TIV 방법론</a> · SIPRI Top 100 Arms Companies 2024(2025.12.)</li>
+        <li><a href="https://www.kiet.re.kr/research/reportView?report_no=1052" target="_blank" rel="noopener">산업연구원 2022-08 방산제품 글로벌 경쟁력 평가</a></li>
+        <li>ASPI 「Two-decade Critical Technology Tracker」(2024.8.) — 에너지 표 p.44, 배터리 pp.32–33, 소나 p.45</li>
+        <li>i-KIET 217호(2026.4.) 캐나다 잠수함 사업 · 225호(2026.8.) 한국-나토 조달기본협정</li>
+        <li>KIET 산업경제: K-방산 2.0(2026.7.), 절충교역(2023), 중국 방위산업(2025.6.) · Issue Paper 2026-01</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>전문지·언론(보조)</h3>
+      <ul class="tight">
+        <li><a href="https://www.navalnews.com/naval-news/2026/07/naval-group-selects-saft-next-gen-li-ion-batteries-for-submarines/" target="_blank" rel="noopener">Naval News: Naval Group–Saft(2026.7.)</a></li>
+        <li><a href="https://www.navalnews.com/naval-news/2023/05/powering-the-future-tkms-submarine-battery-developments/" target="_blank" rel="noopener">Naval News: TKMS 배터리(2023.5.)</a></li>
+        <li><a href="https://www.navalnews.com/naval-news/2022/08/dsme-faces-financial-loss-with-indonesian-submarine-project/" target="_blank" rel="noopener">Naval News: 인니 2차 잠수함 미발효·손실(2022.8.)</a> · <a href="https://v.daum.net/v/KFxJcflwms" target="_blank" rel="noopener">밀리충전(2026.4.)</a> · 뉴스프리존(2026.6.10.)</li>
+        <li><a href="https://www.navalnews.com/?p=51666" target="_blank" rel="noopener">Naval News: LIG넥스원 컨포멀 소나(2023.11.)</a></li>
+        <li>대한민국 국군 인사이드(블로그, 2025.10.23.·2026.3.18. 수정): 장영실함 VLS 10셀(KVLS-II)·리튬전지 안전설계(실시간 상태감시·특수 소화장치) 정리. 개인 블로그라 수치 인용 금지, 사진 출처(해군·방사청) 확인용</li>
+        <li><a href="https://development.defensenews.com/?p=57199" target="_blank" rel="noopener">Defense News: 한국 잠수함 배터리(2018.11.)</a></li>
+        <li><a href="https://defensenews.com/naval/2022/03/10/japan-commissioned-first-of-new-submarine-class" target="_blank" rel="noopener">Defense News: 타이게이 취역(2022.3.)</a></li>
+        <li><a href="https://quwa.org/turkey/turkish-defence-news/asfat-reveals-milden-submarines-specifications" target="_blank" rel="noopener">Quwa: MILDEN 제원</a></li>
+        <li><a href="https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/tuerkiye-starts-construction-of-first-milden-national-submarine-for-national-underwater-deterrence" target="_blank" rel="noopener">Army Recognition: MILDEN 건조 착수(2025.12.8.)</a> · <a href="https://www.turkiyetoday.com/nation/turkiyes-milden-submarine-project-targets-2032-completion-date-3226526" target="_blank" rel="noopener">Turkiye Today: 2032 인도 목표(2026.8.21.)</a></li>
+        <li><a href="https://swzmaritime.nl/news/2024/10/15/tkms-equips-german-submarine-with-own-battery/" target="_blank" rel="noopener">SWZ Maritime: TKMS 자체 리튬전지 212A 탑재(2024.10.)</a></li>
+        <li><a href="https://m.news2day.co.kr/article/20260712500028" target="_blank" rel="noopener">뉴스투데이: 한·독 캐나다 잠수함 성능 비교(2026.7.12.)</a> · <a href="https://m.g-enews.com/article/Global-Biz/2026/07/202607130652006575e8b8a793f7_1" target="_blank" rel="noopener">글로벌이코노믹: 212CD 스텔스(2026.7.13.)</a></li>
+        <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Jang_Yeongsil-class_submarine" target="_blank" rel="noopener">장영실급</a> · <a href="https://en.wikipedia.org/wiki/Type_212CD_submarine" target="_blank" rel="noopener">212CD</a> · <a href="https://en.wikipedia.org/wiki/Taigei-class_submarine" target="_blank" rel="noopener">타이게이급</a> · <a href="https://en.wikipedia.org/wiki/Hangor-class_submarine" target="_blank" rel="noopener">Hangor급</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="todo">
+  <h2><span class="k">J</span>남은 수집 과제 (~10/25)</h2>
+  <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
+  <div class="tw"><table>
+    <thead><tr><th>항목</th><th>쓰이는 곳</th><th>상태</th></tr></thead>
+    <tbody>
+      <tr><td>SIPRI Trade Register 잠수함 거래별 TIV·주문·인도연도(10/20 확보, 3-1-2 산출)</td><td class="code">3-1-2 · 3-3-1</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>방사청 원문: 함 국산화율(Batch-I 76%, Batch-II 약 80%), 리튬전지 성능·시험 수치(보도자료 9건, 10/20 확보)</td><td class="code">2-2-1 · B</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>인니 잠수함 2차 사업(2019.4. 3척 10.2억 달러): 계약은 방사청 보도자료(공식), 미발효·2026.3.31. 인도 시한 경과는 언론 보도를 근거로 한다. 미발효 계약이라 한화오션 공시는 없음</td><td class="code">3-3-1 · G</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>212CD 전지 종류: TKMS 팩트시트 ‘Fitted for lithium ion’(공식), 2024 전환은 보도. 초도함 실제 탑재 여부는 미확인</td><td>9개국 장표</td><td><span class="chip ok">확보(표기 주의)</span></td></tr>
+      <tr><td>MILDEN 전지: 리튬이온 탑재 계획 확인(국방부 관계자, 2025.12.). 공급사 미공개. ASPILSAN(튀르키예 유일의 국산 리튬 셀 양산, 잠수함 배터리 제품군·STM500 참여)이 유력 후보나, 구글 AI 요약의 ‘ASPILSAN 주도’는 인용 기사 원문에서 확인 안 됨</td><td class="code">1-2-2</td><td><span class="chip part">부분</span></td></tr>
+      <tr><td>Reis급 함 단위 국산화율 약 80%: SavunmaSanayiST(2018, 목표치)·<a href="https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/tuerkiye-strengthens-naval-power-as-tcg-hizirreis-becomes-second-reis-class-submarine-in-service" target="_blank" rel="noopener">Army Recognition(2025.11.29., "advertised")</a> 2건 일치, 정부 원문 미확인(SSB 사업 페이지·Janes는 자동 조회 차단). 10/25 발표자료 8장 각주에 함 단위 참고값으로만 기재(지표값은 MILDEN 전지 기준 5점 3 유지)</td><td class="code">2-2-1</td><td><span class="chip part">부분</span></td></tr>
+      <tr><td>특화지표 ‘소재 공급망 자립도’: 천연흑연 수입 중국 비중 6개국 산출 완료(UN Comtrade, 10/24) — L-5 참조</td><td>F 특화</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>SIPRI 재정가치 1994–2022(사용자 제공, 10/24, 참고) + SIPRI 거래등록부 8개국(미·영·튀 사용자 제공, 10/24): 3-1-2 국가 대리값</td><td class="code">3-1-2</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>신조 수출 단가: 태국 S26T 135억 바트(Bangkok Post), 인니 209/1400 10.7억 $(Jakarta Post), Hangor 40~50억 $(FT 인용), 독일 212CD 28억·47억 €(ESUT·gCaptain)</td><td class="code">3-1-2</td><td><span class="chip ok">확보(하)</span></td></tr>
+      <tr><td>프랑스 무기수출 의회보고서 2025·2026(10/21 확보): 국가별 수주액·인니 발효 확인, 계약별 금액은 미공개</td><td class="code">3-1-2</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>영국 국방부 연차보고서: 아스튜트급 인도(연간 인도율은 NAO로 보완 가능)</td><td class="code">2-3-2 보정</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>IISS Military Balance(유료) → 제외. 대체: 「2022 국방백서」(최신판, 2026년 말 차기판) 확보 — 북한 70여 척, 백서 도표 1-1이 IISS 2022를 인용(미 67·중 59·일 22척). 영국은 영 국방부 연차보고서</td><td>해당 없음 근거</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>ASPI CTT 배터리 분야, 공급망안정화 기본계획 원문, GAO 국가비축, SIPRI Top 100(10/20 확보)</td><td>F 특화</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>10/24 원문 대조: 수출통제(ITAR·EAR·한국 고시)·절충교역 지침(예규 제1047호)·일본 탑재 공식 근거·NAO 2018·장영실함 인도 시기(2027년 말, 해군·방사청 진수식 보도)</td><td class="code">1-2-2 · 4-2-3 · 1-1-2 · 2-3-2</td><td><span class="chip ok">확보</span></td></tr>
+      <tr><td>4-2-2 반영 여부(조교), 독일 별도 장표 허용 여부 → 4-2-2는 공통 핵심지표로 반영, 독일은 조교 확인을 거쳐 참고 장표(16장)로 포함해 발표(11.14)</td><td>구성</td><td><span class="chip ok">확정</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">상세 근거와 수집 메모는 ‘KSS-III 추진용 전지·소나 자료 수집(9개국)’ 문서에 있다. 이 페이지는 발표 준비와 질의응답 참고용 요약이다.</p>
+</div></details>
+</section>
+
+<section id="eval">
+  <h2><span class="k">K</span>핵심지표 8개 — 산식 적용 평가점수 (10/21 v2)</h2>
+  <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
+  <div class="callout">준비 단계 기록이다. 최종 발표에서는 1-2-2·2-2-1·2-3-2·4-2-2의 산식과 값이 바뀌었고 특화 지표도 S1~S3로 늘었다. 최종 값은 ★ 섹션을 따른다.</div>
+  <p class="note">지표별 국가 점수는 기준 산식으로 산정(발표 양식 ‘평가지표별 분석결과’). 종합 순위·총점은 없음. 칸의 기호는 한국 기준 판정: <b style="color:var(--ok)">▲</b> 한국 우위 · <b style="color:var(--muted)">=</b> 대등 · <b style="color:var(--bad)">▼</b> 한국 열위 · – 해당 없음. (하)는 확신도 낮음.</p>
+  <div class="tw"><table>
+    <thead><tr><th>지표</th><th>산식(구성 요소 적용)</th><th>방향</th></tr></thead>
+    <tbody>
+      <tr><td class="code">1-1-2</td><td>① KRIT 2024 잠수함체계 기술수준(미국=100) ② 리튬전지 탑재함 인도(예정)연도</td><td>① 높을수록 ② 이를수록</td></tr>
+      <tr><td class="code">1-2-2</td><td>핵심부품 4종(셀·모듈/팩·BMS·체계통합) 중 외국 수출통제(ITAR/EL) 대상 공급 비율(%). 소재 의존은 특화지표로 분리</td><td>낮을수록</td></tr>
+      <tr><td class="code">2-2-1</td><td>공표 국산화율 우선, 없으면 핵심부품 4종 중 자국 생산 비율(%)</td><td>높을수록</td></tr>
+      <tr><td class="code">2-3-2</td><td><b>최초 공표 계획 대비 현행 인도 시점 지연(년).</b> 절대 물량이 아니라 일정 준수를 본다. 미·영은 주력 잠수함으로 보정</td><td>작을수록</td></tr>
+      <tr><td class="code">3-1-2</td><td>합산: 국내 획득 단가($M/천t, EPA(미 BLS 조선 PPI) 2024년 기준, 핵추진은 할증 1.50으로 나눠 한 잣대) 60% + 수출 신조 단가 40%, 각 1+4×(최저÷자국). 수출 실적이 없으면 국가 대리값(계약액÷TIV×환산계수), 일본은 평균</td><td>높을수록(점수)</td></tr>
+      <tr><td class="code">3-3-1</td><td>잠수함 인도 TIV 2010~25(SIPRI 무역등록부)로 판정. 배경: SIPRI 수출 점유율 2021~25(%, 2026.3. 팩트시트)</td><td>높을수록</td></tr>
+      <tr><td class="code">4-2-3</td><td>합산: 현지건조 인도율(축소 보정 k=4) 60% + 산업협력 체크리스트(가중) 40%</td><td>높을수록</td></tr>
+      <tr><td class="code">4-2-2</td><td>리커트 5점(아래 기준)</td><td>높을수록</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tw"><table class="mx">
+    <thead><tr><th>지표</th><th>한국</th><th>미</th><th>중</th><th>영</th><th>튀</th><th>일</th><th>프</th><th>북</th><th>독(참고)</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1-1-2 체계</td><td>86</td><td>100 <b class="d">▼</b></td><td>92 <b class="d">▼</b></td><td>94 <b class="d">▼</b></td><td>5점 2(하) <b class="u">▲</b></td><td>90 <b class="d">▼</b></td><td>93 <b class="d">▼</b></td><td>5점 1(하) <b class="u">▲</b></td><td>91 <b class="d">▼</b></td></tr>
+      <tr><td class="c">1-1-2 전지</td><td>2027</td><td>– 핵</td><td>미확인 <b class="u">▲</b></td><td>– 핵</td><td>2032 <b class="u">▲</b></td><td>2020 <b class="d">▼</b></td><td>건조 전 <b class="u">▲</b></td><td>–</td><td>2029 <b class="u">▲</b></td></tr>
+      <tr><td class="c">1-2-2 (%)</td><td>0</td><td>0 <b class="e">=</b></td><td>0(추정) <b class="e">=</b></td><td>0(하) <b class="e">=</b></td><td>5점 3(하) <b class="u">▲</b></td><td>0 <b class="e">=</b></td><td>0 <b class="e">=</b></td><td>–</td><td>0~25(하) <b class="e">=</b></td></tr>
+      <tr><td class="c">2-2-1 (%)</td><td>함 80 / 부품 100</td><td>100(하) <b class="e">=</b></td><td>100(추정) <b class="e">=</b></td><td>100(하) <b class="e">=</b></td><td>5점 3(하) <b class="u">▲</b></td><td>100 <b class="e">=</b></td><td>100 <b class="e">=</b></td><td>–</td><td>75(하) <b class="u">▲</b></td></tr>
+      <tr><td class="c">2-3-2 (지연·년)</td><td>+1</td><td>+1.5 이상 <b class="e">=</b>(재검토)</td><td>+4 <b class="u">▲</b></td><td>약 +2.3 <b class="u">▲</b></td><td>+2 이상 <b class="u">▲</b></td><td>0 <b class="d">▼</b></td><td>+5 <b class="u">▲</b></td><td>–</td><td>0(중) <b class="d">▼</b></td></tr>
+      <tr><td class="c">3-1-2 (합산)</td><td>4.61 (국내 5.00)</td><td>3.76(하) <b class="u">▲</b></td><td>4.71(하) <b class="d">▼</b></td><td>4.12(하) <b class="u">▲</b></td><td>3.94(하) <b class="u">▲</b></td><td>4.76(하) <b class="d">▼</b></td><td>4.27(하) <b class="u">▲</b></td><td>미평가</td><td>3.30(하) <b class="u">▲</b></td></tr>
+      <tr><td class="c">3-3-1 (잠수함 인도 TIV)</td><td>443</td><td>– 핵</td><td>120 <b class="u">▲</b></td><td>– 핵</td><td>0 <b class="u">▲</b></td><td>0 <b class="u">▲</b></td><td>2,696 <b class="d">▼</b></td><td>0 <b class="u">▲</b></td><td>6,519 <b class="d">▼</b></td></tr>
+      <tr><td class="c">4-2-3 (합산)</td><td>3.4</td><td>3.1(하) <b class="u">▲</b></td><td>2.4(하) <b class="u">▲</b></td><td>3.2(하) <b class="u">▲</b></td><td>2.5(하) <b class="u">▲</b></td><td>2.9(하) <b class="u">▲</b></td><td>3.0 <b class="u">▲</b></td><td>미평가</td><td>4.0 <b class="d">▼</b></td></tr>
+      <tr><td class="c">4-2-2 (5점)*</td><td>3</td><td>5 <b class="d">▼</b></td><td>3 <b class="e">=</b></td><td>5 <b class="d">▼</b></td><td>3 <b class="e">=</b></td><td>1 <b class="u">▲</b></td><td>4 <b class="d">▼</b></td><td>–</td><td>5 <b class="d">▼</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">¹ 한→인니 209/1400 ×3(2011) 2.5~3.2의 중간값. 독 214TN(2011), 프 인도 스코르펜(2005), ² 중→방글라데시 035G 중고(2013). <b>한국 TIV가 낮게 나온 추정 사유:</b> ① SIPRI가 한국 209/1400에 척당 147.5 TIV를 매겨 214급(275)·스코르펜(299.5)보다 낮게 평가(장보고급 기반 개량형을 구형 설계로 분류한 것으로 보임) ② 계약에 현지건조 1척·기술이전·교육 포함 ③ 계약금액은 명목, TIV는 고정 단위라 연도가 다르면 비교 제한 ④ KSS-III는 수출 실적이 없어 국가의 잠수함 수출 가격 수준으로 읽음. * 4-2-2는 조교 확정 전 잠정. 2-3-2 출처: 방사청(2020.9.→현행), SIPRI(프·중), ASFAT(튀), GAO(미), NAO 「The Defence Nuclear Enterprise: a landscape review」 2018(영: 아스튜트급 평균 27개월 지연).</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>4-2-3 (이전 기준, 10/24 보조자료로 이관) = (수입 + 수출) ÷ 2</h3>
+      <ul class="tight">
+        <li>수입: 1 제도 없음 · 3 비법정 정책·산업참여 요구 · 5 법정 의무 + 비율·가치승수</li>
+        <li>수출: 1 잠수함 수출 없음·직수출만 · 3 현지건조·면허생산 1건 · 5 복수 계약 이행</li>
+        <li>한 5+3 · 튀 5+1 · 독 3+5 · 프 1+5 · 중 1+3 · 일 1+1 · 미·영은 보정 규칙상 시장 부재</li>
+        <li>한국 수입 5점 근거(10/24 원문 확인): 「절충교역 지침」(예규 제1047호) 1천만 달러 이상 추진, 경쟁 50%·비경쟁 30% 이상, 등급 배점 A6~E1. 단 법률이 아닌 행정규칙(훈령·예규) 근거로, 법률 근거인 튀르키예와 구분. 프랑스 수입 1점 근거: “구매자일 때 절충교역을 요구하지 않는 것이 원칙”(프랑스 하원 서면질의 답변, 2011)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>4-2-2 리커트 기준 (잠수함, 최근 10년)</h3>
+      <ul class="tight">
+        <li>1 독자 개발·운용 · 3 양자 공동생산·기술협력 1건 · 4 양자 복수 · 5 다국가 공동설계·공동조달</li>
+        <li>한 3(인니 현지건조) · 미·영 5(AUKUS) · 독 5(독·노 공통설계) · 프 4 · 중 3 · 튀 3(214TN 면허) · 일 1</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card">
+    <h3>특화지표 신설: 소재 공급망 자립도 (1-2-2에서 분리)</h3>
+    <p><b>확정 산식(10/24):</b> 천연흑연(HS 2504.10) 수입액 중 중국 비중, 2022~24 평균(UN Comtrade), 낮을수록 우위. <b>한 95 · 일 89 · 미 70 · 프 31 · 영 30 · 튀 13%</b>, 중국·북한 해당 없음 → 한국 6개국 중 최고(열위). 인조흑연·3801.90을 넣어도 결론 동일(L-5).</p>
+    <p><b>10/25 갱신 — 중국 비중 + 수입국 집중도(HHI), UN Comtrade 2023~24 평균(사용자 조회 자료), 수입액 기준.</b> HHI = Σ(수입 상대국 점유율 %)², 0~10,000, 2,500 초과 고집중. 선적국 기준이라 재수출분은 원산지가 아님.</p>
+    <div class="tw"><table>
+      <thead><tr><th>품목(HS)</th><th>한국</th><th>일본</th><th>미국</th><th>프랑스</th><th>튀르키예</th><th>영국</th><th>독일(참고)</th></tr></thead>
+      <tbody>
+        <tr><td class="c">천연흑연 2504.10 — 中 비중 / HHI</td><td class="num"><b>96% / 9,205</b></td><td class="num">88% / 7,751</td><td class="num">68% / 4,817</td><td class="num">34% / 3,454</td><td class="num">12% / 2,228</td><td class="num">29% / 1,443</td><td class="num">27% / 1,560</td></tr>
+        <tr><td class="c">인조흑연 3801.10</td><td class="num">71% / 5,279</td><td class="num">61% / 4,024</td><td class="num">66% / 4,484</td><td class="num">20% / 2,580</td><td class="num">38% / 1,802</td><td class="num">19% / 1,212</td><td class="num">28% / 1,679</td></tr>
+        <tr><td class="c">수산화리튬 2825.20</td><td class="num">81% / 6,755</td><td class="num">85% / 7,449</td><td class="num">6% / 8,342</td><td class="num">4% / 1,999</td><td class="num">21% / 3,925</td><td class="num">6% / 2,762</td><td>—</td></tr>
+        <tr><td class="c">탄산리튬 2836.91</td><td class="num">7% / 7,128</td><td class="num">16% / 4,456</td><td class="num">0% / 5,176</td><td class="num">0% / 2,673</td><td>—</td><td class="num">0% / 7,071</td><td class="num">0% / 5,766</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">세계 광산 생산 집중도(USGS 「Mineral Commodity Summaries 2026」, 2025 추정): 천연흑연 중국 78%(HHI 약 6,100) · 코발트 콩고(킨샤사) 74%(약 5,700) · 니켈 인도네시아 67%(약 4,600) · 리튬 호주 32%·중국 21%(약 2,000). 수입 HHI는 "누구에게서 사는가", 생산 집중도는 "어디서 나오는가". 미국 수산화리튬은 中 비중이 낮아도 HHI가 높음(칠레·아르헨티나 편중) → 中 비중만으로는 집중 위험을 놓칠 수 있어 HHI 병기. 2022~24 값(한 95 · 일 89 · 미 70)과 2023~24 값(96 · 88 · 68)은 차이 1~2%p로 판정 동일.</p>
+    <p class="note">이전 검토안(참고): 배터리 핵심광물 5종(흑연·리튬·니켈·코발트·망간) 특정국 수입의존도 평균(%), 낮을수록 우위. 한국: 천연흑연 97.9% · 수산화리튬 84% · 산화코발트 76% · 망간 92% · 황산니켈 35%. 미국: 천연흑연 순수입의존 100%이나 수입선 중국 46%로 분산(USGS MCS 2026). <b>다른 나라·광물 값은 계속 수집</b>. → 흑연 1종으로 좁혀 확정.</p>
+  </div>
+  <div class="callout">한국 위치(지표별): 우위·대등 — 전지 운용 시점(일본 외), 1-2-2·2-2-1(구성 요소 단위 대등), 2-3-2(프·중·튀보다 일정 준수), 4-2-3, 3-1-2 국내 단가(EPA·핵 할증 보정 후 1위), 3-3-1(잠수함 인도 TIV 2위, 10/25 기준 변경). 열위 — 3-1-2 종합(수출 단가 탓에 3위, 일·중에 열위), 1-1-2 체계(비교 7개국 중 최하), 4-2-2, 일본 대비 일정·운용, 특화 소재(천연흑연 중국 95%). 핵심 메시지 후보: ‘잠수함체계는 추격자, 구성 요소(리튬전지)는 선도국’.</div>
+</div></details>
+</section>
+
+<section id="more">
+  <h2><span class="k">L</span>추가 확보 자료 — 발표 초안(10/21) 기준</h2>
+  <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
+  <p class="note">PPT 초안 18장을 만들며 빈칸이나 보도 근거로 남은 곳을 모았습니다. "직접 확보"는 이번에 웹에서 찾은 공개자료이고, "남은 일"은 원문 대조나 접속 제한 때문에 직접 받아야 하는 자료입니다. 판단이 들어간 곳은 따로 적었습니다.</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>항목 · 쓰이는 장</th><th>직접 확보한 내용</th><th>남은 일</th><th>상태</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><b>일본 탑재 시점·공급사 공식 근거</b><br><span class="code">6·9장 (1-1-2, 2-3-2)</span></td>
+        <td>
+          ① 오류함 인도·자위함기 수여식 2020.3.5., 미쓰비시중공업 고베조선소 — <a href="https://www.mod.go.jp/msdf/release/202003/20200303.pdf">해상막료감부 공지(2020.3.3.)</a><br>
+          ② 타이게이함 인도식 2022.3.9. — <a href="https://www.mod.go.jp/rdb/kinchu/effort/equipment/gallery/pdf/20220309.pdf">방위성 공지</a><br>
+          ③ 타이게이급 5번함 쵸게이 인도 2026.3.10., "리튬이온 축전지의 전력을 동력으로 잠항", 3번함 진게이 2024.3. 고베 인도 — <a href="https://www.mhi.com/jp/news/260310.html">미쓰비시중공업 보도자료(제조사 공식)</a><br>
+          ④ 공급사: GS유아사테크놀로지, 2002 개발 착수, 2015 방위장비청 계약 — <a href="https://euro-sd.com/2023/12/articles/34972/developments-in-lithium-ion-batteries-and-aip-systems-for-submarines/">European Security &amp; Defence(2023.12.)</a> 전문지
+        </td>
+        <td>공급사(GS유아사)의 정부·제조사 공식 문서는 찾지 못함. 방위장비청 계약 공시 확인 가능 시 대체</td>
+        <td><span class="chip ok">확보</span><br><span class="note">공급사만 2차</span></td></tr>
+      <tr><td>2</td><td><b>영국 2-3-2 갱신</b><br><span class="code">9장</span></td>
+        <td>아스튜트급 "평균 27개월 지연" — <a href="https://www.nao.org.uk/press-releases/the-defence-nuclear-enterprise-a-landscape-review">NAO 「The Defence Nuclear Enterprise: a landscape review」(2018.5.22.)</a>. 기존 2011년 28개월 → 2018년 27개월로 갱신, 판정 값(약 +2.3년) 유지</td>
+        <td>NAO 2024~2025 보고서에 아스튜트 7번함·드레드노트 일정이 있으면 추가 갱신</td>
+        <td><span class="chip ok">확보(갱신)</span></td></tr>
+      <tr><td>3</td><td><b>「절충교역 지침」 원문</b><br><span class="code">12장 (4-2-3)</span></td>
+        <td>
+          ① 「방위사업관리규정」(훈령 제994호) 제119조⑤ "국외구매 시 절충교역을 추진하는 것을 원칙으로 하며, 세부사항은 「절충교역 지침」을 따른다" — 보유 원문으로 확인<br>
+          ② 보도(데일리안 2025.4.2.): 1천만 달러 이상 사업에 적용, <b>수의계약 30% · 경쟁계약 50%</b> — 기존 인용(이강산·정순조 2021)의 "비경쟁 10%"와 다름<br>
+          ③ USTR 「2025 무역장벽보고서」가 한국 절충교역을 처음 기재, "1천만 달러 초과 시 의무 발생 가능"(<a href="https://www.koreatimes.co.kr/southkorea/defense/20250401/korea-baffled-by-us-listing-of-defense-offset-as-trade-barrier">Korea Times 2025.4.1.</a> 인용)
+        </td>
+        <td><b>10/24 원문 확보</b>: 방사청 예규 제1047호(2026.2.10.) — 경쟁 50%·비경쟁 30% 이상(보도 값이 맞음), 등급 배점 A6~E1. ‘가치승수 최대 3배’는 원문에 없음</td>
+        <td><span class="chip ok">확보</span><br><span class="note">한국 수입 5점·4-2-3 4.0 유지</span></td></tr>
+      <tr><td>9</td><td><b>수출통제 분류(ITAR·EAR·한국 고시)</b><br><span class="code">7장 (1-2-2)</span></td>
+        <td>미 22 CFR 121(USML)·120.41, 15 CFR 774 Supp.1(CCL)·734.4(2026.10.22. 현행), 한국 「전략물자수출입고시」 본문·별표 2·2의2·3·6(제2026-101호, 2026.9.1. 시행), EU 규정 2021/821 통합본(2026.9.21.) — 사용자 제공 원문. 7장에 EU 기준 반영(10/24). 내용은 C 1-2-2 참조</td>
+        <td>개별 품목 공식 분류는 미 정부 판정 영역(조문 대조 해석으로 표기)</td>
+        <td><span class="chip ok">확보</span></td></tr>
+      <tr><td>4</td><td><b>안전성 검증 · 수명주기 지원 5점 척도 근거</b><br><span class="code">14장 (특화 ②·③)</span></td>
+        <td>
+          <a href="https://euro-sd.com/2023/12/articles/34972/developments-in-lithium-ion-batteries-and-aip-systems-for-submarines/">ESD(2023.12.)</a> 국가별 정리:<br>
+          · 한국: 화재·소화·해수 침수·단락·충격·EMC/EMI·열 시험, 육상시험장 실증, 충방전 최대 4,000회 = 운용수명 약 10년(납축의 약 2배)<br>
+          · 독일: 212A용 리튬전지 BAAINBw 형식승인, TÜV Rheinland 안전 인증, 운용 3만 시간 이상<br>
+          · 프랑스: 2016 Naval Group–Saft 협력, 2019 1차 자격 인정, 2020 잠수함 대표환경 통합, IEC 표준 준수<br>
+          · 일본: 2002 개발 착수(시험 세부 비공개)<br>
+          척도 앵커 후보: 미 해군 「NAVSEA S9310-AQ-SAF-010 리튬전지 안전 프로그램」(<a href="https://everyspec.com/USN/NAVSEA/NAVSEA_S9310-AQ-SAF-010_4137">목록</a>) — 선정·설계·시험·저장·폐기 전 주기 안전 기준
+        </td>
+        <td>DNV Pt.6 Ch.2 원문 확보(10/24) → F절 대조표·5점 초안. 중국·튀르키예 시험 자료 없음 → 두 지표는 "제안만" 하는 안도 검토</td>
+        <td><span class="chip part">부분</span><br><span class="note">DNV 원문 확보(10/24) · 안전성 초안 점수 F절 · 수명주기 미완</span></td></tr>
+      <tr><td>5</td><td><b>소재 공급망 자립도 — 국가별 값</b><br><span class="code">5·14장 (특화 ①)</span></td>
+        <td>
+          <b>UN Comtrade 산출(10/24, 사용자 내려받기)</b> — HS 2504.10+3801.10 합산 수입액 중 중국 비중:<br>
+          <table style="margin:4px 0"><tr><th>보고국</th><th>2022</th><th>2023</th><th>2024</th><th>22~24 평균</th><th>2025(잠정)</th></tr>
+          <tr><td>한국</td><td>81.9</td><td>82.4</td><td>72.4</td><td><b>80.0</b></td><td>73.5</td></tr>
+          <tr><td>일본</td><td>72.8</td><td>73.2</td><td>66.1</td><td><b>70.8</b></td><td>72.1</td></tr>
+          <tr><td>미국</td><td>64.6</td><td>67.2</td><td>65.9</td><td><b>65.8</b></td><td>27.7¹</td></tr>
+          <tr><td>튀르키예</td><td>24.5</td><td>36.0</td><td>26.1</td><td><b>28.8</b></td><td>48.2</td></tr>
+          <tr><td>프랑스</td><td>26.8</td><td>28.3</td><td>18.6²</td><td><b>22.7</b></td><td>27.3</td></tr>
+          <tr><td>영국</td><td>20.8</td><td>21.4</td><td>20.8</td><td><b>21.0</b></td><td>23.9</td></tr></table>
+          <b>품목별 분리 조회(10/24 추가)</b> — 2022~24 평균 중국 비중(%) / 연평균 수입액(백만 $):<br>
+          <table style="margin:4px 0"><tr><th>보고국</th><th>천연 2504.10</th><th>인조 3801.10</th></tr>
+          <tr><td>한국</td><td><b>95.1</b> / 95</td><td><b>72.2</b> / 184</td></tr>
+          <tr><td>일본</td><td><b>88.6</b> / 75</td><td><b>60.2</b> / 125</td></tr>
+          <tr><td>미국</td><td><b>70.4</b> / 163</td><td><b>64.2</b> / 457</td></tr>
+          <tr><td>프랑스</td><td><b>30.8</b> / 7</td><td><b>21.8</b> / 68</td></tr>
+          <tr><td>영국</td><td><b>30.2</b> / 5</td><td><b>18.7</b> / 20</td></tr>
+          <tr><td>튀르키예</td><td><b>12.5</b> / 13</td><td><b>34.5</b> / 36</td></tr></table>
+          <span class="note">두 파일 합계는 합산 조회와 일치(예: 한국 2024 140.1+43.8=183.9백만$). 한국 천연흑연 95.1%는 공급망안정화 기본계획 97.9%와 근접(기준연도·중량/금액 차이 추정). 두 품목 모두 한국이 6개국 중 최고 → 결론은 코드 선택과 무관. <b>지표값은 천연흑연(2504.10) 2022~24 평균으로 확정(10/24, 사용자 결정)</b> — 한 95 · 일 89 · 미 70 · 프 31 · 영 30 · 튀 13%, 5·14·15·17장 반영.</span><br>
+          <b>보완: 별도 통관 품목(10/24 추가 조회)</b> — 2022~24 평균 중국 비중(%) / 연평균 수입액(백만 $):<br>
+          <table style="margin:4px 0"><tr><th>보고국</th><th>3801.90 기타 흑연·탄소 조제품</th><th>3824.99 기타 화학조제품(범용)</th></tr>
+          <tr><td>한국</td><td>30.9 / 16</td><td>30.2 / 1,737</td></tr>
+          <tr><td>일본</td><td>94.8 / 22</td><td>38.4 / 1,507</td></tr>
+          <tr><td>미국</td><td>30.6 / 80</td><td>5.4 / 6,800</td></tr>
+          <tr><td>프랑스</td><td>3.5 / 35</td><td>5.3 / 1,461</td></tr>
+          <tr><td>영국</td><td>26.5 / 9</td><td>7.1 / 1,321</td></tr>
+          <tr><td>튀르키예</td><td>36.8 / 4</td><td>11.4 / 857</td></tr></table>
+          <span class="note">3801.90은 규모가 작아(한국 연 1,600만 $) 천연흑연 지표의 보조로만 인용. 일본은 이 품목도 중국 95%. 3824.99는 흑연 외 화학품이 대부분인 포괄 코드라(한국 연 17억 $) 음극재분을 분리할 수 없어 지표에 쓰지 않음. 음극재 통관 코드는 국가별 세부 코드(한국 HSK 10단위 등)로만 구분 가능.</span><br>
+          <span class="note">단위 %, 수입액(primaryValue) 기준. 순중량은 추정치가 섞여 비중이 100%를 넘는 해가 있어 쓰지 않음. 두 코드가 합산된 형태로 받아 천연·인조 구분 불가. 중국은 생산국(자국 수입 0.9%)이라 해당 없음, 북한 자료 없음. ¹ 2025 미국은 인도네시아 32%로 1위 이동(원인 미확인). ² 2024 프랑스는 독일 47%로 일시 급증. 한국 천연흑연 단독 97.9%(공급망안정화 기본계획)와는 품목 범위가 달라 병기. 전지용 구상흑연·음극재가 3801.90·3824.99로 통관되는 경우는 빠짐 → 과소 추정 가능.</span><br>
+          · 일본: 경제산업성 「배터리 메탈 안정공급 방향」(2025.3.12., 자료5) — 흑연 수입국(중국·모잠비크·브라질·마다가스카르) 명시, 수치 없음. 수산화리튬은 중국 의존 명시<br>
+          · EU: 천연흑연 수요의 약 97% 수입(<a href="https://www.connaissancedesenergies.org/le-graphite-un-enjeu-europeen-dautonomie-strategique-pour-la-mobilite-propre-240701">Connaissance des Énergies 2024</a>, 원출처 미기재 → EU 원문 필요)<br>
+          · 영국: 소량 순수입국, 2021 천연흑연 약 5,500t·인조흑연 13,800t 수입(BGS 「The potential for graphite in the UK」 2022), 수입국별 비중 없음<br>
+          · 중국 수출 쪽 자료(중국 천연흑연 수출의 한국 36%·일본 26%·미국 19%, 2023)는 집계 사이트 값이고 수입국 의존도와 다른 지표라 쓰지 않음
+        </td>
+        <td>국가별 무역통계(HS 2504.10 천연흑연, 3801.10 인조흑연)에서 수입국 중 중국 비중 산출: 일본 財務省貿易統計, 프랑스 Eurostat Comext, 영국 HMRC uktradeinfo, 튀르키예 TÜİK, 또는 UN Comtrade(무료 계정). 이 환경에서는 Comtrade·WITS 접속 차단</td>
+        <td><span class="chip ok">확보</span><br><span class="note">흑연 1종 · Comtrade · 14·15·17장 반영</span></td></tr>
+      <tr><td>6</td><td><b>미국 2-3-2 대조</b><br><span class="code">9장</span></td>
+        <td>GAO-25-107569(콜럼비아급 기준선 위반, 버지니아급 건조율)로 산정. 10/24 미 해군 「FY2027 건조계획」(2026.5., 사용자 제공) 확보: 함종별 연도 인도 수량(표 A1-3)으로 콜럼비아 1번함 FY2029 인도 확인 → 9장 출처 보강. 함별 인도일은 없음. 이어 GAO-26-108457(2026.7.)·CRS R41129(2025.12.)·RL32418로 값 갱신: +1.5년 이상. SCN 예산서(함별 일정)는 해군 사이트 접속 불가로 미확보</td>
+        <td>미 FY2027 해군 조선(SCN) 예산 정당화서의 버지니아·콜럼비아급 인도 일정 — 공중전자전용 정당화서 묶음과 함께 확보</td>
+        <td><span class="chip need">사용자 확보</span></td></tr>
+      <tr><td>7</td><td><b>4장 사진 3장</b></td>
+        <td>공식 사진 후보: 미쓰비시중공업 쵸게이 보도자료(위 1-③), 해군·방사청 장영실함 진수(2025.10.), Naval Group 스코르펜</td>
+        <td>10/24 삽입 완료(위키미디어 공용 내 정부 출처본): ① 방사청 KSS-III Batch-II 그래픽(공공누리 1유형) ② 해상자위대 타이게이 SS-513(CC BY 4.0) ③ 인도 해군 Kalvari(기본형 Scorpène, GODL-India). 장영실함 실함 사진은 보도자료 PDF에 없어 미사용</td>
+        <td><span class="chip ok">완료</span></td></tr>
+      <tr><td>8</td><td><b>조교 확인 2건</b></td>
+        <td>—</td>
+        <td>4-2-2 반영 여부, 독일 참고 장표(16장) 허용 여부</td>
+        <td><span class="chip need">확인 필요</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout">발표 초안 10/24판 반영 완료: ① 6·7·8·9장 일본 출처를 해상막료감부·방위성·MHI 원문(공급사는 전문지)으로 교체 ② 9장 영국 NAO 2011 → 2018(평균 27개월) ③ 12장 절충교역 근거를 지침 원문(예규 제1047호)으로 교체 ④ 7장에 수출통제 분류(ITAR·EAR·한국 고시) 반영. ⑤ 14장 안전성 칸에 DNV 기준 5점 초안 반영(한 4·일 3·프 3·중/튀 1, 확정 전).</div>
+</div></details>
+</section>
+
+<section id="qa">
+  <h2><span class="k">M</span>발표 질의응답 대비 (11.14 발표용)</h2>
+  <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
+  <p class="note">기준: 최종발표본(19장, 2026.11.14 발표 — 수정 없이 그대로 사용, 평가 단위 「잠수함 추진·에너지 체계」). 장 번호는 최종발표본과 일치한다. 발표 당일 실제 질의 내용은 아직 기록하지 않았다. 이 아카이브의 앞 섹션(A~L)은 10/24 리튬전지 단위 기준이라 일부 값이 다르며, 질의 답변은 최종 발표자료 값을 따른다. 답변은 30초 안팎 분량, 근거 장표와 출처를 함께 적었다.</p>
+
+  <details class="ind" open>
+    <summary><span class="code">Q1 · 9장</span><b>미국 2-3-2를 4점으로 낮춘 것은 건조 지연 감점 아닌가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 지연은 감점하지 않았다. 5점의 요건을 "라인 가동 + 수주잔량 다수 + 공급 기반 안정"으로 두고 8개국에 똑같이 적용했다. 미국은 잠수함 조선소 2곳(GD 일렉트릭보트·HII 뉴포트뉴스)이 가동·확장 중이고 AUKUS 물량도 있지만, 잠수함 협력업체가 냉전기 약 1.7만 곳에서 1990년대 말 약 3천 곳으로 줄었고(현재 약 5천 곳) 금액 기준 80%가 단일·유일 공급원이라는 의회 증언이 있어 공급 기반 요건을 충족하지 못한다고 봤다.</p>
+      <p><b>예상 후속 질문 "미국 조선소가 대부분 문을 닫았다던데?"</b> 문을 닫은 것은 냉전 후 주요 조선소 12곳 중 6곳이고, 잠수함 조선소 2곳은 가동 중이다. 문제의 핵심은 조선소 수가 아니라 협력업체·인력 기반이다.</p>
+      <p><b>민감도</b> 공급 기반 요건을 빼면 미국은 5점이고, 바뀌는 것은 한국 대비 판정 한 칸(= → ▼)뿐이다.</p>
+      <p class="note">출처: <a href="https://www.armed-services.senate.gov/imo/media/doc/Casey_05-24-17.pdf">GD 일렉트릭보트 상원 군사위 증언(2017.5.24.)</a> · <a href="https://docs.house.gov/meetings/ZS/ZS00/20241205/117749/HHRG-118-ZS00-20241205-SD003.pdf">HII 하원 증언(2024.11.19.)</a> · CRS RL32418(버지니아급 연 1.13척, 목표 2척)</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q2 · 7장</span><b>디젤 엔진이 독일 기종이면 한국 잠수함 수출에 독일 허가가 필요한가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 실제로 허가가 필요한지는 공개자료로 확인되지 않아 "확인 필요 리스크"로만 표시했다. 비교하면 프랑스 Scorpène도 수입 4개국(칠레·말레이시아·인도·브라질) 모두 독일 디젤을 받아 같은 구조이고(SIPRI 무역등록부), 중국은 1990년대 독일 엔진 도입 후 자국 엔진으로 대체한 사례다. 그래서 1-2-2를 한·프 4점으로 두고, 제언에 "제2 공급원 확보로 리스크 점검"을 넣었다.</p>
+      <p class="note">주의: KSS-III 디젤 기종(MTU 12V4000)은 2차 자료(확신도 하). 국내 면허생산 주체는 미확인이라 단정하지 않는다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q3 · 10장</span><b>3-1-2에서 국내 획득 단가는 1위인데 왜 종합 3위인가? 대리값을 써도 되나?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 평가체계 원자료(계약금액 ÷ SIPRI TIV)는 수출 실적국만 계산되는데 KSS-III는 수출 실적이 없어, 국내 획득 단가 60% + 수출 단가 40%로 합산했다. 수출 실적이 없는 국가는 국가 대리값을 썼다. 국내만 보면 한국 1위이고, 수출 단가를 합치면 일본(4.76)·중국(4.71) 다음 3위(4.61)다. 1~3위 차이가 0.15 이내라 순위보다 "상위권 대등"으로 읽는 것이 맞다.</p>
+      <p><b>한계 인정</b> 계약마다 현지건조·기술이전·군수지원 포함 범위가 달라 확신도를 중 이하로 표시했다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q4 · 7·9·12장</span><b>5점 척도가 3개나 된다. 주관적이지 않은가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 원자료를 쓸 수 없을 때만 5점을 썼고, 장표마다 ① 원자료를 쓸 수 없는 이유 ② 1·3·5점의 뜻 ③ 근거 문헌을 적었다. 척도는 3기 발표 척도를 준용했고, 4-2-2는 Bitzinger(1994)의 면허생산·공동생산·공동개발 유형화를 따랐다. 칸마다 확신도(상·중·하)를 붙였고, 자료가 없는 칸은 숫자를 채우지 않고 "미평가"로 뒀다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q5 · 2·5장</span><b>핵추진국(미·영)을 재래식 잠수함과 같은 표에서 비교하는 게 맞나?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 같은 기능(수중 동력)의 다른 해법으로 포함했다. 기술 지표(1-1-2·1-2-2·4-2-2·S1)는 그대로 비교하고, 구성품 체계가 다른 2-2-1·S2와 수출 실적이 없는 3-3-1은 "해당 없음", 3-1-2는 핵추진 할증 1.50으로 보정, 4-2-3은 보정값(확신도 하)으로 처리했다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q6 · 질의 시에만</span><b>평가 단위를 리튬전지가 아니라 추진·에너지 체계로 잡은 이유는?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 잠수함용 리튬전지를 운용(예정)하는 나라가 한·일·프 3개국뿐이라 전지 하나로는 8개국 비교가 성립하지 않는다. 그래서 같은 기능을 하는 추진·에너지 체계(디젤발전기·AIP·주전지·추진전동기)로 넓히고, 리튬전지가 만드는 차이는 특화 지표 S1~S3로 따로 봤다.</p>
+      <p class="note">발표자료에는 넣지 않음(강의에서 평가 범위를 제시하지 않았기 때문). 질문이 나올 때만 사용.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q7 · 14장</span><b>S1 한국 4점은 아직 전력화 전인데 점수를 주는 게 맞나?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 척도 4점의 정의가 "리튬전지 + AIP 조합 탑재(시험평가 단계 이상)"이고, 1번함 장영실함이 2025.10.22. 진수, 2027년 말 인도 예정이라 이 정의에 해당한다. 전력화 전이라는 점은 표에 "4*"로 명시했다. 독일 212CD(2029 인도)도 같은 단계다.</p>
+      <p class="note">출처: 방사청·해군 공동보도자료(2025.10.22.)</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q8 · 14장</span><b>S3는 국가 수입통계인데 잠수함 전지 소재를 대표할 수 있나? 정부 수치와 왜 다른가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 잠수함 전지 소재의 실제 조달선은 공개되지 않아 국가 수입 구조로 대신했고, 이 한계를 장표에 적었다. 한국 천연흑연 중국 비중은 UN Comtrade 2024년 수입액 기준 92.9%, 정부 공표치는 97.9%(공급망안정화 기본계획)로, 연도·기준(금액/중량) 차이로 보인다. 중국 의존도를 본안으로 둔 근거는 중국 상무부·해관총서 공고 2023년 제39호(2023.12.1. 시행)의 흑연 수출허가제이고, 최대 단일국 기준은 민감도로 함께 제시했다(두 방식 모두 한국 1점).</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q9 · 11·15장</span><b>3-3-1은 2위인데 국가 점유율은 2.2%(10위)다. 어느 쪽이 맞나?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 둘 다 맞지만 보는 대상이 다르다(발표 당시 2.2%·10위는 2020~24 값, 2021~25는 3.0%·9위 — 12.7 보완). 국가 점유율은 모든 무기의 수출 합계라 체계 값으로 쓰지 않고 배경지표로만 표시했고, 체계 값은 잠수함 인도 TIV(2010~2025)다. 또 인니 2차 3척(2019 계약)은 미발효, 캐나다는 예비 공급업체, 페루는 설계 공동개발 단계라 인도 실적에 넣지 않았다. 수주와 실적을 구분한 것이다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q10 · 13장</span><b>4-2-3 한국 1위(3.38)는 믿을 만한가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 현지건조 인도율이 가장 높아 1위지만, 인니 잠수함·페루 상륙함 모두 원 일정보다 2년 넘게 늦어 일정 점수는 0점이다. 미·영·일은 보정값(확신도 하)이라 2·3위와의 차이(0.2~0.3)는 크지 않다. 가중치를 50:50, 70:30으로 바꿔도 한국 1위는 유지된다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q11 · 16·18장</span><b>독일이 캐나다 우선공급자로 뽑힌 이유와 한국의 시사점은?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 캐나다의 항목별 점수는 공개되지 않아 이유를 단정할 수 없다. 다만 독일은 리튬전지 운용 실적이 없는데도 기술수준·수출 실적·공동조달·소재 공급망에서 앞섰고, 캐나다가 군수지원 비중을 크게 둔 점(i-KIET 217호)을 보면 구성 요소 기술보다 군수지원·동맹 패키지가 결정 변수였다는 해석이 가능하다. 그래서 제언에 "전지 수명주기 지원을 수출 패키지 기본값으로"를 넣었다.</p>
+      <p class="note">해석 수준으로만 답하고 단정하지 않는다. 16장은 조교 확인을 거쳐 참고 장표로 포함해 발표했다.</p>
+    </div>
+  </details>
+
+  <details class="ind">
+    <summary><span class="code">Q12 · 14장</span><b>S2(안전 검증)는 왜 선택 지표인가?</b></summary>
+    <div class="body">
+      <p><b>답변</b> 리튬 추진전지를 탑재한 한·일·프 3개국만 판정되고 나머지는 해당 없음이라 8개국 비교 지표로는 변별력이 낮다. 리튬 도입국이 늘수록 변별력이 커지는 지표라 선택으로 뒀다. 일·프는 탑재·공급 사실만 공개(3점), 한국은 TRA 시험 항목을 공개(4점)했다.</p>
+    </div>
+  </details>
+
+  <div class="callout">답변 원칙: ① 단정 대신 "공개자료로 확인된 범위"를 먼저 말한다 ② 한계는 먼저 인정하고 민감도 결과로 결론이 유지되는지를 덧붙인다 ③ 특정 기업 평가가 아니라 제도·평가체계 수준으로 답한다.</div>
+</div></details>
+</section>
+
+</main>
+<div class="wrap"><footer>공개자료 기반 · 업무상 취득 정보 미사용 · 원우 미공개 발표자료 수치는 출처 확인 후 인용 · 2026.11.10 갱신(서희함 진수 보도자료 반영) · 2026.11.14 최종 발표 완료, 최종발표본 기준 결과 반영 · 2026.12.7 최종보고서 보완(★2) · 2026.12.21 최종보고서 제출, 선순환체계·평가체계 개선·정책 제안 반영(★3)</footer></div>
+
+
+</body></html>
