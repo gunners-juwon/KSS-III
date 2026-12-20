@@ -1,46 +1,20 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-
-<title>KSS-III 추진·에너지 체계 아카이브</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KSS-III 추진·에너지 체계 자료 아카이브</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: sticky section rail on top, single reading column of section blocks; data tables scroll in their own frames */
-:root{
-  --bg:#f5f7f8; --panel:#ffffff; --fg:#14232b; --muted:#56666f; --line:#d6dee2;
-  --accent:#0b6e7f; --accent-soft:#e1f0f2; --amber:#a5620a; --amber-soft:#fbefdc;
-  --ok:#1f7a45; --ok-soft:#e3f2e8; --warn:#9a5b00; --warn-soft:#fdf0d8; --na:#6b7680; --na-soft:#eceff1; --bad:#a3352b; --bad-soft:#f8e3e0;
-  --f-display:"Noto Serif KR","Nanum Myeongjo",Georgia,serif;
-  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0e171c; --panel:#152229; --fg:#e3ecef; --muted:#9aaab2; --line:#28383f;
-  --accent:#56c2d2; --accent-soft:#163740; --amber:#e3a24a; --amber-soft:#3a2a12;
-  --ok:#6fcf97; --ok-soft:#173326; --warn:#f0b65a; --warn-soft:#3a2b10; --na:#9aa6ae; --na-soft:#223038; --bad:#ef8b80; --bad-soft:#3d1f1c; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0e171c; --panel:#152229; --fg:#e3ecef; --muted:#9aaab2; --line:#28383f;
-  --accent:#56c2d2; --accent-soft:#163740; --amber:#e3a24a; --amber-soft:#3a2a12;
-  --ok:#6fcf97; --ok-soft:#173326; --warn:#f0b65a; --warn-soft:#3a2b10; --na:#9aa6ae; --na-soft:#223038; --bad:#ef8b80; --bad-soft:#3d1f1c; color-scheme:dark}
+:root{color-scheme:light;--bg:#eef3f4;--panel:#fff;--fg:#142834;--muted:#4d626b;--line:#d4e1e3;--hero:#0f2a33;
+--accent:#0e7c7b;--accent-soft:#e3f3f1;--amber:#8a6416;--amber-soft:#fbf3df;--ok:#0e7c7b;--ok-soft:#e3f3f1;--warn:#8a6416;--warn-soft:#fbf3df;--na:#6b7785;--na-soft:#eef0f3;--bad:#b04a3a;--bad-soft:#f8e9e6;
+--f-display:"IBM Plex Sans KR","Malgun Gothic",sans-serif;--f-body:"IBM Plex Sans KR","Malgun Gothic","Noto Sans KR",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 var(--f-body);word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.65;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 a{color:var(--accent)}
 .wrap{max-width:1040px;margin:0 auto}
-header.top{padding-block:28px 14px;display:grid;gap:8px}
-.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
-h1{font-family:var(--f-display);font-size:clamp(26px,4vw,36px);line-height:1.25;margin:0;text-wrap:balance}
-.lede{color:var(--muted);max-width:68ch;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.meta span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--panel);color:var(--muted)}
-nav.rail{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
-nav.rail .in{max-width:1040px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
-nav.rail a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-size:13.5px;padding:5px 10px;border-radius:6px;white-space:nowrap}
-nav.rail a:hover,nav.rail a:focus-visible{background:var(--accent-soft);color:var(--fg);outline:none}
-nav.rail a b{font-family:var(--f-mono);font-weight:500;color:var(--accent);margin-right:5px}
-section{padding-block:30px 6px;scroll-margin-top:60px;display:grid;gap:14px}
-section>h2{font-family:var(--f-display);font-size:23px;margin:0;display:flex;gap:10px;align-items:baseline;text-wrap:balance}
-section>h2 .k{font-family:var(--f-mono);font-size:13px;color:var(--accent);font-weight:500}
 h3{font-size:16.5px;margin:6px 0 0}
 p{margin:0;max-width:72ch}
 .note{font-size:13.5px;color:var(--muted)}
@@ -76,46 +50,73 @@ details.ind .body{padding:0 16px 16px;display:grid;gap:10px}
 .bar .v{font-family:var(--f-mono);text-align:right}
 table.mx td{font-size:12.5px;min-width:6.5em}
 table.mx td b.u{color:var(--ok)} table.mx td b.d{color:var(--bad)} table.mx td b.e{color:var(--muted)}
-footer{padding-block:34px 40px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:30px}
 @media (max-width:560px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-html{scroll-behavior:smooth}
 body{word-break:keep-all;overflow-wrap:break-word}
+
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.hero{background:radial-gradient(1000px 560px at 85% -10%,#2c5965,var(--hero) 68%);color:#fff;padding:40px 0 34px}
+.hero .back{display:inline-block;font-size:13.5px;color:#a9d6dc;text-decoration:none;border:1px solid rgba(169,214,220,.4);border-radius:999px;padding:4px 12px}
+.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:16px 0 8px;letter-spacing:-.01em}
+.hero p.lede{color:#d7e9ec;font-size:16px;max-width:68ch;margin:0}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.kp div{background:rgba(255,255,255,.08);border:1px solid rgba(160,210,220,.25);border-radius:10px;padding:10px 14px}
+.kp b{display:block;font-size:24px;color:#f2c14e;line-height:1.25}.kp span{font-size:12.5px;color:#cfe6ea}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.how a{display:block;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border-radius:10px;padding:10px 14px;border-left:3px solid #7fd1c7}
+.how a.m{border-left-color:#8a9aa2}.how b{display:block;font-size:14.5px}.how small{color:#bcd6db;font-size:12.5px;line-height:1.5;display:block}
+@media(max-width:760px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:1fr}}
+nav.rail{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.rail .in{max-width:1100px;margin:0 auto;padding:8px 22px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;align-items:center}
+nav.rail a{flex:none;text-decoration:none;color:var(--muted);font-size:13.5px;padding:5px 10px;border-radius:999px;white-space:nowrap}
+nav.rail a b{font-family:var(--f-mono);font-weight:500;color:var(--accent);margin-right:4px}
+nav.rail a:hover,nav.rail a:focus-visible{background:var(--accent-soft);color:var(--fg);outline:none}
+nav.rail i{flex:none;font-style:normal;font-size:11.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:4px;padding:1px 7px;margin:0 2px 0 8px}
+nav.rail i.m{background:#8a9aa2}
+.pt{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:baseline;background:var(--accent);color:#fff;border-radius:12px;padding:16px 22px;margin:40px 0 0}
+.pt span{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.08em;color:#cdeeea;grid-row:span 2}
+.pt b{font-size:22px}.pt small{font-size:13.5px;color:#dff3f0}
+.pt.muted{background:#6b7785}.pt.muted span,.pt.muted small{color:#e6eaed}
+section{padding:30px 0 6px;scroll-margin-top:70px;display:grid;gap:14px}
+section>h2{font-size:23px;line-height:1.3;margin:0;display:flex;gap:12px;align-items:center;border-bottom:2px solid var(--line);padding-bottom:10px}
+section>h2 .k{flex:none;font-family:var(--f-mono);font-size:14px;font-weight:600;color:#fff;background:var(--accent);border-radius:6px;padding:2px 8px}
+#todo>h2 .k,#eval>h2 .k,#more>h2 .k,#qa>h2 .k{background:#8a9aa2}
+p.sl{margin:-6px 0 0;color:var(--muted);font-size:14.5px}
+.card{border-radius:10px}
+.tw,details.ind{border-radius:10px}
+th{background:#f3f7f7}
+.callout{border-left-color:var(--accent);background:var(--accent-soft)}
+.card{align-content:start}ul.tight{align-content:start}
+footer{padding:28px 0 40px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:36px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-
-<div class="wrap">
-<header class="top">
-  <div class="eyebrow"><a href="../index.html" style="color:inherit">← KSS-III 잠수함 추진·에너지 체계 경쟁력(대표 페이지)</a> · 기술혁신세미나1 · 잠수함 분야</div>
-  <h1>KSS-III 추진·에너지 체계 경쟁력 평가 아카이브</h1>
-  <p class="lede">방위산업 경쟁력 평가체계를 구성 요소 단위로 적용하기 위해 모은 자료를 발표 장표 순서대로 묶었다. 평가 8개국을 기본으로 하고, 캐나다 수주전의 실제 경쟁국인 독일은 별도 장표(9개국 요약)용으로 함께 정리했다. 2026.12.21 제출한 최종보고서의 결과·선순환체계·정책 제안은 맨 위 ★3에 모았다.</p>
-  <div class="meta"><span>기준일 2026.10.24 (수출통제·절충교역 원문 대조, DNV 안전기준, 천연흑연 무역통계 반영)</span><span>2026.11.14 최종 발표 완료(최종발표본 19장 기준 반영)</span><span>2026.12.7 최종보고서 보완(2기 대조·SIPRI·로위, 보완본 21장)</span><span>2026.12.21 최종보고서 제출(선순환체계·정책 제안 반영)</span><span>공개자료만 사용</span><span>정부·기관 자료 우선</span></div>
-</header>
-</div>
-
-<nav class="rail" aria-label="섹션"><div class="in">
-  <a href="#report"><b>★3</b>최종보고서(12.21)</a>
-  <a href="#final"><b>★</b>최종 발표 결과</a>
-  <a href="#supp"><b>★2</b>보고서 보완(12.7)</a>
-  <a href="#overview"><b>A</b>개요</a>
-  <a href="#scope"><b>B</b>평가 대상</a>
-  <a href="#indicators"><b>C</b>공통 지표 8개</a>
-  <a href="#nuclear"><b>D</b>미·영 보정</a>
-  <a href="#national"><b>E</b>국가 단위 기준값</a>
-  <a href="#special"><b>F</b>특화 지표</a>
-  <a href="#canada"><b>G</b>캐나다 사례·제언</a>
-  <a href="#method"><b>H</b>방법론 근거</a>
-  <a href="#sources"><b>I</b>출처</a>
-  <a href="#todo"><b>J</b>남은 과제</a>
-  <a href="#eval"><b>K</b>지표별 평가점수</a>
-  <a href="#more"><b>L</b>추가 확보 자료</a>
-  <a href="#qa"><b>M</b>질의응답 대비</a>
-</div></nav>
-
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <a class="back" href="../index.html">← KSS-III 잠수함 추진·에너지 체계 경쟁력(대표 페이지)</a>
+ <h1>KSS-III 추진·에너지 체계<br>자료 아카이브</h1>
+ <p class="lede">기술혁신세미나1 과제(2026.9~12)를 진행하며 모은 원자료·근거·출처와 작업 기록입니다. 대표 페이지의 결과가 어떤 자료에서 나왔는지 지표와 나라별로 확인할 수 있습니다.</p>
+ <div class="kp">
+  <div><b>8+1개국</b><span>비교 국가(독일 참고)</span></div>
+  <div><b>11개</b><span>지표(핵심 8 · 특화 3)</span></div>
+  <div><b>63건</b><span>원문 링크</span></div>
+  <div><b>2026.9~12</b><span>기록 기간</span></div>
+ </div>
+ <div class="how">
+  <a href="#report"><b>PART 1 · 최종 결과</b><small>제출 보고서·발표·보완 — 먼저 읽을 부분</small></a>
+  <a href="#overview"><b>PART 2 · 평가 자료</b><small>지표·국가별 원자료와 근거, 방법론, 출처</small></a>
+  <a class="m" href="#todo"><b>PART 3 · 준비 기록</b><small>발표 준비 단계의 기록(접힘)</small></a>
+ </div>
+</div></header>
+<nav class="rail" aria-label="섹션"><div class="in"><i>결과</i><a href="#report"><b>01</b>최종보고서</a><a href="#final"><b>02</b>최종 발표</a><a href="#supp"><b>03</b>보고서 보완</a><i>자료</i><a href="#overview"><b>04</b>개요</a><a href="#scope"><b>05</b>평가 대상</a><a href="#indicators"><b>06</b>공통 지표 8개</a><a href="#nuclear"><b>07</b>미·영 보정</a><a href="#national"><b>08</b>국가 단위 기준값</a><a href="#special"><b>09</b>특화 지표</a><a href="#canada"><b>10</b>캐나다 사례</a><a href="#method"><b>11</b>방법론</a><a href="#sources"><b>12</b>출처</a><i class="m">기록</i><a href="#todo"><b>13</b>수집 과제</a><a href="#eval"><b>14</b>준비 점수</a><a href="#more"><b>15</b>추가 자료</a><a href="#qa"><b>16</b>질의응답</a></div></nav>
 <main class="wrap">
 
+
+<div class="pt"><span>PART 1</span><b>최종 결과</b><small>제출한 보고서와 발표의 결과 — 먼저 읽을 부분</small></div>
 <section id="report">
-  <h2><span class="k">★3</span>최종보고서 제출 (2026.12.21)</h2>
-  <div class="callout">「기술혁신세미나1 최종 보고서 — 방위산업 경쟁력 평가체계의 무기체계 적용: KSS-III Batch-II 잠수함 추진·에너지 체계 8개국 비교 및 국방력–방위산업 선순환체계」(14쪽)를 제출했다. 구성은 Part 1 결과물 정리(1장 개요 · 2장 평가 설계 · 3장 평가 결과 · 4장 개선 방향 및 제한점)와 Part 2 해석과 제안(5장 국방력–방위산업 선순환체계 · 6장 개발, 적용 및 확산방안)이다. 12.7 보완본(★2)의 국가 단위 대조·신뢰도·판정 변경 조건을 3.5·4.4절에 넣었고, 선순환체계(5장)와 평가체계 개선·정책 제안(6장)은 보고서에서 새로 정리했다. 종합 순위와 총점은 내지 않고 지표별 우위·대등·열위와 그 이유만 제시한다.</div>
+  <h2><span class="k">01</span>최종보고서 제출</h2>
+  <p class="sl">2026.12.21 제출 보고서의 결과·선순환체계·평가체계 개선·정책 제안 요약</p>
+  <div class="callout">「기술혁신세미나1 최종 보고서 — 방위산업 경쟁력 평가체계의 무기체계 적용: KSS-III Batch-II 잠수함 추진·에너지 체계 8개국 비교 및 국방력–방위산업 선순환체계」(14쪽)를 제출했다. 구성은 Part 1 결과물 정리(1장 개요 · 2장 평가 설계 · 3장 평가 결과 · 4장 개선 방향 및 제한점)와 Part 2 해석과 제안(5장 국방력–방위산업 선순환체계 · 6장 개발, 적용 및 확산방안)이다. 12.7 보완본(03 섹션)의 국가 단위 대조·신뢰도·판정 변경 조건을 3.5·4.4절에 넣었고, 선순환체계(5장)와 평가체계 개선·정책 제안(6장)은 보고서에서 새로 정리했다. 종합 순위와 총점은 내지 않고 지표별 우위·대등·열위와 그 이유만 제시한다.</div>
 
   <h3>한눈에 — 한국의 위치</h3>
   <div class="grid2">
@@ -260,7 +261,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="final">
-  <h2><span class="k">★</span>최종 발표 결과 (2026.11.14 발표 완료)</h2>
+  <h2><span class="k">02</span>최종 발표 결과</h2>
+  <p class="sl">2026.11.14 최종 발표본(19장) 기준 지표별 결과와 발표 구성</p>
   <div class="callout">2026.11.14. 「기술혁신세미나1」 3기 원우 최종 발표를 마쳤다. 발표에는 최종발표본(19장, 「KSS3 … 20261114」)을 수정 없이 그대로 사용했다. <b>이 섹션의 값이 최종 기준이다.</b> 아래 A~M은 준비 과정 기록(10/21~11/10)이어서, 특히 K 섹션은 일부 산식과 값이 최종과 다르다.</div>
   <div class="grid2">
     <div class="card">
@@ -334,7 +336,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="supp">
-  <h2><span class="k">★2</span>최종보고서 보완 (2026.12.7)</h2>
+  <h2><span class="k">03</span>최종보고서 보완</h2>
+  <p class="sl">2기 국가 단위 결과·SIPRI·로위 지표 대조, 자료 신뢰도와 판정 변경 조건(12.7)</p>
   <div class="callout">최종보고서(12.21 제출) 대비 보완. 2기 원우 최종발표(8명, 2026.11~12)의 국가 단위 결과와 외부 지표(SIPRI Top 100 2025, 로위 아시아 파워지수 2026)를 핵심 지표에 대응시켰다. 발표자료는 보완본(21장, 「KSS3 … 20261207_보완」)으로 갱신했고 16쪽(국가 단위 대조)·17쪽(신뢰도와 판정 변경 조건)을 새로 넣었다. 보완본에서는 독일 참고 장표가 18쪽, GAO 장표가 19쪽으로 밀렸다. 최종보고서 공지가 나오면 2기 최종발표 요약과 연계해 작성한다.</div>
   <h3>핵심 지표 8개 — 국가 단위 대조</h3>
   <div class="tw"><table>
@@ -390,11 +393,13 @@ body{word-break:keep-all;overflow-wrap:break-word}
     </tbody>
   </table></div>
   <p class="note">4-2-3은 가중치 50:50·70:30에서도 한국 1위 유지(영·미·프 순서만 변동). S1은 1번함 인도(2027년 말) 지연 시 * 표시 기간만 연장. 보완본 반영: 3-3-1 배경지표를 SIPRI Fact Sheet 2026.3(2021~25) 한국 3.0%(9위)·프랑스 9.8%·독일 5.7%로 갱신, 평가체계 제언에 "주요 수출 무기체계는 체계 단위 보조 평가 병행" 추가.</p>
-  <div class="callout">처리 결과(12.21): 이 대조와 신뢰도·판정 변경 조건은 최종보고서 3.5절(표 3-3)·4.4절(표 4-1)에 반영해 제출했다(★3). 3-1-2 여러 줄 TIV 합산 여부는 보고서 4.3절에 순위 변동 가능성(2기 사례: 한국 3위 ↔ 6위)으로 밝혔고, 1-2-2 국가 단위 대조는 자료 미확보로 "보류" 유지.</div>
+  <div class="callout">처리 결과(12.21): 이 대조와 신뢰도·판정 변경 조건은 최종보고서 3.5절(표 3-3)·4.4절(표 4-1)에 반영해 제출했다(01 섹션). 3-1-2 여러 줄 TIV 합산 여부는 보고서 4.3절에 순위 변동 가능성(2기 사례: 한국 3위 ↔ 6위)으로 밝혔고, 1-2-2 국가 단위 대조는 자료 미확보로 "보류" 유지.</div>
 </section>
 
+<div class="pt"><span>PART 2</span><b>평가 자료</b><small>지표·국가별 원자료와 근거, 방법론, 출처 원문</small></div>
 <section id="overview">
-  <h2><span class="k">A</span>개요와 결정 사항</h2>
+  <h2><span class="k">04</span>개요와 결정 사항</h2>
+  <p class="sl">과제 요건, 평가 단위·대상 결정 과정과 그 이유</p>
   <div class="grid2">
     <div class="card">
       <h3>과제 요건 (조교 안내 10.12·10.14)</h3>
@@ -421,7 +426,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="scope">
-  <h2><span class="k">B</span>평가 대상과 9개국 비교 체계</h2>
+  <h2><span class="k">05</span>평가 대상과 비교 체계</h2>
+  <p class="sl">KSS-III Batch-II 개요와 8개국(+독일) 비교 체계</p>
   <div class="grid2">
     <div class="card">
       <h3>KSS-III Batch-II 개요</h3>
@@ -462,7 +468,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="indicators">
-  <h2><span class="k">C</span>공통 핵심지표 8개 — 리튬전지 적용</h2>
+  <h2><span class="k">06</span>공통 핵심 지표 8개</h2>
+  <p class="sl">지표마다 평가체계 산식, 적용 방식, 국가별 자료 현황과 근거(펼쳐 보기)</p>
   <p class="note">각 지표를 펼치면 평가체계 산식, 우리 적용 방식, 9개국 자료 현황, 근거가 보인다. 상태: <span class="chip ok">확보</span> <span class="chip part">부분</span> <span class="chip need">수집 필요</span> <span class="chip na">해당 없음·자료 없음</span></p>
 
   <details class="ind" open>
@@ -858,7 +865,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="nuclear">
-  <h2><span class="k">D</span>핵잠수함 보유국(미·영) 보정</h2>
+  <h2><span class="k">07</span>핵추진잠수함 보유국 보정</h2>
+  <p class="sl">미·영 핵추진 체계를 같은 기능의 다른 해법으로 비교하는 보정 원칙</p>
   <p>전지 단위로만 비교하면 수중 추진 기술에서 가장 앞선 두 나라가 ‘해당 없음’으로 빠지고 한국의 위치가 실제보다 높아 보인다. 지표 성격에 따라 보정 방식을 달리하는 2층 비교로 처리한다.</p>
   <div class="tw"><table>
     <thead><tr><th>지표 성격</th><th>대상</th><th>미·영 처리</th><th>근거</th></tr></thead>
@@ -879,7 +887,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="national">
-  <h2><span class="k">E</span>국가 단위 기준값 — 템플릿 9장 대조용</h2>
+  <h2><span class="k">08</span>국가 단위 기준값</h2>
+  <p class="sl">KRIT·SIPRI·Janes 국가 단위 값 — 체계 단위 결과와 대조하는 기준</p>
   <div class="tw"><table>
     <thead><tr><th>국가</th><th>KRIT 종합<br>(미국=100)</th><th>KRIT 잠수함체계</th><th>KRIT 수중감시</th><th>SIPRI 수출 점유율</th><th>Janes 함정 / 소나 (5점)</th></tr></thead>
     <tbody>
@@ -908,12 +917,13 @@ body{word-break:keep-all;overflow-wrap:break-word}
       <tr><td class="c">독일(참고)</td><td>ThyssenKrupp(61, 23억$, 그룹 기준)</td><td>+36%</td></tr>
     </tbody>
   </table></div>
-  <p class="note">출처: SIPRI Fact Sheet(2025.12.), 2024년 불변 달러. 잠수함 부문 매출은 따로 공개되지 않아 보조자료로만 쓴다. 한화그룹 증가는 지상장비 수출 영향. 개별 기업 우열보다 국가 단위로 인용한다. <b>12.7 갱신</b>: SIPRI Top 100 2025(2026.12) 값은 ★2 섹션 참조.</p>
+  <p class="note">출처: SIPRI Fact Sheet(2025.12.), 2024년 불변 달러. 잠수함 부문 매출은 따로 공개되지 않아 보조자료로만 쓴다. 한화그룹 증가는 지상장비 수출 영향. 개별 기업 우열보다 국가 단위로 인용한다. <b>12.7 갱신</b>: SIPRI Top 100 2025(2026.12) 값은 03 섹션 참조.</p>
   <div class="callout">‘국가 단위와 다르게 나타난 점’의 핵심 사례: 국가 단위로는 한·일이 기술수준 공동 5위(8개국 중)지만, 잠수함 리튬전지에서는 두 나라가 선도국이다. 독일은 KRIT 잠수함체계 91(한국 86)이지만 212CD의 리튬이온 전환을 2024년에야 결정했고(보도) 초도함 인도는 2029년이다. 납축을 가장 오래 고수한 나라의 전환은 리튬전지가 재래식 잠수함 표준이 되고 있다는 근거이자 이 구성 요소를 고른 이유다.</div>
 </section>
 
 <section id="special">
-  <h2><span class="k">F</span>특화 지표 후보</h2>
+  <h2><span class="k">09</span>특화 지표 설계</h2>
+  <p class="sl">S1 수중 지속·S2 안전 검증·S3 소재 공급망 후보와 근거</p>
   <div class="tw"><table>
     <thead><tr><th>후보</th><th>무엇을 보나</th><th>넣을 LV2</th><th>근거</th><th>구분</th></tr></thead>
     <tbody>
@@ -970,7 +980,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="canada">
-  <h2><span class="k">G</span>캐나다 CPSP 사례와 정책제언</h2>
+  <h2><span class="k">10</span>캐나다 CPSP 사례와 정책제언</h2>
+  <p class="sl">실제 수주전의 평가 가중치와 독일 우선공급자 선정에서 읽은 시사점</p>
   <div class="callout">프랑스 정부의 경쟁국 평가(의회보고서 2026): 한국은 “매우 경쟁력 있는 제품”과 재고 기반 빠른 납기, 수출 10년간 10배·2027 4대 수출국 목표. 독일은 ‘지원 국가’를 자처하며 공동 구매·G2G 모델 확대. 캐나다에서 한국은 납기를, 독일은 G2G 연합을 내세운 구도와 일치한다.</div>
   <div class="grid2">
     <div class="card">
@@ -1021,7 +1032,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="method">
-  <h2><span class="k">H</span>방법론 근거와 선례</h2>
+  <h2><span class="k">11</span>방법론 근거와 선례</h2>
+  <p class="sl">5점 척도 앵커, 합산 산식, 인용 판단의 근거</p>
   <div class="grid2">
     <div class="card">
       <h3>5점 척도 설계 앵커</h3>
@@ -1051,7 +1063,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="sources">
-  <h2><span class="k">I</span>출처 아카이브</h2>
+  <h2><span class="k">12</span>출처 아카이브</h2>
+  <p class="sl">정부·조달기관, 국제기구, 연구기관, 보도 원문 링크</p>
   <div class="grid2">
     <div class="card">
       <h3>정부·조달기관</h3>
@@ -1117,8 +1130,10 @@ body{word-break:keep-all;overflow-wrap:break-word}
   </div>
 </section>
 
+<div class="pt muted"><span>PART 3</span><b>준비 기록</b><small>최종 결과 이전 단계의 작업 기록 — 기본은 접혀 있음</small></div>
 <section id="todo">
-  <h2><span class="k">J</span>남은 수집 과제 (~10/25)</h2>
+  <h2><span class="k">13</span>남은 수집 과제(10월)</h2>
+  <p class="sl">발표 준비 단계의 수집 과제와 처리 상태</p>
   <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
   <div class="tw"><table>
     <thead><tr><th>항목</th><th>쓰이는 곳</th><th>상태</th></tr></thead>
@@ -1145,9 +1160,10 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="eval">
-  <h2><span class="k">K</span>핵심지표 8개 — 산식 적용 평가점수 (10/21 v2)</h2>
+  <h2><span class="k">14</span>산식 적용 평가점수(10/21 v2)</h2>
+  <p class="sl">최종 발표 전 준비 단계 점수 — 이후 산식이 바뀐 지표 있음</p>
   <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
-  <div class="callout">준비 단계 기록이다. 최종 발표에서는 1-2-2·2-2-1·2-3-2·4-2-2의 산식과 값이 바뀌었고 특화 지표도 S1~S3로 늘었다. 최종 값은 ★ 섹션을 따른다.</div>
+  <div class="callout">준비 단계 기록이다. 최종 발표에서는 1-2-2·2-2-1·2-3-2·4-2-2의 산식과 값이 바뀌었고 특화 지표도 S1~S3로 늘었다. 최종 값은 02 섹션을 따른다.</div>
   <p class="note">지표별 국가 점수는 기준 산식으로 산정(발표 양식 ‘평가지표별 분석결과’). 종합 순위·총점은 없음. 칸의 기호는 한국 기준 판정: <b style="color:var(--ok)">▲</b> 한국 우위 · <b style="color:var(--muted)">=</b> 대등 · <b style="color:var(--bad)">▼</b> 한국 열위 · – 해당 없음. (하)는 확신도 낮음.</p>
   <div class="tw"><table>
     <thead><tr><th>지표</th><th>산식(구성 요소 적용)</th><th>방향</th></tr></thead>
@@ -1216,7 +1232,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="more">
-  <h2><span class="k">L</span>추가 확보 자료 — 발표 초안(10/21) 기준</h2>
+  <h2><span class="k">15</span>추가 확보 자료(10/21)</h2>
+  <p class="sl">발표 초안의 빈칸을 채우려 추가로 찾은 공개자료</p>
   <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
   <p class="note">PPT 초안 18장을 만들며 빈칸이나 보도 근거로 남은 곳을 모았습니다. "직접 확보"는 이번에 웹에서 찾은 공개자료이고, "남은 일"은 원문 대조나 접속 제한 때문에 직접 받아야 하는 자료입니다. 판단이 들어간 곳은 따로 적었습니다.</p>
   <div class="tw"><table>
@@ -1313,7 +1330,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 <section id="qa">
-  <h2><span class="k">M</span>발표 질의응답 대비 (11.14 발표용)</h2>
+  <h2><span class="k">16</span>발표 질의응답 대비</h2>
+  <p class="sl">11.14 발표용 예상 질문과 답변 방향</p>
   <details class="ind"><summary><b>준비 과정 기록 펼쳐 보기</b><span class="note">최종보고서 작성 전 단계의 작업 기록</span></summary><div class="body">
   <p class="note">기준: 최종발표본(19장, 2026.11.14 발표 — 수정 없이 그대로 사용, 평가 단위 「잠수함 추진·에너지 체계」). 장 번호는 최종발표본과 일치한다. 발표 당일 실제 질의 내용은 아직 기록하지 않았다. 이 아카이브의 앞 섹션(A~L)은 10/24 리튬전지 단위 기준이라 일부 값이 다르며, 질의 답변은 최종 발표자료 값을 따른다. 답변은 30초 안팎 분량, 근거 장표와 출처를 함께 적었다.</p>
 
@@ -1414,7 +1432,6 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </section>
 
 </main>
-<div class="wrap"><footer>공개자료 기반 · 업무상 취득 정보 미사용 · 원우 미공개 발표자료 수치는 출처 확인 후 인용 · 2026.11.10 갱신(서희함 진수 보도자료 반영) · 2026.11.14 최종 발표 완료, 최종발표본 기준 결과 반영 · 2026.12.7 최종보고서 보완(★2) · 2026.12.21 최종보고서 제출, 선순환체계·평가체계 개선·정책 제안 반영(★3)</footer></div>
-
-
-</body></html>
+<div class="wrap"><footer>공개자료 기반 · 업무상 취득 정보 미사용 · 원우 미공개 발표자료 수치는 출처 확인 후 인용 · 2026.11.10 갱신(서희함 진수 보도자료 반영) · 2026.11.14 최종 발표 완료, 최종발표본 기준 결과 반영 · 2026.12.7 최종보고서 보완(03) · 2026.12.21 최종보고서 제출, 선순환체계·평가체계 개선·정책 제안 반영(01)</footer></div>
+</body>
+</html>
